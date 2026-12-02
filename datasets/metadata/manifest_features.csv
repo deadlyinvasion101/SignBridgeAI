@@ -1,0 +1,499 @@
+npy_file,class_id,label,gloss,category,split
+Adjectives/3. happy/MVI_5183.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_5184.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_5185.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_5263.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_5264.npy,14,Happy,HAPPY,Adjectives,test
+Adjectives/3. happy/MVI_5265.npy,14,Happy,HAPPY,Adjectives,test
+Adjectives/3. happy/MVI_5341.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_5342.npy,14,Happy,HAPPY,Adjectives,test
+Adjectives/3. happy/MVI_5343.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_9295.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_9296.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_9297.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_9374.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_9375.npy,14,Happy,HAPPY,Adjectives,val
+Adjectives/3. happy/MVI_9376.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_9454.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_9455.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_9456.npy,14,Happy,HAPPY,Adjectives,val
+Adjectives/3. happy/MVI_9540.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_9541.npy,14,Happy,HAPPY,Adjectives,train
+Adjectives/3. happy/MVI_9542.npy,14,Happy,HAPPY,Adjectives,test
+Adjectives/87. hot/MVI_5136.npy,17,Hot,HOT,Adjectives,test
+Adjectives/87. hot/MVI_5137.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_5138.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_5216.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_5217.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_5218.npy,17,Hot,HOT,Adjectives,val
+Adjectives/87. hot/MVI_5295.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_5296.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_5297.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_9247.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_9248.npy,17,Hot,HOT,Adjectives,test
+Adjectives/87. hot/MVI_9249.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_9328.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_9329.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_9330.npy,17,Hot,HOT,Adjectives,test
+Adjectives/87. hot/MVI_9408.npy,17,Hot,HOT,Adjectives,val
+Adjectives/87. hot/MVI_9409.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_9410.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_9487.npy,17,Hot,HOT,Adjectives,test
+Adjectives/87. hot/MVI_9488.npy,17,Hot,HOT,Adjectives,train
+Adjectives/87. hot/MVI_9489.npy,17,Hot,HOT,Adjectives,train
+Adjectives/88. cold/MVI_5139.npy,18,Cold,COLD,Adjectives,val
+Adjectives/88. cold/MVI_5140.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_5219.npy,18,Cold,COLD,Adjectives,test
+Adjectives/88. cold/MVI_5220.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_5221.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_5298.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_5299.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_5300.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_9250.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_9251.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_9252.npy,18,Cold,COLD,Adjectives,test
+Adjectives/88. cold/MVI_9331.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_9332.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_9333.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_9411.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_9412.npy,18,Cold,COLD,Adjectives,test
+Adjectives/88. cold/MVI_9413.npy,18,Cold,COLD,Adjectives,test
+Adjectives/88. cold/MVI_9490.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_9491.npy,18,Cold,COLD,Adjectives,train
+Adjectives/88. cold/MVI_9492.npy,18,Cold,COLD,Adjectives,train
+Adjectives/94. good/MVI_5158.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_5159.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_5160.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_5238.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_5239.npy,15,Good,GOOD,Adjectives,test
+Adjectives/94. good/MVI_5240.npy,15,Good,GOOD,Adjectives,val
+Adjectives/94. good/MVI_5316.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_5317.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_5318.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_9268.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_9269.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_9270.npy,15,Good,GOOD,Adjectives,test
+Adjectives/94. good/MVI_9349.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_9350.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_9351.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_9430.npy,15,Good,GOOD,Adjectives,val
+Adjectives/94. good/MVI_9431.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_9432.npy,15,Good,GOOD,Adjectives,test
+Adjectives/94. good/MVI_9510.npy,15,Good,GOOD,Adjectives,test
+Adjectives/94. good/MVI_9511.npy,15,Good,GOOD,Adjectives,train
+Adjectives/94. good/MVI_9512.npy,15,Good,GOOD,Adjectives,train
+Adjectives/95. bad/MVI_5161.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_5162.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_5163.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_5241.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_5242.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_5243.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_5319.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_5320.npy,16,Bad,BAD,Adjectives,val
+Adjectives/95. bad/MVI_5321.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_9271.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_9272.npy,16,Bad,BAD,Adjectives,test
+Adjectives/95. bad/MVI_9273.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_9352.npy,16,Bad,BAD,Adjectives,test
+Adjectives/95. bad/MVI_9353.npy,16,Bad,BAD,Adjectives,test
+Adjectives/95. bad/MVI_9354.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_9433.npy,16,Bad,BAD,Adjectives,test
+Adjectives/95. bad/MVI_9434.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_9435.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_9513.npy,16,Bad,BAD,Adjectives,train
+Adjectives/95. bad/MVI_9514.npy,16,Bad,BAD,Adjectives,val
+Adjectives/95. bad/MVI_9516.npy,16,Bad,BAD,Adjectives,train
+Greetings/48. Hello/MVI_0029.npy,0,Hello,HELLO,Greetings,test
+Greetings/48. Hello/MVI_0030.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_0031.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_0032.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_0037.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_0038.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_0039.npy,0,Hello,HELLO,Greetings,val
+Greetings/48. Hello/MVI_0089.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_0090.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_0091.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_9914.npy,0,Hello,HELLO,Greetings,test
+Greetings/48. Hello/MVI_9915.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_9916.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_9917.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_9954.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_9955.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_9956.npy,0,Hello,HELLO,Greetings,test
+Greetings/48. Hello/MVI_9957.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_9982.npy,0,Hello,HELLO,Greetings,train
+Greetings/48. Hello/MVI_9983.npy,0,Hello,HELLO,Greetings,test
+Greetings/48. Hello/MVI_9984.npy,0,Hello,HELLO,Greetings,val
+Greetings/49. How are you/MVI_0033.npy,2,How are you,HOW-ARE-YOU,Greetings,test
+Greetings/49. How are you/MVI_0034.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_0035.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_0036.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_0040.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_0041.npy,2,How are you,HOW-ARE-YOU,Greetings,test
+Greetings/49. How are you/MVI_0042.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_0092.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_0093.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_0094.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_9918.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_9919.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_9920.npy,2,How are you,HOW-ARE-YOU,Greetings,test
+Greetings/49. How are you/MVI_9921.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_9959.npy,2,How are you,HOW-ARE-YOU,Greetings,test
+Greetings/49. How are you/MVI_9960.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_9961.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_9962.npy,2,How are you,HOW-ARE-YOU,Greetings,val
+Greetings/49. How are you/MVI_9985.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_9986.npy,2,How are you,HOW-ARE-YOU,Greetings,train
+Greetings/49. How are you/MVI_9987.npy,2,How are you,HOW-ARE-YOU,Greetings,val
+Greetings/50. Alright/MVI_0037.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_0038.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_0039.npy,3,Alright,ALRIGHT,Greetings,val
+Greetings/50. Alright/MVI_0040.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_0043.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_0044.npy,3,Alright,ALRIGHT,Greetings,test
+Greetings/50. Alright/MVI_0045.npy,3,Alright,ALRIGHT,Greetings,test
+Greetings/50. Alright/MVI_0095.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_0096.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_0097.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_9923.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_9924.npy,3,Alright,ALRIGHT,Greetings,test
+Greetings/50. Alright/MVI_9925.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_9926.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_9963.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_9964.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_9965.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_9966.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/50. Alright/MVI_9988.npy,3,Alright,ALRIGHT,Greetings,val
+Greetings/50. Alright/MVI_9989.npy,3,Alright,ALRIGHT,Greetings,test
+Greetings/50. Alright/MVI_9990.npy,3,Alright,ALRIGHT,Greetings,train
+Greetings/51. Good Morning/MVI_0042.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_0043.npy,4,Good Morning,GOOD-MORNING,Greetings,test
+Greetings/51. Good Morning/MVI_0044.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_0045.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_0046.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_0047.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_0048.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_0098.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_0099.npy,4,Good Morning,GOOD-MORNING,Greetings,test
+Greetings/51. Good Morning/MVI_0100.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_9932.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_9933.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_9934.npy,4,Good Morning,GOOD-MORNING,Greetings,test
+Greetings/51. Good Morning/MVI_9935.npy,4,Good Morning,GOOD-MORNING,Greetings,val
+Greetings/51. Good Morning/MVI_9968.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_9969.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_9970.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_9971.npy,4,Good Morning,GOOD-MORNING,Greetings,val
+Greetings/51. Good Morning/MVI_9991.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/51. Good Morning/MVI_9992.npy,4,Good Morning,GOOD-MORNING,Greetings,test
+Greetings/51. Good Morning/MVI_9993.npy,4,Good Morning,GOOD-MORNING,Greetings,train
+Greetings/55. Thank you/MVI_0006.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_0007.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_0008.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_0058.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_0059.npy,1,Thank you,THANK-YOU,Greetings,test
+Greetings/55. Thank you/MVI_0060.npy,1,Thank you,THANK-YOU,Greetings,test
+Greetings/55. Thank you/MVI_0060_.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_0061.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_0062.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_0063.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_0111.npy,1,Thank you,THANK-YOU,Greetings,test
+Greetings/55. Thank you/MVI_0112.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_0113.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_9948.npy,1,Thank you,THANK-YOU,Greetings,test
+Greetings/55. Thank you/MVI_9949.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_9950.npy,1,Thank you,THANK-YOU,Greetings,val
+Greetings/55. Thank you/MVI_9951.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_9984.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_9985.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_9986.npy,1,Thank you,THANK-YOU,Greetings,train
+Greetings/55. Thank you/MVI_9987.npy,1,Thank you,THANK-YOU,Greetings,val
+Jobs/84. Teacher/MVI_4457.npy,22,Teacher,TEACHER,Jobs,train
+Jobs/84. Teacher/MVI_4458.npy,22,Teacher,TEACHER,Jobs,train
+Jobs/84. Teacher/MVI_4459.npy,22,Teacher,TEACHER,Jobs,train
+Jobs/84. Teacher/MVI_4460.npy,22,Teacher,TEACHER,Jobs,train
+Jobs/84. Teacher/MVI_4744.npy,22,Teacher,TEACHER,Jobs,train
+Jobs/84. Teacher/MVI_4745.npy,22,Teacher,TEACHER,Jobs,train
+Jobs/84. Teacher/MVI_4746.npy,22,Teacher,TEACHER,Jobs,val
+Jobs/84. Teacher/MVI_5310.npy,22,Teacher,TEACHER,Jobs,test
+Jobs/84. Teacher/MVI_5311.npy,22,Teacher,TEACHER,Jobs,train
+Jobs/84. Teacher/MVI_5312.npy,22,Teacher,TEACHER,Jobs,train
+Jobs/84. Teacher/MVI_5313.npy,22,Teacher,TEACHER,Jobs,test
+Jobs/84. Teacher/MVI_8864.npy,22,Teacher,TEACHER,Jobs,train
+Jobs/84. Teacher/MVI_8865.npy,22,Teacher,TEACHER,Jobs,train
+Jobs/84. Teacher/MVI_8866.npy,22,Teacher,TEACHER,Jobs,train
+Jobs/87. Doctor/MVI_4470.npy,23,Doctor,DOCTOR,Jobs,train
+Jobs/87. Doctor/MVI_4471.npy,23,Doctor,DOCTOR,Jobs,test
+Jobs/87. Doctor/MVI_4472.npy,23,Doctor,DOCTOR,Jobs,train
+Jobs/87. Doctor/MVI_4473.npy,23,Doctor,DOCTOR,Jobs,train
+Jobs/87. Doctor/MVI_4754.npy,23,Doctor,DOCTOR,Jobs,val
+Jobs/87. Doctor/MVI_4755.npy,23,Doctor,DOCTOR,Jobs,train
+Jobs/87. Doctor/MVI_4757.npy,23,Doctor,DOCTOR,Jobs,train
+Jobs/87. Doctor/MVI_5322.npy,23,Doctor,DOCTOR,Jobs,train
+Jobs/87. Doctor/MVI_5323.npy,23,Doctor,DOCTOR,Jobs,test
+Jobs/87. Doctor/MVI_5324.npy,23,Doctor,DOCTOR,Jobs,train
+Jobs/87. Doctor/MVI_5325.npy,23,Doctor,DOCTOR,Jobs,train
+Jobs/87. Doctor/MVI_8874.npy,23,Doctor,DOCTOR,Jobs,train
+Jobs/87. Doctor/MVI_8875.npy,23,Doctor,DOCTOR,Jobs,train
+Jobs/87. Doctor/MVI_8876.npy,23,Doctor,DOCTOR,Jobs,train
+Jobs/92. Police/MVI_4491.npy,24,Police,POLICE,Jobs,train
+Jobs/92. Police/MVI_4492.npy,24,Police,POLICE,Jobs,train
+Jobs/92. Police/MVI_4493.npy,24,Police,POLICE,Jobs,train
+Jobs/92. Police/MVI_4494.npy,24,Police,POLICE,Jobs,train
+Jobs/92. Police/MVI_4773.npy,24,Police,POLICE,Jobs,train
+Jobs/92. Police/MVI_4774.npy,24,Police,POLICE,Jobs,train
+Jobs/92. Police/MVI_4775.npy,24,Police,POLICE,Jobs,test
+Jobs/92. Police/MVI_5346.npy,24,Police,POLICE,Jobs,test
+Jobs/92. Police/MVI_5347.npy,24,Police,POLICE,Jobs,val
+Jobs/92. Police/MVI_5348.npy,24,Police,POLICE,Jobs,test
+Jobs/92. Police/MVI_5349.npy,24,Police,POLICE,Jobs,train
+Jobs/92. Police/MVI_8890.npy,24,Police,POLICE,Jobs,train
+Jobs/92. Police/MVI_8891.npy,24,Police,POLICE,Jobs,train
+Jobs/92. Police/MVI_8892.npy,24,Police,POLICE,Jobs,train
+People/60. Mother/MVI_3760.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_3761.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_3762.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_3906.npy,11,Mother,MOTHER,People,test
+People/60. Mother/MVI_3907.npy,11,Mother,MOTHER,People,test
+People/60. Mother/MVI_3908.npy,11,Mother,MOTHER,People,val
+People/60. Mother/MVI_4057.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_4058.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_4059.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_4222.npy,11,Mother,MOTHER,People,val
+People/60. Mother/MVI_4937.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_4938.npy,11,Mother,MOTHER,People,test
+People/60. Mother/MVI_4939.npy,11,Mother,MOTHER,People,test
+People/60. Mother/MVI_5077.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_5078.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_5079.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_5224.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_5225.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_5226.npy,11,Mother,MOTHER,People,train
+People/60. Mother/MVI_8625.npy,11,Mother,MOTHER,People,train
+People/61. Father/MVI_3763.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_3764.npy,10,Father,FATHER,People,test
+People/61. Father/MVI_3765.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_3909.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_3910.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_3912.npy,10,Father,FATHER,People,val
+People/61. Father/MVI_4060.npy,10,Father,FATHER,People,test
+People/61. Father/MVI_4061.npy,10,Father,FATHER,People,test
+People/61. Father/MVI_4062.npy,10,Father,FATHER,People,test
+People/61. Father/MVI_4223.npy,10,Father,FATHER,People,val
+People/61. Father/MVI_4940.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_4941.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_4942.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_5080.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_5081.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_5082.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_5227.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_5228.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_5229.npy,10,Father,FATHER,People,train
+People/61. Father/MVI_8626.npy,10,Father,FATHER,People,train
+People/66. Brother/MVI_3778.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_3779.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_3780.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_3781.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_3927.npy,12,Brother,BROTHER,People,test
+People/66. Brother/MVI_3928.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_3929.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_4075.npy,12,Brother,BROTHER,People,test
+People/66. Brother/MVI_4076.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_4077.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_4230.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_4955.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_4956.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_4957.npy,12,Brother,BROTHER,People,val
+People/66. Brother/MVI_5095.npy,12,Brother,BROTHER,People,test
+People/66. Brother/MVI_5096.npy,12,Brother,BROTHER,People,test
+People/66. Brother/MVI_5097.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_5243.npy,12,Brother,BROTHER,People,val
+People/66. Brother/MVI_5244.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_5245.npy,12,Brother,BROTHER,People,train
+People/66. Brother/MVI_8631.npy,12,Brother,BROTHER,People,train
+People/67. Sister/MVI_3782.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_3784.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_3785.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_3930.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_3931.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_3932.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_4078.npy,13,Sister,SISTER,People,test
+People/67. Sister/MVI_4079.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_4080.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_4231.npy,13,Sister,SISTER,People,val
+People/67. Sister/MVI_4958.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_4959.npy,13,Sister,SISTER,People,test
+People/67. Sister/MVI_4960.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_5098.npy,13,Sister,SISTER,People,test
+People/67. Sister/MVI_5099.npy,13,Sister,SISTER,People,test
+People/67. Sister/MVI_5100.npy,13,Sister,SISTER,People,val
+People/67. Sister/MVI_5246.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_5247.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_5248.npy,13,Sister,SISTER,People,train
+People/67. Sister/MVI_8632.npy,13,Sister,SISTER,People,train
+Places/19. House/Extra/MVI_3439.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3267.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3268.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3269.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3270.npy,19,House,HOUSE,Places,test
+Places/19. House/MVI_3349.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3350.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3351.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3352.npy,19,House,HOUSE,Places,val
+Places/19. House/MVI_3435.npy,19,House,HOUSE,Places,test
+Places/19. House/MVI_3436.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3437.npy,19,House,HOUSE,Places,test
+Places/19. House/MVI_3438.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3513.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3514.npy,19,House,HOUSE,Places,test
+Places/19. House/MVI_3515.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3516.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3593.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3594.npy,19,House,HOUSE,Places,val
+Places/19. House/MVI_3595.npy,19,House,HOUSE,Places,train
+Places/19. House/MVI_3596.npy,19,House,HOUSE,Places,train
+Places/24. School/MVI_3290.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3291.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3292.npy,20,School,SCHOOL,Places,test
+Places/24. School/MVI_3293.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3371.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3372.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3373.npy,20,School,SCHOOL,Places,val
+Places/24. School/MVI_3374.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3456.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3457.npy,20,School,SCHOOL,Places,val
+Places/24. School/MVI_3458.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3459.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3535.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3536.npy,20,School,SCHOOL,Places,test
+Places/24. School/MVI_3537.npy,20,School,SCHOOL,Places,test
+Places/24. School/MVI_3538.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3614.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3615.npy,20,School,SCHOOL,Places,test
+Places/24. School/MVI_3616.npy,20,School,SCHOOL,Places,train
+Places/24. School/MVI_3617.npy,20,School,SCHOOL,Places,train
+Places/30. Hospital/MVI_3315.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3316.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3317.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3318.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3397.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3398.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3399.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3400.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3480.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3481.npy,21,Hospital,HOSPITAL,Places,test
+Places/30. Hospital/MVI_3482.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3483.npy,21,Hospital,HOSPITAL,Places,test
+Places/30. Hospital/MVI_3560.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3561.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3562.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3563.npy,21,Hospital,HOSPITAL,Places,val
+Places/30. Hospital/MVI_3638.npy,21,Hospital,HOSPITAL,Places,train
+Places/30. Hospital/MVI_3639.npy,21,Hospital,HOSPITAL,Places,test
+Places/30. Hospital/MVI_3640.npy,21,Hospital,HOSPITAL,Places,test
+Places/30. Hospital/MVI_3641.npy,21,Hospital,HOSPITAL,Places,train
+Pronouns/40. I/MVI_0001.npy,5,I,I,Pronouns,test
+Pronouns/40. I/MVI_0002.npy,5,I,I,Pronouns,test
+Pronouns/40. I/MVI_0003.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_0012.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_0013.npy,5,I,I,Pronouns,val
+Pronouns/40. I/MVI_0014.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_0064.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_0065.npy,5,I,I,Pronouns,test
+Pronouns/40. I/MVI_0066.npy,5,I,I,Pronouns,val
+Pronouns/40. I/MVI_9878.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_9879.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_9880.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_9881.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_9918.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_9919.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_9920.npy,5,I,I,Pronouns,test
+Pronouns/40. I/MVI_9922.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_9957.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_9958.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_9959.npy,5,I,I,Pronouns,train
+Pronouns/40. I/MVI_9995.npy,5,I,I,Pronouns,train
+Pronouns/41. you/MVI_0015.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_0016.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_0017.npy,6,You,YOU,Pronouns,test
+Pronouns/41. you/MVI_0067.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_0068.npy,6,You,YOU,Pronouns,val
+Pronouns/41. you/MVI_0069.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_9885.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_9886.npy,6,You,YOU,Pronouns,test
+Pronouns/41. you/MVI_9887.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_9888.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_9923.npy,6,You,YOU,Pronouns,test
+Pronouns/41. you/MVI_9924.npy,6,You,YOU,Pronouns,test
+Pronouns/41. you/MVI_9925.npy,6,You,YOU,Pronouns,val
+Pronouns/41. you/MVI_9926.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_9960.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_9961.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_9962.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_9996.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_9997.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_9998.npy,6,You,YOU,Pronouns,train
+Pronouns/41. you/MVI_9999.npy,6,You,YOU,Pronouns,train
+Pronouns/42. he/MVI_0005.npy,7,He,HE,Pronouns,test
+Pronouns/42. he/MVI_0006.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_0007.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_0008.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_0018.npy,7,He,HE,Pronouns,test
+Pronouns/42. he/MVI_0019.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_0020.npy,7,He,HE,Pronouns,test
+Pronouns/42. he/MVI_0070.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_0071.npy,7,He,HE,Pronouns,val
+Pronouns/42. he/MVI_0072.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_9889.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_9890.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_9891.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_9892.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_9927.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_9928.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_9930.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_9931.npy,7,He,HE,Pronouns,train
+Pronouns/42. he/MVI_9963.npy,7,He,HE,Pronouns,test
+Pronouns/42. he/MVI_9964.npy,7,He,HE,Pronouns,val
+Pronouns/42. he/MVI_9965.npy,7,He,HE,Pronouns,train
+Pronouns/43. she/MVI_0009.npy,8,She,SHE,Pronouns,val
+Pronouns/43. she/MVI_0010.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_0011.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_0012.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_0021.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_0022.npy,8,She,SHE,Pronouns,test
+Pronouns/43. she/MVI_0023.npy,8,She,SHE,Pronouns,test
+Pronouns/43. she/MVI_0073.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_0074.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_0075.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_9893.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_9894.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_9895.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_9896.npy,8,She,SHE,Pronouns,val
+Pronouns/43. she/MVI_9932.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_9933.npy,8,She,SHE,Pronouns,test
+Pronouns/43. she/MVI_9934.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_9935.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_9966.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_9967.npy,8,She,SHE,Pronouns,train
+Pronouns/43. she/MVI_9968.npy,8,She,SHE,Pronouns,test
+Pronouns/45. we/MVI_0017.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_0018.npy,9,We,WE,Pronouns,test
+Pronouns/45. we/MVI_0019.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_0020.npy,9,We,WE,Pronouns,val
+Pronouns/45. we/MVI_0027.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_0028.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_0029.npy,9,We,WE,Pronouns,test
+Pronouns/45. we/MVI_0079.npy,9,We,WE,Pronouns,test
+Pronouns/45. we/MVI_0080.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_0081.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_9901.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_9902.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_9903.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_9904.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_9940.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_9941.npy,9,We,WE,Pronouns,test
+Pronouns/45. we/MVI_9942.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_9943.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_9972.npy,9,We,WE,Pronouns,train
+Pronouns/45. we/MVI_9973.npy,9,We,WE,Pronouns,val
+Pronouns/45. we/MVI_9974.npy,9,We,WE,Pronouns,train

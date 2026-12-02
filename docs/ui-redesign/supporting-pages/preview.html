@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SignBridge AI — Supporting Pages Workspace Preview (Midnight Signal)</title>
+  <link rel="stylesheet" href="../../app/styles/midnight_signal.css">
+  <style>
+    body {
+      background-color: var(--sb-canvas);
+      color: var(--sb-text-primary);
+      font-family: var(--sb-font-sans);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      min-height: 100vh;
+    }
+    .preview-sidebar {
+      width: 250px;
+      background-color: var(--sb-sidebar);
+      border-right: 1px solid var(--sb-border);
+      padding: 20px 16px;
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+    }
+    .preview-main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+    }
+    .preview-topbar {
+      height: 56px;
+      background-color: var(--sb-sidebar);
+      border-bottom: 1px solid var(--sb-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+    }
+    .preview-content {
+      padding: 24px 32px;
+      max-width: 1400px;
+      margin: 0 auto;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .preview-tab-row {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--sb-border);
+      padding-bottom: 8px;
+    }
+    .preview-tab {
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--sb-text-muted);
+      background: transparent;
+      border: 1px solid transparent;
+    }
+    .preview-tab.active {
+      color: var(--sb-primary);
+      background: rgba(56, 207, 255, 0.08);
+      border-color: rgba(56, 207, 255, 0.2);
+    }
+    .table-container {
+      background: var(--sb-surface);
+      border: 1px solid var(--sb-border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+    th {
+      background: #1B2740;
+      color: #9BAAC2;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--sb-border);
+    }
+    td {
+      padding: 12px 16px;
+      border-bottom: 1px solid rgba(38, 51, 76, 0.4);
+      color: #F5F7FC;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    tr:hover td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="preview-sidebar">
+    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 24px;">
+      <div style="width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(135deg, #38CFFF, #7167FF); display: flex; align-items: center; justify-content: center; font-weight: bold; color: #0B1020;">SB</div>
+      <div>
+        <div style="font-weight: 700; font-size: 14px; color: #F5F7FC;">SignBridge AI</div>
+        <div style="font-size: 10px; color: #75839A;">ISL Studio v1.0.0</div>
+      </div>
+    </div>
+    <div style="font-size: 10px; font-weight: 700; color: #75839A; text-transform: uppercase; margin-bottom: 8px;">Workspace</div>
+    <div style="display: flex; flex-direction: column; gap: 4px;">
+      <div style="padding: 8px 12px; border-radius: 6px; font-size: 13px; color: #9BAAC2;">Overview</div>
+      <div style="padding: 8px 12px; border-radius: 6px; font-size: 13px; color: #9BAAC2;">Live Translate</div>
+      <div style="padding: 8px 12px; border-radius: 6px; font-size: 13px; color: #9BAAC2;">Upload Video</div>
+      <div style="padding: 8px 12px; border-radius: 6px; font-size: 13px; color: #38CFFF; background: rgba(56, 207, 255, 0.08); font-weight: 600; border-left: 3px solid #38CFFF;">History</div>
+      <div style="padding: 8px 12px; border-radius: 6px; font-size: 13px; color: #9BAAC2;">Model Evaluation</div>
+      <div style="padding: 8px 12px; border-radius: 6px; font-size: 13px; color: #9BAAC2;">Settings</div>
+    </div>
+  </aside>
+
+  <!-- Main View -->
+  <main class="preview-main">
+    <header class="preview-topbar">
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <span style="font-size: 12px; color: #9BAAC2;">Studio /</span>
+        <span style="font-size: 12px; color: #F5F7FC; font-weight: 600;">Supporting Workspaces Suite</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <span class="sb-badge sb-badge-cyan"><span class="sb-badge-dot"></span> NVIDIA RTX 4050</span>
+        <span class="sb-badge sb-badge-success"><span class="sb-badge-dot"></span> 2,530,801 Params</span>
+      </div>
+    </header>
+
+    <div class="preview-content">
+      <!-- Section 1: Recognition History -->
+      <section style="margin-bottom: 48px;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px;">
+          <div>
+            <div style="font-size: 11px; font-weight: 700; color: #38CFFF; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px;">
+              PAGE 1 / RECOGNITION HISTORY
+            </div>
+            <h2 style="font-size: 22px; font-weight: 700; color: #F5F7FC; margin: 0;">Recognition History &amp; Auditing</h2>
+            <p style="font-size: 13px; color: #9BAAC2; margin: 4px 0 0 0;">Unified session activity log of confirmed ISL signs from live webcam and video upload streams.</p>
+          </div>
+          <span class="sb-badge sb-badge-cyan"><span class="sb-badge-dot"></span> Session Auditing</span>
+        </div>
+
+        <!-- Metrics Row -->
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px;">
+          <div class="sb-metric-card">
+            <div class="sb-metric-label">Total Gestures</div>
+            <div class="sb-metric-value">42</div>
+            <div class="sb-metric-subtext">Logged Events</div>
+          </div>
+          <div class="sb-metric-card">
+            <div class="sb-metric-label">Confirmed Results</div>
+            <div class="sb-metric-value" style="color: #45D6A0;">39</div>
+            <div class="sb-metric-subtext">93% Verified</div>
+          </div>
+          <div class="sb-metric-card">
+            <div class="sb-metric-label">Unique Signs</div>
+            <div class="sb-metric-value">12</div>
+            <div class="sb-metric-subtext">Vocabulary Coverage</div>
+          </div>
+          <div class="sb-metric-card">
+            <div class="sb-metric-label">Translated Sentence</div>
+            <div class="sb-metric-value" style="color: #38CFFF; font-size: 15px;">"Hello, how are you?"</div>
+            <div class="sb-metric-subtext">Gloss Assembly</div>
+          </div>
+        </div>
+
+        <!-- History Table -->
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Source</th>
+                <th>ISL Sign</th>
+                <th>Confidence</th>
+                <th>Status</th>
+                <th>English Translation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="font-family: monospace; color: #9BAAC2;">16:21:44</td>
+                <td><span class="sb-badge sb-badge-cyan">Live Webcam</span></td>
+                <td><strong style="color: #F5F7FC;">Hello</strong></td>
+                <td style="font-family: monospace; color: #38CFFF;">94.2%</td>
+                <td><span class="sb-badge sb-badge-success"><span class="sb-badge-dot"></span> Confirmed</span></td>
+                <td style="color: #9BAAC2;">"Hello!"</td>
+              </tr>
+              <tr>
+                <td style="font-family: monospace; color: #9BAAC2;">16:20:12</td>
+                <td><span class="sb-badge sb-badge-indigo">Video Upload</span></td>
+                <td><strong style="color: #F5F7FC;">How are you</strong></td>
+                <td style="font-family: monospace; color: #38CFFF;">88.6%</td>
+                <td><span class="sb-badge sb-badge-success"><span class="sb-badge-dot"></span> Confirmed</span></td>
+                <td style="color: #9BAAC2;">"How are you?"</td>
+              </tr>
+              <tr>
+                <td style="font-family: monospace; color: #9BAAC2;">16:18:55</td>
+                <td><span class="sb-badge sb-badge-cyan">Live Webcam</span></td>
+                <td><strong style="color: #F5F7FC;">Thank you</strong></td>
+                <td style="font-family: monospace; color: #38CFFF;">96.1%</td>
+                <td><span class="sb-badge sb-badge-success"><span class="sb-badge-dot"></span> Confirmed</span></td>
+                <td style="color: #9BAAC2;">"Thank you!"</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 2: Model Evaluation -->
+      <section style="margin-bottom: 48px;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px;">
+          <div>
+            <div style="font-size: 11px; font-weight: 700; color: #38CFFF; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px;">
+              PAGE 2 / MODEL EVALUATION
+            </div>
+            <h2 style="font-size: 22px; font-weight: 700; color: #F5F7FC; margin: 0;">Offline Model Evaluation &amp; Benchmarks</h2>
+            <p style="font-size: 13px; color: #9BAAC2; margin: 4px 0 0 0;">Inspect verified held-out benchmark results, 25×25 confusion matrix, and training progression.</p>
+          </div>
+          <span class="sb-badge sb-badge-cyan"><span class="sb-badge-dot"></span> Offline Model Evaluation</span>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-bottom: 20px;">
+          <div class="sb-metric-card">
+            <div class="sb-metric-label">Top-1 Accuracy</div>
+            <div class="sb-metric-value" style="color: #45D6A0;">93.68%</div>
+            <div class="sb-metric-subtext">89 / 95 Correct</div>
+          </div>
+          <div class="sb-metric-card">
+            <div class="sb-metric-label">Top-3 Accuracy</div>
+            <div class="sb-metric-value" style="color: #38CFFF;">98.95%</div>
+            <div class="sb-metric-subtext">94 / 95 in Top 3</div>
+          </div>
+          <div class="sb-metric-card">
+            <div class="sb-metric-label">Macro Precision</div>
+            <div class="sb-metric-value">0.95</div>
+            <div class="sb-metric-subtext">Balanced Across 25</div>
+          </div>
+          <div class="sb-metric-card">
+            <div class="sb-metric-label">Macro Recall</div>
+            <div class="sb-metric-value">0.94</div>
+            <div class="sb-metric-subtext">Low False Negatives</div>
+          </div>
+          <div class="sb-metric-card">
+            <div class="sb-metric-label">Macro F1-Score</div>
+            <div class="sb-metric-value">0.93</div>
+            <div class="sb-metric-subtext">Harmonic Mean</div>
+          </div>
+          <div class="sb-metric-card">
+            <div class="sb-metric-label">Held-Out Test</div>
+            <div class="sb-metric-value">95</div>
+            <div class="sb-metric-subtext">Unseen Video Clips</div>
+          </div>
+        </div>
+
+        <div style="background-color: var(--sb-surface); border: 1px solid var(--sb-border); border-radius: 8px; padding: 16px; margin-bottom: 20px;">
+          <div style="font-size: 13px; font-weight: 700; color: #F5F7FC; margin-bottom: 6px;">Exact Trainable Parameters: 2,530,801</div>
+          <div style="font-size: 12px; color: #9BAAC2;">
+            Resolved parameter discrepancy: Production checkpoint contains exactly 2,530,801 trainable parameters and 2,531,314 total tensors (including BatchNorm1d running stats). 18 out of 25 classes achieved 1.00 Precision and Recall.
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Settings -->
+      <section>
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px;">
+          <div>
+            <div style="font-size: 11px; font-weight: 700; color: #38CFFF; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px;">
+              PAGE 3 / SETTINGS
+            </div>
+            <h2 style="font-size: 22px; font-weight: 700; color: #F5F7FC; margin: 0;">Application Settings &amp; Runtime Control</h2>
+            <p style="font-size: 13px; color: #9BAAC2; margin: 4px 0 0 0;">Manage detection sensitivity presets, camera mirrors, and hardware telemetry.</p>
+          </div>
+          <span class="sb-badge sb-badge-cyan"><span class="sb-badge-dot"></span> System Control</span>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 200px 1fr; gap: 24px;">
+          <!-- Left Sub-Nav -->
+          <div style="display: flex; flex-direction: column; gap: 4px;">
+            <div style="padding: 8px 12px; border-radius: 6px; font-size: 13px; color: #38CFFF; background: rgba(56, 207, 255, 0.08); font-weight: 600;">Recognition &amp; Debouncer</div>
+            <div style="padding: 8px 12px; border-radius: 6px; font-size: 13px; color: #9BAAC2;">Camera &amp; Video</div>
+            <div style="padding: 8px 12px; border-radius: 6px; font-size: 13px; color: #9BAAC2;">General Preferences</div>
+            <div style="padding: 8px 12px; border-radius: 6px; font-size: 13px; color: #9BAAC2;">Hardware &amp; Telemetry</div>
+            <div style="padding: 8px 12px; border-radius: 6px; font-size: 13px; color: #9BAAC2;">Data &amp; Privacy</div>
+          </div>
+
+          <!-- Right Content -->
+          <div class="sb-settings-group-card">
+            <div class="sb-settings-group-title">Detection Sensitivity Presets</div>
+            <div class="sb-settings-group-desc">Presets automatically calibrate confidence, margin, and stability frame counts.</div>
+            <div style="display: flex; gap: 12px; margin-bottom: 20px;">
+              <span class="sb-badge sb-badge-cyan">Balanced (0.65 / 0.15 / 3 frames)</span>
+              <span class="sb-badge sb-badge-gray">High Precision (0.75 / 0.20 / 4 frames)</span>
+              <span class="sb-badge sb-badge-gray">Fast Response (0.55 / 0.10 / 2 frames)</span>
+            </div>
+            <div class="sb-settings-row">
+              <div>
+                <div class="sb-settings-row-label">Minimum Softmax Confidence Threshold</div>
+                <div class="sb-settings-row-subtext">Currently configured: 65%</div>
+              </div>
+              <span style="font-family: monospace; color: #38CFFF; font-weight: 600;">0.65</span>
+            </div>
+            <div class="sb-settings-row">
+              <div>
+                <div class="sb-settings-row-label">Top-1 / Top-2 Margin Threshold</div>
+                <div class="sb-settings-row-subtext">Currently configured: 15%</div>
+              </div>
+              <span style="font-family: monospace; color: #38CFFF; font-weight: 600;">0.15</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>

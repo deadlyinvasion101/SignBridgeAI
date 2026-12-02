@@ -1,0 +1,69 @@
+{
+  "spec_name": "SignBridgeAI_P12_12_Dual_Evaluation_Protocols",
+  "spec_version": "1.0.0",
+  "status": "PLANNED_SPECIFICATION_ONLY_NO_MODEL_TRAINED",
+  "strict_reporting_rule": "Protocol A and Protocol B MUST use separate manifest CSV files, separate train/val/test partitions, and separate evaluation tables. NEVER average or merge Protocol A and Protocol B metrics into one combined headline score.",
+  "protocol_a_unseen_signer": {
+    "manifest_filename_planned": "datasets/metadata/p12_12/manifests/protocol_a_unseen_signer_manifest.csv",
+    "capability_measured": "Cross-signer visual-temporal generalization: whether the Stage A visual encoder and CTC decoder recognize known continuous ISL lexical signs and word order when signed by completely unseen human signers (anatomy, signing speed, clothes, and regional style differences).",
+    "prompt_overlap_policy": "Substantially overlapping prompt set (~40-50 shared everyday prompts across all cohort signers) so lexical error is not confounded with completely unseen vocabulary.",
+    "split_allocation_for_5_signers": {
+      "train_signers": "3 signers (~60% of signer cohort; e.g., 2 native deaf + 1 CODA/certified interpreter, OR 3 native deaf if 5 total)",
+      "val_signer": "1 completely held-out signer (20%; prefer native deaf)",
+      "test_signer": "1 completely held-out signer (20%; MUST be native deaf)"
+    },
+    "split_allocation_for_4_signers_minimum": {
+      "train_signers": "2 signers (e.g., 1-2 native deaf + 0-1 CODA/interpreter)",
+      "val_signer": "1 completely held-out signer (prefer native deaf)",
+      "test_signer": "1 completely held-out native deaf signer",
+      "mandatory_limitation_disclosure": "If only 3 native deaf signers participate total (e.g. 1 native deaf in train + 1 val + 1 test, or 2+1 split), reports MUST explicitly disclose the limited training native-signer diversity as a primary limitation."
+    },
+    "leakage_prohibitions": [
+      "Zero utterances and zero secondary camera views from val_signer or test_signer may appear in train.",
+      "Secondary oblique camera views (30-45 deg) of a training signer MUST remain strictly in train and NEVER cross into val/test.",
+      "Metrics reported separately for: held-out val TER/WER/ExactMatch and unseen native-deaf test TER/WER/ExactMatch."
+    ]
+  },
+  "protocol_b_unseen_sentence": {
+    "manifest_filename_planned": "datasets/metadata/p12_12/manifests/protocol_b_unseen_sentence_manifest.csv",
+    "capability_measured": "Compositional sentence & syntax generalization: whether Stage A can recombine learned ISL signs into unseen multi-sign sentences and novel gloss sequences rather than memorizing fixed whole-sentence templates.",
+    "split_allocation_global_by_sentence_id": {
+      "train_ratio": 0.70,
+      "val_ratio": 0.15,
+      "test_ratio": 0.15,
+      "target_counts_for_50_prompts": {
+        "train_sentence_ids": 35,
+        "val_sentence_ids": 7,
+        "test_sentence_ids": 8
+      }
+    },
+    "grouping_and_leakage_prohibitions": [
+      "Partition strictly by canonical sentence_prompt_id BEFORE expanding across signers, takes, or camera angles.",
+      "All takes and all synchronized frontal + oblique camera views belonging to the same sentence_prompt_id MUST fall into the exact same partition.",
+      "Any gloss token appearing in val/test that is absent from train MUST be logged separately under OOV_rate vs in-vocabulary TER (never silently dropped or evaluated with train-only leakage)."
+    ]
+  },
+  "required_manifest_columns_both_protocols": [
+    "sample_id",
+    "original_video_ref",
+    "signer_id",
+    "native_signer_status",
+    "signer_consent_status",
+    "sentence_prompt_id",
+    "camera_viewpoint",
+    "synchronized_group_id",
+    "frame_count",
+    "fps",
+    "duration_sec",
+    "raw_ordered_isl_gloss",
+    "canonical_ordered_isl_gloss",
+    "english_translation",
+    "annotator_id",
+    "qa_reviewer_id",
+    "verification_status",
+    "split",
+    "license_and_usage_permission",
+    "feature_schema_version",
+    "has_verified_gloss_timestamps"
+  ]
+}

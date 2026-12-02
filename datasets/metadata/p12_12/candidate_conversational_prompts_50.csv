@@ -1,0 +1,51 @@
+prompt_id,domain_category,complexity,english_prompt,expected_theme_gloss_hints_for_prompt_design_only,pre_assumed_ordered_isl_gloss_STATUS
+P01,Greetings and introductions,short,Hello how are you today?,HELLO HOW YOU TODAY,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P02,Greetings and introductions,short,My name is ____ and I live in ____.,MY NAME PLACE LIVE,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P03,Greetings and introductions,short,Nice to meet you please sit down.,NICE MEET YOU PLEASE SIT,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P04,Greetings and introductions,multi_clause,Could you please sign slower because I am still learning?,PLEASE SIGN SLOW I LEARN,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P05,Greetings and introductions,multi_clause,Excuse me are you deaf or can you understand ISL?,EXCUSE ME YOU DEAF UNDERSTAND ISL,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P06,Pronouns and people,short,He is my elder brother and she is my friend.,HE MY BROTHER SHE FRIEND,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P07,Pronouns and people,short,Who told you about our meeting?,WHO TELL YOU MEETING,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P08,Pronouns and people,multi_clause,We are waiting for my teacher because she has the books.,WE WAIT TEACHER SHE HAVE BOOK,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P09,Pronouns and people,multi_clause,Do not blame him because he tried to help everyone.,DO NOT BLAME HIM HE TRY HELP ALL,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P10,Pronouns and people,multi_clause,My parents will visit our college tomorrow morning.,MY PARENTS COME COLLEGE TOMORROW MORNING,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P11,Daily activities,short,I wake up at six o'clock every morning.,I WAKE_UP SIX MORNING,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P12,Daily activities,short,Please turn off the light before you sleep.,PLEASE LIGHT OFF BEFORE SLEEP,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P13,Daily activities,multi_clause,After finishing my work I wash my hands and eat dinner.,WORK FINISH HANDS WASH FOOD EAT,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P14,Daily activities,multi_clause,I am tired today so I will rest at home.,TODAY I TIRED HOME REST,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P15,Daily activities,multi_clause,Yesterday I cleaned my room and washed my clothes.,YESTERDAY ROOM CLEAN CLOTHES WASH,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P16,Food and family,short,I am hungry please give me some food.,I HUNGRY PLEASE GIVE FOOD,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P17,Food and family,short,Mother is cooking rice and vegetables in the kitchen.,MOTHER RICE VEGETABLE COOK KITCHEN,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P18,Food and family,short,Could you pour some cold water into this glass?,PLEASE COLD WATER POUR GLASS,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P19,Food and family,multi_clause,My grandfather likes hot tea without sugar every evening.,GRANDFATHER EVENING HOT TEA SUGAR NO LIKE,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P20,Food and family,multi_clause,Did you eat breakfast before leaving home today?,TODAY HOME LEAVE BEFORE BREAKFAST EAT FINISH,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P21,Directions and travel,short,Where is the nearest railway station?,NEAR TRAIN STATION WHERE,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P22,Directions and travel,short,When will the next train arrive at platform two?,NEXT TRAIN PLATFORM TWO COME WHEN,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P23,Directions and travel,multi_clause,Go straight turn left at the traffic signal and you will see the bank.,GO STRAIGHT SIGNAL LEFT TURN BANK SEE,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P24,Directions and travel,multi_clause,How long does it take to reach the airport by bus?,BUS AIRPORT REACH TIME HOW MUCH,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P25,Directions and travel,multi_clause,My friend came by train yesterday because the bus was cancelled.,BUS CANCEL MY FRIEND YESTERDAY TRAIN COME,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P26,Education and campus life,short,Which college or school do you study in?,YOU WHICH COLLEGE SCHOOL STUDY,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P27,Education and campus life,short,I am sitting in the classroom right now.,NOW I CLASSROOM SIT,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P28,Education and campus life,multi_clause,Can you repeat that explanation because I did not understand?,YOU REPEAT PLEASE I UNDERSTAND NOT,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P29,Education and campus life,multi_clause,Our computer exam starts next Monday at ten o'clock.,NEXT MONDAY TEN CLOCK COMPUTER EXAM START,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P30,Education and campus life,multi_clause,Please share the notes with me after class finishes.,CLASS FINISH AFTER NOTES SHARE ME,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P31,Healthcare and everyday needs,short,I have fever and headache since yesterday night.,YESTERDAY NIGHT FEVER HEADACHE HAVE,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P32,Healthcare and everyday needs,short,Where can I buy this medicine near here?,NEAR HERE MEDICINE BUY WHERE,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P33,Healthcare and everyday needs,multi_clause,Take this medicine twice a day after eating food.,FOOD EAT AFTER MEDICINE TWO TIMES TAKE,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P34,Healthcare and everyday needs,multi_clause,The doctor told me to drink more water and sleep early.,DOCTOR TELL MORE WATER DRINK EARLY SLEEP,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P35,Healthcare and everyday needs,multi_clause,I need help because my phone battery is completely dead.,MY PHONE BATTERY FINISH HELP NEED,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P36,Questions and responses,short,What are you doing right now?,NOW YOU DO WHAT,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P37,Questions and responses,short,What is your phone number please?,YOUR PHONE NUMBER WHAT,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P38,Questions and responses,short,I do not agree with that decision.,THAT DECISION I AGREE NOT,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P39,Questions and responses,multi_clause,Why are you angry tell me the truth please.,YOU ANGRY WHY PLEASE TRUTH TELL,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P40,Questions and responses,multi_clause,I am not sure yet so please give me some time to think.,NOW I SURE NOT TIME GIVE THINK,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P41,Time and scheduling,short,Are you free this Saturday evening?,SATURDAY EVENING YOU FREE,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P42,Time and scheduling,short,He is already on the way and will arrive soon.,HE ON WAY SOON COME,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P43,Time and scheduling,multi_clause,Let us meet tomorrow afternoon at three o'clock outside the library.,TOMORROW AFTERNOON THREE CLOCK LIBRARY OUTSIDE MEET,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P44,Time and scheduling,multi_clause,Please wait five minutes while I check my calendar.,FIVE MINUTE WAIT I CALENDAR CHECK,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P45,Time and scheduling,multi_clause,Last week we finished the project on time.,LAST WEEK WE PROJECT TIME FINISH,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P46,Feelings, descriptions and requests,short,I am very happy to hear your good news.,YOUR GOOD NEWS HEAR I VERY HAPPY,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P47,Feelings, descriptions and requests,short,Do not worry everything will be fine soon.,DO NOT WORRY ALL FINE SOON,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P48,Feelings, descriptions and requests,short,This quiet place is very clean and beautiful.,THIS QUIET PLACE CLEAN BEAUTIFUL,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P49,Feelings, descriptions and requests,multi_clause,Thank you so much for helping me when I was in trouble.,I TROUBLE TIME YOU HELP THANK YOU MUCH,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING
+P50,Feelings, descriptions and requests,multi_clause,Could you please do me a favour and speak softly here?,HERE PLEASE FAVOUR SPEAK SOFTLY,MUST_BE_TRANSCRIBED_FROM_ACTUAL_SIGNING

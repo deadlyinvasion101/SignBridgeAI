@@ -1,0 +1,26 @@
+class_id,sign_label,available_samples,selected,selection_reason
+0,Hello,21,True,Foundational universal greeting; high frequency in daily communication; balanced 21 samples across signers.
+1,Thank you,21,True,Core polite closing gesture; essential social expression; verified 21 samples across signers.
+2,How are you,21,True,Common conversational inquiry sign; multi-gesture question sequence; verified 21 samples.
+3,Alright,21,True,Standard conversational affirmative response; distinct handshape and motion; verified 21 samples.
+4,Good Morning,21,True,Standard time-based greeting; two-phase gesture; verified 21 samples.
+5,I,21,True,Primary singular first-person pronoun; critical for self-reference and sentence construction; 21 samples.
+6,You,21,True,Primary second-person pronoun; essential deictic reference sign; verified 21 samples.
+7,He,21,True,Third-person singular masculine pronoun; verified 21 samples.
+8,She,21,True,Third-person singular feminine pronoun; verified 21 samples.
+9,We,21,True,First-person plural pronoun; sweeping collective gesture; verified 21 samples.
+10,Father,20,True,Core family kinship sign; forehead location marker; verified 20 samples.
+11,Mother,20,True,Core family kinship sign; chin/cheek location marker; verified 20 samples.
+12,Brother,21,True,Kinship sibling sign; compound gesture; verified 21 samples.
+13,Sister,20,True,Kinship sibling sign; gender-distinguished compound gesture; verified 20 samples.
+14,Happy,21,True,Fundamental positive emotion adjective; open-hand upward facial motion; verified 21 samples.
+15,Good,21,True,Universal positive evaluation adjective; thumb handshape gesture; verified 21 samples.
+16,Bad,21,True,Universal negative evaluation adjective; downward directional gesture; verified 21 samples.
+17,Hot,21,True,Common physical condition/temperature descriptor; mouth-level fanning motion; verified 21 samples.
+18,Cold,20,True,Common physical condition/temperature descriptor; shivering fist gesture; verified 20 samples.
+19,House,21,True,Fundamental location/habitation noun; peaked roof two-handed formation; verified 21 samples.
+20,School,20,True,Essential public institution noun; book/study mimicry gesture; verified 20 samples.
+21,Hospital,20,True,Critical healthcare/emergency facility noun; red-cross arm marking gesture; verified 20 samples.
+22,Teacher,14,True,Common profession noun; instruction/board-pointing gesture; verified 14 samples.
+23,Doctor,14,True,Essential healthcare profession noun; stethoscope/pulse-check gesture; verified 14 samples.
+24,Police,14,True,Essential civic protection profession noun; cap/salute gesture; verified 14 samples.

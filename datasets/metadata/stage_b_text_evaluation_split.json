@@ -1,0 +1,1402 @@
+[
+  {
+    "normalized_english": "apple are nutricious",
+    "canonical_sentence_id": "islvt_s046",
+    "canonical_gloss": "apple in vitamin-mineral have",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "are you free today",
+    "canonical_sentence_id": "csltr_are_you_free_today",
+    "canonical_gloss": "YOU FREE TODAY",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "are you hiding something",
+    "canonical_sentence_id": "csltr_are_you_hiding_something",
+    "canonical_gloss": "YOU HIDE SOMETHING",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "aunty is watring plants",
+    "canonical_sentence_id": "islvt_s008",
+    "canonical_gloss": "aunty plants water",
+    "sources": "islvt",
+    "sample_count": 1,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "baby is cute",
+    "canonical_sentence_id": "islvt_s014",
+    "canonical_gloss": "baby cute",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "birds fly in sky",
+    "canonical_sentence_id": "islvt_s071",
+    "canonical_gloss": "birds sky fly",
+    "sources": "islvt",
+    "sample_count": 1,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "black eyes",
+    "canonical_sentence_id": "islvt_s043",
+    "canonical_gloss": "eyescolor black",
+    "sources": "islvt",
+    "sample_count": 1,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "boy is short",
+    "canonical_sentence_id": "islvt_s005",
+    "canonical_gloss": "boy short",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "bring water for me",
+    "canonical_sentence_id": "csltr_bring_water_for_me",
+    "canonical_gloss": "BRING WATER ME",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "can i help you",
+    "canonical_sentence_id": "csltr_can_i_help_you",
+    "canonical_gloss": "I HELP YOU",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "can you repeat that please",
+    "canonical_sentence_id": "csltr_can_you_repeat_that_please",
+    "canonical_gloss": "YOU REPEAT PLEASE",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "cat is apet animal",
+    "canonical_sentence_id": "islvt_s069",
+    "canonical_gloss": "Cat  apet animal",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "cereals have protein",
+    "canonical_sentence_id": "islvt_s052",
+    "canonical_gloss": "cereals protein have",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "cheese toppings are good",
+    "canonical_sentence_id": "islvt_s047",
+    "canonical_gloss": "cheese topings good",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "children like to drink milk",
+    "canonical_sentence_id": "islvt_s036",
+    "canonical_gloss": "children milk drink like",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "christmas is a month of celebration",
+    "canonical_sentence_id": "islvt_s023",
+    "canonical_gloss": "christmas month celebration",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "clean the floor",
+    "canonical_sentence_id": "islvt_s080",
+    "canonical_gloss": "floor clean",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "clean yourteeth",
+    "canonical_sentence_id": "islvt_s079",
+    "canonical_gloss": "your Teeth clean",
+    "sources": "islvt",
+    "sample_count": 1,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "clothes are old",
+    "canonical_sentence_id": "islvt_s056",
+    "canonical_gloss": "clothes old",
+    "sources": "islvt",
+    "sample_count": 1,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "coffee is hot",
+    "canonical_sentence_id": "islvt_s037",
+    "canonical_gloss": "coffee hot",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "coins are too many",
+    "canonical_sentence_id": "islvt_s065",
+    "canonical_gloss": "coins many too",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "comb your hair",
+    "canonical_sentence_id": "csltr_comb_your_hair",
+    "canonical_gloss": "COMB YOU HAIR",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "congratulations",
+    "canonical_sentence_id": "csltr_congratulations",
+    "canonical_gloss": "CONGRATULATIIONS",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "cookies are fresh",
+    "canonical_sentence_id": "islvt_s055",
+    "canonical_gloss": "cookies fresh",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "cookies are stale",
+    "canonical_sentence_id": "islvt_s054",
+    "canonical_gloss": "cookies stale",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "could you please talk slower",
+    "canonical_sentence_id": "csltr_could_you_please_talk_slower",
+    "canonical_gloss": "YOU PLEASE TALK SLOWER",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "cup is of white colour",
+    "canonical_sentence_id": "islvt_s051",
+    "canonical_gloss": "Cup color white light",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "curd is sweet",
+    "canonical_sentence_id": "islvt_s038",
+    "canonical_gloss": "curd sweet",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "do me a favour",
+    "canonical_sentence_id": "csltr_do_me_a_favour",
+    "canonical_gloss": "DO ME FAVOUR",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "do not abuse him",
+    "canonical_sentence_id": "csltr_do_not_abuse_him",
+    "canonical_gloss": "DONOT ABUSE HIM",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "do not be stubborn",
+    "canonical_sentence_id": "csltr_do_not_be_stubborn",
+    "canonical_gloss": "DONOT BE STUBBORN",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "do not hurt me",
+    "canonical_sentence_id": "csltr_do_not_hurt_me",
+    "canonical_gloss": "DONOT HURT ME",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "do not make me angry",
+    "canonical_sentence_id": "csltr_do_not_make_me_angry",
+    "canonical_gloss": "DO NOT MAKE ME ANGRY",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "do not take it to the heart",
+    "canonical_sentence_id": "csltr_do_not_take_it_to_the_heart",
+    "canonical_gloss": "DO NOT TAKE IT HEART",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "do not worry",
+    "canonical_sentence_id": "csltr_do_not_worry",
+    "canonical_gloss": "DO NOT WORRY",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "do you need something",
+    "canonical_sentence_id": "csltr_do_you_need_something",
+    "canonical_gloss": "DO YOU NEED SOMETHING",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "dog is a pet animal",
+    "canonical_sentence_id": "islvt_s070",
+    "canonical_gloss": "dog  pet animal",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "dollars are american currency",
+    "canonical_sentence_id": "islvt_s064",
+    "canonical_gloss": "Money american use dollars",
+    "sources": "islvt",
+    "sample_count": 1,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "eggs are white",
+    "canonical_sentence_id": "islvt_s039",
+    "canonical_gloss": "egg white",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "familly is big",
+    "canonical_sentence_id": "islvt_s003",
+    "canonical_gloss": "family big",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "finish your work",
+    "canonical_sentence_id": "islvt_s028",
+    "canonical_gloss": "you work finish",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "food is tastty",
+    "canonical_sentence_id": "islvt_s031",
+    "canonical_gloss": "food taste good",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "girl is hungry",
+    "canonical_sentence_id": "islvt_s006",
+    "canonical_gloss": "girl hungry",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "go and sleep",
+    "canonical_sentence_id": "csltr_go_and_sleep",
+    "canonical_gloss": "GO SLEEP",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "grand mother is going to market",
+    "canonical_sentence_id": "islvt_s011",
+    "canonical_gloss": "grand mother market go",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "grandfather is sick",
+    "canonical_sentence_id": "islvt_s010",
+    "canonical_gloss": "grandfather sick",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "grandmother had gone to market",
+    "canonical_sentence_id": "islvt_s013",
+    "canonical_gloss": "before grand mother market go finish",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "grandmother will go the market",
+    "canonical_sentence_id": "islvt_s012",
+    "canonical_gloss": "grandmother market go will",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "had your food",
+    "canonical_sentence_id": "csltr_had_your_food",
+    "canonical_gloss": "YOUR FOOD",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "he came by train",
+    "canonical_sentence_id": "csltr_he_came_by_train",
+    "canonical_gloss": "HE CAME TRAIN",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "he drinks too much",
+    "canonical_sentence_id": "islvt_s048",
+    "canonical_gloss": "he drink more",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "he is going into the room",
+    "canonical_sentence_id": "csltr_he_is_going_into_the_room",
+    "canonical_gloss": "HE GO  INTO  ROOM",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "he is on the way",
+    "canonical_sentence_id": "csltr_he_is_on_the_way",
+    "canonical_gloss": "HE ON WAY",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "he she is my friend",
+    "canonical_sentence_id": "csltr_he_she_is_my_friend",
+    "canonical_gloss": "HE SHE MY FRIEND",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "he will comb his hair",
+    "canonical_sentence_id": "islvt_s076",
+    "canonical_gloss": "his hair  comb will",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "health is important",
+    "canonical_sentence_id": "islvt_s061",
+    "canonical_gloss": "Health important",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "hello how are you",
+    "canonical_sentence_id": "islvt_s001",
+    "canonical_gloss": "hello you how?",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "help me",
+    "canonical_sentence_id": "csltr_help_me",
+    "canonical_gloss": "HELP ME",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "hi how are you",
+    "canonical_sentence_id": "csltr_hi_how_are_you",
+    "canonical_gloss": "HI HOW YOU",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "how are things",
+    "canonical_sentence_id": "csltr_how_are_things",
+    "canonical_gloss": "HOW THINGS",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "how can i help you",
+    "canonical_sentence_id": "csltr_how_can_i_help_you",
+    "canonical_gloss": "HOW I HELP YOU",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "how can i trust you",
+    "canonical_sentence_id": "csltr_how_can_i_trust_you",
+    "canonical_gloss": "HOW I TRUST YOU",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "how dare you",
+    "canonical_sentence_id": "csltr_how_dare_you",
+    "canonical_gloss": "HOW DARE YOU",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "how old are you",
+    "canonical_sentence_id": "csltr_how_old_are_you",
+    "canonical_gloss": "HOW OLD YOU",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am afraid of that",
+    "canonical_sentence_id": "csltr_i_am_afraid_of_that",
+    "canonical_gloss": "I AFRAID THAT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "i am age",
+    "canonical_sentence_id": "csltr_i_am_age",
+    "canonical_gloss": "I (AGE)",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "i am crying",
+    "canonical_sentence_id": "csltr_i_am_crying",
+    "canonical_gloss": "I CRY",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "i am feeling bored",
+    "canonical_sentence_id": "csltr_i_am_feeling_bored",
+    "canonical_gloss": "I FEELING BORED",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am feeling cold",
+    "canonical_sentence_id": "csltr_i_am_feeling_cold",
+    "canonical_gloss": "I FEELING COLD",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am fine thank you sir",
+    "canonical_sentence_id": "csltr_i_am_fine_thank_you_sir",
+    "canonical_gloss": "I FINE. THANK YOU SIR",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am hungry",
+    "canonical_sentence_id": "csltr_i_am_hungry",
+    "canonical_gloss": "I HUNGRY",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am in dilemma what to do",
+    "canonical_sentence_id": "csltr_i_am_in_dilemma_what_to_do",
+    "canonical_gloss": "I IN DILEMMA WHAT TO DO",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am not really sure",
+    "canonical_sentence_id": "csltr_i_am_not_really_sure",
+    "canonical_gloss": "I NOT REALLY SURE",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am really grateful",
+    "canonical_sentence_id": "csltr_i_am_really_grateful",
+    "canonical_gloss": "I REALLY GRATEFUL",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am sitting in the class",
+    "canonical_sentence_id": "csltr_i_am_sitting_in_the_class",
+    "canonical_gloss": "I SITTING IN THE CLASS",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am so sorry to hear that",
+    "canonical_sentence_id": "csltr_i_am_so_sorry_to_hear_that",
+    "canonical_gloss": "I AM SO SORRY TO HEAR THAT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am suffering from fever",
+    "canonical_sentence_id": "csltr_i_am_suffering_from_fever",
+    "canonical_gloss": "I SUFFERING FROM FEVER",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am tired",
+    "canonical_sentence_id": "csltr_i_am_tired",
+    "canonical_gloss": "I TIRED",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i am very happy",
+    "canonical_sentence_id": "csltr_i_am_very_happy",
+    "canonical_gloss": "I VERY HAPPY",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "i brush my teeth",
+    "canonical_sentence_id": "islvt_s073",
+    "canonical_gloss": "my teeth brush",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i came home very late",
+    "canonical_sentence_id": "islvt_s018",
+    "canonical_gloss": "i home reach very late",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i can not help you there",
+    "canonical_sentence_id": "csltr_i_can_not_help_you_there",
+    "canonical_gloss": "I NOT HELP YOU THERE",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i do not agree",
+    "canonical_sentence_id": "csltr_i_do_not_agree",
+    "canonical_gloss": "I DONOT AGREE",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i do not like it",
+    "canonical_sentence_id": "csltr_i_do_not_like_it",
+    "canonical_gloss": "I DO NOT LIKE IT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "i do not mean it",
+    "canonical_sentence_id": "csltr_i_do_not_mean_it",
+    "canonical_gloss": "I DO NOT MEAN IT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i eat fruits with fork",
+    "canonical_sentence_id": "islvt_s050",
+    "canonical_gloss": "i fruit fork eat",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i enjoyed a lot",
+    "canonical_sentence_id": "csltr_i_enjoyed_a_lot",
+    "canonical_gloss": "I ENJOYED A LOT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i go to bathroom",
+    "canonical_sentence_id": "islvt_s072",
+    "canonical_gloss": "i  bathroom go",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i got hurt",
+    "canonical_sentence_id": "csltr_i_got_hurt",
+    "canonical_gloss": "I GOT HURT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i have five paisa",
+    "canonical_sentence_id": "islvt_s067",
+    "canonical_gloss": "i paisa five have",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i have to give her ten rupees",
+    "canonical_sentence_id": "islvt_s063",
+    "canonical_gloss": "i her give ten rupees have",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i like you i love you",
+    "canonical_sentence_id": "csltr_i_like_you_i_love_you",
+    "canonical_gloss": "I LIKE YOU I LOVE YOU",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i love black coffee",
+    "canonical_sentence_id": "islvt_s044",
+    "canonical_gloss": "i black coffe like",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i need water",
+    "canonical_sentence_id": "csltr_i_need_water",
+    "canonical_gloss": "I NEED WATER",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i promise",
+    "canonical_sentence_id": "csltr_i_promise",
+    "canonical_gloss": "I PROMISE",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i really appreciate it",
+    "canonical_sentence_id": "csltr_i_really_appreciate_it",
+    "canonical_gloss": "I REALLY APPRECIATE IT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "i somehow got to know about it",
+    "canonical_sentence_id": "csltr_i_somehow_got_to_know_about_it",
+    "canonical_gloss": "I SOMEHOW GOT KNOW ABOUT IT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i was stopped by some one",
+    "canonical_sentence_id": "csltr_i_was_stopped_by_some_one",
+    "canonical_gloss": "I STOPPED BY SOMEONE",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i will eat after him",
+    "canonical_sentence_id": "islvt_s026",
+    "canonical_gloss": "first him eat after i eat",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "i will let you know in a day",
+    "canonical_sentence_id": "islvt_s020",
+    "canonical_gloss": "this day i inform you",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "it does not make any difference to me",
+    "canonical_sentence_id": "csltr_it_does_not_make_any_difference_to_me",
+    "canonical_gloss": "IT DO NOT MAKE ANY DIFFERENCE TO ME",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "it is cold coffee",
+    "canonical_sentence_id": "islvt_s032",
+    "canonical_gloss": "it cold coffee",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "it is cold in pune",
+    "canonical_sentence_id": "islvt_s033",
+    "canonical_gloss": "pune cold",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "it is veryhot here",
+    "canonical_sentence_id": "islvt_s030",
+    "canonical_gloss": "hot very here",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "it was nice chatting with you",
+    "canonical_sentence_id": "csltr_it_was_nice_chatting_with_you",
+    "canonical_gloss": "IT NICE CHAT WITH YOU",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "let him take time",
+    "canonical_sentence_id": "csltr_let_him_take_time",
+    "canonical_gloss": "LET HIM TAKE TIME",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "marriage is today",
+    "canonical_sentence_id": "islvt_s007",
+    "canonical_gloss": "marraige today",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "milk is good for health",
+    "canonical_sentence_id": "islvt_s035",
+    "canonical_gloss": "milk health good",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "mother cooks food",
+    "canonical_sentence_id": "islvt_s004",
+    "canonical_gloss": "mother food cook",
+    "sources": "islvt",
+    "sample_count": 1,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "my bag is of blue colour",
+    "canonical_sentence_id": "islvt_s040",
+    "canonical_gloss": "my bag color blue",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "my name is xxxxxxxx",
+    "canonical_sentence_id": "csltr_my_name_is_xxxxxxxx",
+    "canonical_gloss": "MY NAME XXXXXXXX",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "nice to meet you",
+    "canonical_sentence_id": "csltr_nice_to_meet_you",
+    "canonical_gloss": "NICE MEET YOU",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "pants are old",
+    "canonical_sentence_id": "islvt_s058",
+    "canonical_gloss": "pants  old",
+    "sources": "islvt",
+    "sample_count": 1,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "pizza is not healhty food",
+    "canonical_sentence_id": "islvt_s034",
+    "canonical_gloss": "pizza food healthy not",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "pour some more water into the glass",
+    "canonical_sentence_id": "csltr_pour_some_more_water_into_the_glass",
+    "canonical_gloss": "POUR SOME MORE WATER INTO THE GLASS",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "prepare the bed",
+    "canonical_sentence_id": "csltr_prepare_the_bed",
+    "canonical_gloss": "PREPARE BED",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "raju came before tanu",
+    "canonical_sentence_id": "islvt_s025",
+    "canonical_gloss": "raju first come tanu after",
+    "sources": "islvt",
+    "sample_count": 1,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "serve the food",
+    "canonical_sentence_id": "csltr_serve_the_food",
+    "canonical_gloss": "SERVE FOOD",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "shall we go outside",
+    "canonical_sentence_id": "csltr_shall_we_go_outside",
+    "canonical_gloss": "WE GO OUTSIDE",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "she broke her teeth",
+    "canonical_sentence_id": "islvt_s074",
+    "canonical_gloss": "her  teeth  broke",
+    "sources": "islvt",
+    "sample_count": 1,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "she has no money",
+    "canonical_sentence_id": "islvt_s045",
+    "canonical_gloss": "she money not",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "she is born with silver spoon",
+    "canonical_sentence_id": "islvt_s049",
+    "canonical_gloss": "she live life like queen",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "shirt is white",
+    "canonical_sentence_id": "islvt_s057",
+    "canonical_gloss": "shirt white",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "shoes are dirty",
+    "canonical_sentence_id": "islvt_s060",
+    "canonical_gloss": "shoes dirty",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "sleep well",
+    "canonical_sentence_id": "islvt_s075",
+    "canonical_gloss": "sleep well",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "socks are torn",
+    "canonical_sentence_id": "islvt_s059",
+    "canonical_gloss": "socks torn",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "speak softly",
+    "canonical_sentence_id": "csltr_speak_softly",
+    "canonical_gloss": "SPEAK SOFTLY",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "take care of yourself",
+    "canonical_sentence_id": "csltr_take_care_of_yourself",
+    "canonical_gloss": "TAKE CARE OF YOURSELF",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "tell me truth",
+    "canonical_sentence_id": "csltr_tell_me_truth",
+    "canonical_gloss": "TELL ME TRUTH",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "thank you so much",
+    "canonical_sentence_id": "csltr_thank_you_so_much",
+    "canonical_gloss": "THANK YOU SO MUCH",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "that is so kind of you",
+    "canonical_sentence_id": "csltr_that_is_so_kind_of_you",
+    "canonical_gloss": "THAT KIND YOU",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "the couple just seperated",
+    "canonical_sentence_id": "islvt_s015",
+    "canonical_gloss": "both just seperate",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "the dress is in green",
+    "canonical_sentence_id": "islvt_s041",
+    "canonical_gloss": "dress color green",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "the temparature near furnac is hot",
+    "canonical_sentence_id": "islvt_s029",
+    "canonical_gloss": "furnac machine near temperature hot",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "there are many animals in zoo",
+    "canonical_sentence_id": "islvt_s068",
+    "canonical_gloss": "there zoo in animals many",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "there is sun light in room",
+    "canonical_sentence_id": "islvt_s077",
+    "canonical_gloss": "room in sun  light",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "they were granted divorced",
+    "canonical_sentence_id": "islvt_s016",
+    "canonical_gloss": "they apply divorce",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "this is a wooden comb",
+    "canonical_sentence_id": "islvt_s081",
+    "canonical_gloss": "this comb  wooden",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "this is not a leap year",
+    "canonical_sentence_id": "islvt_s024",
+    "canonical_gloss": "this year  feb 29 date leap not",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "this is not mywork",
+    "canonical_sentence_id": "islvt_s019",
+    "canonical_gloss": "this work my not",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "this place is beautiful",
+    "canonical_sentence_id": "csltr_this_place_is_beautiful",
+    "canonical_gloss": "THIS PLACE BEAUTIFUL",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "this week we are having holiday",
+    "canonical_sentence_id": "islvt_s022",
+    "canonical_gloss": "we this week holiday",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "try to understand",
+    "canonical_sentence_id": "csltr_try_to_understand",
+    "canonical_gloss": "TRY TO UNDERSTAND",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "test"
+  },
+  {
+    "normalized_english": "turn on light turn off light",
+    "canonical_sentence_id": "csltr_turn_on_light_turn_off_light",
+    "canonical_gloss": "TURN ON LIGHT TURN OFF LIGHT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "uncle gets fruits",
+    "canonical_sentence_id": "islvt_s009",
+    "canonical_gloss": "uncle fruits get",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "wash your hands",
+    "canonical_sentence_id": "islvt_s062",
+    "canonical_gloss": "your hands wash",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "water is cold",
+    "canonical_sentence_id": "islvt_s053",
+    "canonical_gloss": "water  cold",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "we are all with you",
+    "canonical_sentence_id": "csltr_we_are_all_with_you",
+    "canonical_gloss": "WE ALL WITH YOU",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "we are going out in night",
+    "canonical_sentence_id": "islvt_s021",
+    "canonical_gloss": "we night go out",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "wear the shirt",
+    "canonical_sentence_id": "csltr_wear_the_shirt",
+    "canonical_gloss": "WEAR SHIRT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "welcome home",
+    "canonical_sentence_id": "islvt_s002",
+    "canonical_gloss": "Home welcome",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "what are you doing",
+    "canonical_sentence_id": "csltr_what_are_you_doing",
+    "canonical_gloss": "WHAT YOU DO",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "what did you tell him",
+    "canonical_sentence_id": "csltr_what_did_you_tell_him",
+    "canonical_gloss": "WHAT YOU TELL HIM",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "what do you do",
+    "canonical_sentence_id": "csltr_what_do_you_do",
+    "canonical_gloss": "WHAT YOU DO",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "what do you think",
+    "canonical_sentence_id": "csltr_what_do_you_think",
+    "canonical_gloss": "WHAT DO YOU THINK",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "what do you want to become",
+    "canonical_sentence_id": "csltr_what_do_you_want_to_become",
+    "canonical_gloss": "WHAT DO YOU WANT BECOME",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "what happened",
+    "canonical_sentence_id": "csltr_what_happened",
+    "canonical_gloss": "WHAT HAPPENED",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "what have you planned for your career",
+    "canonical_sentence_id": "csltr_what_have_you_planned_for_your_career",
+    "canonical_gloss": "WHAT HAVE YOU PLAN YOUR CAREER",
+    "sources": "isl_csltr",
+    "sample_count": 3,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "what is thecost of tickets",
+    "canonical_sentence_id": "islvt_s066",
+    "canonical_gloss": "tickets cost  what",
+    "sources": "islvt",
+    "sample_count": 1,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "what is your phone number",
+    "canonical_sentence_id": "csltr_what_is_your_phone_number",
+    "canonical_gloss": "WHAT YOUR PHONE NUMBER",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "what you want",
+    "canonical_sentence_id": "csltr_what_you_want",
+    "canonical_gloss": "WHAT YOU WANT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "when will the train leave",
+    "canonical_sentence_id": "csltr_when_will_the_train_leave",
+    "canonical_gloss": "WHEN TRAIN LEAVE",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "where are you from",
+    "canonical_sentence_id": "csltr_where_are_you_from",
+    "canonical_gloss": "WHERE YOU FROM",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "which collegeschool are you from",
+    "canonical_sentence_id": "csltr_which_collegeschool_are_you_from",
+    "canonical_gloss": "WHICH COLLEGESCHOOL ARE YOU FROM",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "which places can we go to see",
+    "canonical_sentence_id": "islvt_s017",
+    "canonical_gloss": "we place see go  which",
+    "sources": "islvt",
+    "sample_count": 2,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "who are you",
+    "canonical_sentence_id": "csltr_who_are_you",
+    "canonical_gloss": "WHO YOU",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "val"
+  },
+  {
+    "normalized_english": "why are you angry",
+    "canonical_sentence_id": "csltr_why_are_you_angry",
+    "canonical_gloss": "WHY YOU ANGRY",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "why are you crying",
+    "canonical_sentence_id": "csltr_why_are_you_crying",
+    "canonical_gloss": "WHY YOU CRY",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "why are you disappointed",
+    "canonical_sentence_id": "csltr_why_are_you_disappointed",
+    "canonical_gloss": "WHY YOU DISAPPOINTED",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "you are bad",
+    "canonical_sentence_id": "csltr_you_are_bad",
+    "canonical_gloss": "YOU BAD",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "you are good",
+    "canonical_sentence_id": "csltr_you_are_good",
+    "canonical_gloss": "YOU GOOD",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "you are welcome",
+    "canonical_sentence_id": "csltr_you_are_welcome",
+    "canonical_gloss": "YOU WELCOME",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "you can do it",
+    "canonical_sentence_id": "csltr_you_can_do_it",
+    "canonical_gloss": "YOU DO IT",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "you do anything i do not care",
+    "canonical_sentence_id": "csltr_you_do_anything_i_do_not_care",
+    "canonical_gloss": "YOU DO ANYTHING, I DO NOT CARE",
+    "sources": "isl_csltr",
+    "sample_count": 6,
+    "stage_b_split": "train"
+  },
+  {
+    "normalized_english": "you need a medicine take this one",
+    "canonical_sentence_id": "csltr_you_need_a_medicine_take_this_one",
+    "canonical_gloss": "YOU NEED A MEDICINE, TAKE THIS ONE",
+    "sources": "isl_csltr",
+    "sample_count": 7,
+    "stage_b_split": "train"
+  }
+]

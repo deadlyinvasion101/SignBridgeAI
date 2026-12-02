@@ -1,0 +1,93 @@
+# =============================================================================
+# SignBridge AI — .gitignore
+# =============================================================================
+
+# ----- Python virtual environments -----
+.venv/
+venv/
+env/
+ENV/
+
+# ----- Python cache and compiled files -----
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+.pytest_cache/
+
+# ----- Raw datasets, archives, and large video/pose files -----
+datasets/raw/
+datasets/raw*/
+datasets/processed/
+datasets/continuous_isl/poses/
+datasets/continuous_isl/processed/
+datasets/continuous_isl/text_embeddings/
+*.mp4
+*.MP4
+*.avi
+*.AVI
+*.mov
+*.MOV
+*.mkv
+*.MKV
+*.webm
+*.WEBM
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.zst
+
+# ----- Generated landmark / feature / serialized data files -----
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# ----- Model checkpoints and large weights -----
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# ----- Oversized conversation archive PDF -----
+docs/SignBridgeAI_Full_Conversation_Transcript.pdf
+
+# ----- Training logs and generated plots -----
+logs/
+*.log
+
+# ----- Environment & Streamlit local credential files -----
+.env
+.env.*
+!.env.example
+.streamlit/credentials.toml
+
+# ----- IDE and editor temporary files -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ----- Jupyter Notebook checkpoints -----
+.ipynb_checkpoints/
+
+# ----- OS-generated files -----
+desktop.ini
+ehthumbs.db
+
+# ----- Misc -----
+*.bak
+*.tmp

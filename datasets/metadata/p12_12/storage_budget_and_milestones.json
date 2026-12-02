@@ -1,0 +1,83 @@
+{
+  "phase": "P12.12",
+  "status": "PLANNING_AND_BUDGETING_ONLY_NO_RECORDINGS_NO_TRAINING",
+  "storage_budget": {
+    "current_workspace_disk_free_gb": 155.45,
+    "current_datasets_used_gb": 32.24,
+    "breakdown_planned_tracks": {
+      "track_1_native_signer_pilot_single_view": {
+        "utterances": "250 to 400 MP4 files (1080p @ 30 fps, ~5s avg)",
+        "raw_video_gb": "2.5 to 5.0 GB",
+        "mediapipe_pose_gb": "0.35 to 0.60 GB",
+        "face_free_300d_v2_npy_mb": "50 to 80 MB",
+        "cpu_extraction_time": "20 to 45 minutes on local CPU"
+      },
+      "track_1b_native_signer_pilot_with_optional_30_45_deg_camera": {
+        "video_files": "500 to 800 MP4 files (frontal + oblique)",
+        "raw_video_gb": "5.0 to 10.0 GB",
+        "mediapipe_pose_gb": "0.70 to 1.20 GB",
+        "face_free_300d_v2_npy_mb": "100 to 160 MB",
+        "cpu_extraction_time": "40 to 90 minutes on local CPU"
+      },
+      "track_2_isign_60_to_100_pilot_re_extraction": {
+        "local_cache_reuse": "All .pose files already on disk (0 extra download for pose; temp browser/playback only for qualified human review)",
+        "face_free_300d_v2_npy_mb": "15 to 30 MB",
+        "cpu_extraction_time": "< 2 minutes NumPy V2 re-normalization from .pose (zero MediaPipe runtime needed)"
+      },
+      "track_3_isl_fs_dense_19_video_slice": {
+        "local_clips_matched": "438 cached .pose clips across 19 video_refs (46 expert segments)",
+        "metadata_and_sliced_npy_mb": "< 50 MB",
+        "cpu_extraction_time": "< 1 minute timestamp slicing + V2 verification"
+      },
+      "track_4_fdmse_isl_if_approved_future": {
+        "note": "Exact archive size Unknown until portal recovery/approval (estimated 40-120 GB raw multi-view compressed); extract strictly face-free V2 300-D arrays (~8-15 GB) and archive raw externally if disk < 60 GB remains."
+      }
+    },
+    "total_immediate_p12_13_storage_footprint_gb": "6.0 to 12.0 GB (well within 155.45 GB free disk)"
+  },
+  "milestone_plan": [
+    {
+      "milestone_id": "M1_ETHICS_AND_PARTNER_OUTREACH",
+      "week_window": "Weeks 1-2",
+      "work_status": "PLANNED_NOT_STARTED",
+      "actions": [
+        "Advisor reviews and signs off consent_and_privacy_drafts.md and candidate_conversational_prompts_50.csv.",
+        "Send revised fdmse_isl_access_request_email.md via faculty-endorsed institutional email (do not assume approval).",
+        "Identify & schedule 4-5 adult signers (target 3-4 native deaf ISL users + 1 CODA/certified interpreter) + 2 qualified annotators."
+      ],
+      "exit_gate": "Signed faculty ethics sign-off + confirmed native deaf participant schedule + honorarium budget confirmed."
+    },
+    {
+      "milestone_id": "M2_NATIVE_PILOT_CAPTURE_AND_ISIGN_GLOSSING",
+      "week_window": "Weeks 2-3",
+      "work_window_note": "Parallel track",
+      "work_status": "PLANNED_NOT_STARTED",
+      "actions": [
+        "Capture 250-400 continuous conversational utterances following recording_equipment_setup_checklist.md (no English-order coaching).",
+        "Concurrently run qualified ISL interpreter glossing on the 60-sequence iSign pilot (using YouTube video playback where HTTP 200 accessible, never .pose alone)."
+      ],
+      "exit_gate": "100% consent forms verified; raw MP4s encrypted locally; zero dropped frames or clipped hand spans."
+    },
+    {
+      "milestone_id": "M3_DEAF_ANNOTATION_ELAN_AND_TWO_PERSON_QA",
+      "week_window": "Weeks 3-5",
+      "work_status": "PLANNED_NOT_STARTED",
+      "actions": [
+        "Primary fluent native deaf annotator transcribes raw_ordered_isl_gloss and canonical dictionary updates.",
+        "Annotate ELAN gloss_timestamps on 50-100 priority multi-clause utterances.",
+        "Annotator B independently verifies 100% of val/test clips and >=25% of train clips; resolve or flag uncertainties."
+      ],
+      "exit_gate": "Pass all pre-training QA gates (zero unresolved disputes in test splits; zero cross-split signer/view/video_ref leakage)."
+    },
+    {
+      "milestone_id": "M4_FACE_FREE_V2_EXTRACTION_AND_MANIFEST_FREEZE",
+      "week_window": "Week 5",
+      "work_status": "PLANNED_NOT_STARTED",
+      "actions": [
+        "Extract SignBridgeAI_Conversational_300D_V2_Hybrid arrays (zero facial landmarks).",
+        "Freeze separate Protocol A (unseen signer) and Protocol B (unseen sentence) manifests plus isolated ISL-FS-Dense 19-video fingerspelling manifest."
+      ],
+      "exit_gate": "Automated pytest split-leakage & 300-D feature integrity suite passes before authorizing any Stage A P12.13+ training."
+    }
+  ]
+}

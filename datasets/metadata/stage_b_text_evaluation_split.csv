@@ -1,0 +1,176 @@
+normalized_english,canonical_sentence_id,canonical_gloss,sources,sample_count,stage_b_split
+apple are nutricious,islvt_s046,apple in vitamin-mineral have,islvt,2,test
+are you free today,csltr_are_you_free_today,YOU FREE TODAY,isl_csltr,7,train
+are you hiding something,csltr_are_you_hiding_something,YOU HIDE SOMETHING,isl_csltr,7,val
+aunty is watring plants,islvt_s008,aunty plants water,islvt,1,train
+baby is cute,islvt_s014,baby cute,islvt,2,train
+birds fly in sky,islvt_s071,birds sky fly,islvt,1,train
+black eyes,islvt_s043,eyescolor black,islvt,1,train
+boy is short,islvt_s005,boy short,islvt,2,train
+bring water for me,csltr_bring_water_for_me,BRING WATER ME,isl_csltr,7,train
+can i help you,csltr_can_i_help_you,I HELP YOU,isl_csltr,7,train
+can you repeat that please,csltr_can_you_repeat_that_please,YOU REPEAT PLEASE,isl_csltr,7,train
+cat is apet animal,islvt_s069,Cat  apet animal,islvt,2,train
+cereals have protein,islvt_s052,cereals protein have,islvt,2,train
+cheese toppings are good,islvt_s047,cheese topings good,islvt,2,test
+children like to drink milk,islvt_s036,children milk drink like,islvt,2,train
+christmas is a month of celebration,islvt_s023,christmas month celebration,islvt,2,val
+clean the floor,islvt_s080,floor clean,islvt,2,train
+clean yourteeth,islvt_s079,your Teeth clean,islvt,1,train
+clothes are old,islvt_s056,clothes old,islvt,1,train
+coffee is hot,islvt_s037,coffee hot,islvt,2,val
+coins are too many,islvt_s065,coins many too,islvt,2,train
+comb your hair,csltr_comb_your_hair,COMB YOU HAIR,isl_csltr,7,train
+congratulations,csltr_congratulations,CONGRATULATIIONS,isl_csltr,7,train
+cookies are fresh,islvt_s055,cookies fresh,islvt,2,train
+cookies are stale,islvt_s054,cookies stale,islvt,2,train
+could you please talk slower,csltr_could_you_please_talk_slower,YOU PLEASE TALK SLOWER,isl_csltr,7,train
+cup is of white colour,islvt_s051,Cup color white light,islvt,2,train
+curd is sweet,islvt_s038,curd sweet,islvt,2,train
+do me a favour,csltr_do_me_a_favour,DO ME FAVOUR,isl_csltr,7,train
+do not abuse him,csltr_do_not_abuse_him,DONOT ABUSE HIM,isl_csltr,6,train
+do not be stubborn,csltr_do_not_be_stubborn,DONOT BE STUBBORN,isl_csltr,6,val
+do not hurt me,csltr_do_not_hurt_me,DONOT HURT ME,isl_csltr,7,train
+do not make me angry,csltr_do_not_make_me_angry,DO NOT MAKE ME ANGRY,isl_csltr,7,train
+do not take it to the heart,csltr_do_not_take_it_to_the_heart,DO NOT TAKE IT HEART,isl_csltr,7,train
+do not worry,csltr_do_not_worry,DO NOT WORRY,isl_csltr,7,train
+do you need something,csltr_do_you_need_something,DO YOU NEED SOMETHING,isl_csltr,6,train
+dog is a pet animal,islvt_s070,dog  pet animal,islvt,2,val
+dollars are american currency,islvt_s064,Money american use dollars,islvt,1,train
+eggs are white,islvt_s039,egg white,islvt,2,train
+familly is big,islvt_s003,family big,islvt,2,train
+finish your work,islvt_s028,you work finish,islvt,2,train
+food is tastty,islvt_s031,food taste good,islvt,2,train
+girl is hungry,islvt_s006,girl hungry,islvt,2,test
+go and sleep,csltr_go_and_sleep,GO SLEEP,isl_csltr,7,val
+grand mother is going to market,islvt_s011,grand mother market go,islvt,2,val
+grandfather is sick,islvt_s010,grandfather sick,islvt,2,train
+grandmother had gone to market,islvt_s013,before grand mother market go finish,islvt,2,train
+grandmother will go the market,islvt_s012,grandmother market go will,islvt,2,train
+had your food,csltr_had_your_food,YOUR FOOD,isl_csltr,7,train
+he came by train,csltr_he_came_by_train,HE CAME TRAIN,isl_csltr,7,val
+he drinks too much,islvt_s048,he drink more,islvt,2,train
+he is going into the room,csltr_he_is_going_into_the_room,HE GO  INTO  ROOM,isl_csltr,7,train
+he is on the way,csltr_he_is_on_the_way,HE ON WAY,isl_csltr,6,test
+he she is my friend,csltr_he_she_is_my_friend,HE SHE MY FRIEND,isl_csltr,7,test
+he will comb his hair,islvt_s076,his hair  comb will,islvt,2,val
+health is important,islvt_s061,Health important,islvt,2,train
+hello how are you,islvt_s001,hello you how?,islvt,2,train
+help me,csltr_help_me,HELP ME,isl_csltr,7,train
+hi how are you,csltr_hi_how_are_you,HI HOW YOU,isl_csltr,7,train
+how are things,csltr_how_are_things,HOW THINGS,isl_csltr,6,train
+how can i help you,csltr_how_can_i_help_you,HOW I HELP YOU,isl_csltr,7,test
+how can i trust you,csltr_how_can_i_trust_you,HOW I TRUST YOU,isl_csltr,7,test
+how dare you,csltr_how_dare_you,HOW DARE YOU,isl_csltr,7,train
+how old are you,csltr_how_old_are_you,HOW OLD YOU,isl_csltr,7,train
+i am afraid of that,csltr_i_am_afraid_of_that,I AFRAID THAT,isl_csltr,7,test
+i am age,csltr_i_am_age,I (AGE),isl_csltr,6,test
+i am crying,csltr_i_am_crying,I CRY,isl_csltr,7,val
+i am feeling bored,csltr_i_am_feeling_bored,I FEELING BORED,isl_csltr,7,train
+i am feeling cold,csltr_i_am_feeling_cold,I FEELING COLD,isl_csltr,7,train
+i am fine thank you sir,csltr_i_am_fine_thank_you_sir,I FINE. THANK YOU SIR,isl_csltr,7,train
+i am hungry,csltr_i_am_hungry,I HUNGRY,isl_csltr,7,train
+i am in dilemma what to do,csltr_i_am_in_dilemma_what_to_do,I IN DILEMMA WHAT TO DO,isl_csltr,7,train
+i am not really sure,csltr_i_am_not_really_sure,I NOT REALLY SURE,isl_csltr,7,train
+i am really grateful,csltr_i_am_really_grateful,I REALLY GRATEFUL,isl_csltr,7,train
+i am sitting in the class,csltr_i_am_sitting_in_the_class,I SITTING IN THE CLASS,isl_csltr,7,train
+i am so sorry to hear that,csltr_i_am_so_sorry_to_hear_that,I AM SO SORRY TO HEAR THAT,isl_csltr,7,train
+i am suffering from fever,csltr_i_am_suffering_from_fever,I SUFFERING FROM FEVER,isl_csltr,7,train
+i am tired,csltr_i_am_tired,I TIRED,isl_csltr,7,train
+i am very happy,csltr_i_am_very_happy,I VERY HAPPY,isl_csltr,6,test
+i brush my teeth,islvt_s073,my teeth brush,islvt,2,train
+i came home very late,islvt_s018,i home reach very late,islvt,2,train
+i can not help you there,csltr_i_can_not_help_you_there,I NOT HELP YOU THERE,isl_csltr,7,train
+i do not agree,csltr_i_do_not_agree,I DONOT AGREE,isl_csltr,7,train
+i do not like it,csltr_i_do_not_like_it,I DO NOT LIKE IT,isl_csltr,7,val
+i do not mean it,csltr_i_do_not_mean_it,I DO NOT MEAN IT,isl_csltr,7,train
+i eat fruits with fork,islvt_s050,i fruit fork eat,islvt,2,train
+i enjoyed a lot,csltr_i_enjoyed_a_lot,I ENJOYED A LOT,isl_csltr,7,train
+i go to bathroom,islvt_s072,i  bathroom go,islvt,2,train
+i got hurt,csltr_i_got_hurt,I GOT HURT,isl_csltr,7,train
+i have five paisa,islvt_s067,i paisa five have,islvt,2,train
+i have to give her ten rupees,islvt_s063,i her give ten rupees have,islvt,2,train
+i like you i love you,csltr_i_like_you_i_love_you,I LIKE YOU I LOVE YOU,isl_csltr,7,train
+i love black coffee,islvt_s044,i black coffe like,islvt,2,train
+i need water,csltr_i_need_water,I NEED WATER,isl_csltr,7,train
+i promise,csltr_i_promise,I PROMISE,isl_csltr,7,train
+i really appreciate it,csltr_i_really_appreciate_it,I REALLY APPRECIATE IT,isl_csltr,7,val
+i somehow got to know about it,csltr_i_somehow_got_to_know_about_it,I SOMEHOW GOT KNOW ABOUT IT,isl_csltr,7,train
+i was stopped by some one,csltr_i_was_stopped_by_some_one,I STOPPED BY SOMEONE,isl_csltr,7,train
+i will eat after him,islvt_s026,first him eat after i eat,islvt,2,train
+i will let you know in a day,islvt_s020,this day i inform you,islvt,2,val
+it does not make any difference to me,csltr_it_does_not_make_any_difference_to_me,IT DO NOT MAKE ANY DIFFERENCE TO ME,isl_csltr,7,test
+it is cold coffee,islvt_s032,it cold coffee,islvt,2,train
+it is cold in pune,islvt_s033,pune cold,islvt,2,train
+it is veryhot here,islvt_s030,hot very here,islvt,2,test
+it was nice chatting with you,csltr_it_was_nice_chatting_with_you,IT NICE CHAT WITH YOU,isl_csltr,7,train
+let him take time,csltr_let_him_take_time,LET HIM TAKE TIME,isl_csltr,7,train
+marriage is today,islvt_s007,marraige today,islvt,2,train
+milk is good for health,islvt_s035,milk health good,islvt,2,train
+mother cooks food,islvt_s004,mother food cook,islvt,1,train
+my bag is of blue colour,islvt_s040,my bag color blue,islvt,2,train
+my name is xxxxxxxx,csltr_my_name_is_xxxxxxxx,MY NAME XXXXXXXX,isl_csltr,7,train
+nice to meet you,csltr_nice_to_meet_you,NICE MEET YOU,isl_csltr,6,train
+pants are old,islvt_s058,pants  old,islvt,1,train
+pizza is not healhty food,islvt_s034,pizza food healthy not,islvt,2,train
+pour some more water into the glass,csltr_pour_some_more_water_into_the_glass,POUR SOME MORE WATER INTO THE GLASS,isl_csltr,7,train
+prepare the bed,csltr_prepare_the_bed,PREPARE BED,isl_csltr,7,train
+raju came before tanu,islvt_s025,raju first come tanu after,islvt,1,train
+serve the food,csltr_serve_the_food,SERVE FOOD,isl_csltr,7,train
+shall we go outside,csltr_shall_we_go_outside,WE GO OUTSIDE,isl_csltr,7,test
+she broke her teeth,islvt_s074,her  teeth  broke,islvt,1,test
+she has no money,islvt_s045,she money not,islvt,2,train
+she is born with silver spoon,islvt_s049,she live life like queen,islvt,2,train
+shirt is white,islvt_s057,shirt white,islvt,2,train
+shoes are dirty,islvt_s060,shoes dirty,islvt,2,test
+sleep well,islvt_s075,sleep well,islvt,2,train
+socks are torn,islvt_s059,socks torn,islvt,2,test
+speak softly,csltr_speak_softly,SPEAK SOFTLY,isl_csltr,7,train
+take care of yourself,csltr_take_care_of_yourself,TAKE CARE OF YOURSELF,isl_csltr,7,test
+tell me truth,csltr_tell_me_truth,TELL ME TRUTH,isl_csltr,6,train
+thank you so much,csltr_thank_you_so_much,THANK YOU SO MUCH,isl_csltr,7,train
+that is so kind of you,csltr_that_is_so_kind_of_you,THAT KIND YOU,isl_csltr,7,train
+the couple just seperated,islvt_s015,both just seperate,islvt,2,train
+the dress is in green,islvt_s041,dress color green,islvt,2,val
+the temparature near furnac is hot,islvt_s029,furnac machine near temperature hot,islvt,2,test
+there are many animals in zoo,islvt_s068,there zoo in animals many,islvt,2,train
+there is sun light in room,islvt_s077,room in sun  light,islvt,2,train
+they were granted divorced,islvt_s016,they apply divorce,islvt,2,train
+this is a wooden comb,islvt_s081,this comb  wooden,islvt,2,train
+this is not a leap year,islvt_s024,this year  feb 29 date leap not,islvt,2,train
+this is not mywork,islvt_s019,this work my not,islvt,2,train
+this place is beautiful,csltr_this_place_is_beautiful,THIS PLACE BEAUTIFUL,isl_csltr,7,test
+this week we are having holiday,islvt_s022,we this week holiday,islvt,2,val
+try to understand,csltr_try_to_understand,TRY TO UNDERSTAND,isl_csltr,7,test
+turn on light turn off light,csltr_turn_on_light_turn_off_light,TURN ON LIGHT TURN OFF LIGHT,isl_csltr,7,train
+uncle gets fruits,islvt_s009,uncle fruits get,islvt,2,train
+wash your hands,islvt_s062,your hands wash,islvt,2,val
+water is cold,islvt_s053,water  cold,islvt,2,train
+we are all with you,csltr_we_are_all_with_you,WE ALL WITH YOU,isl_csltr,7,val
+we are going out in night,islvt_s021,we night go out,islvt,2,train
+wear the shirt,csltr_wear_the_shirt,WEAR SHIRT,isl_csltr,7,train
+welcome home,islvt_s002,Home welcome,islvt,2,train
+what are you doing,csltr_what_are_you_doing,WHAT YOU DO,isl_csltr,7,train
+what did you tell him,csltr_what_did_you_tell_him,WHAT YOU TELL HIM,isl_csltr,7,train
+what do you do,csltr_what_do_you_do,WHAT YOU DO,isl_csltr,6,train
+what do you think,csltr_what_do_you_think,WHAT DO YOU THINK,isl_csltr,7,train
+what do you want to become,csltr_what_do_you_want_to_become,WHAT DO YOU WANT BECOME,isl_csltr,7,val
+what happened,csltr_what_happened,WHAT HAPPENED,isl_csltr,6,train
+what have you planned for your career,csltr_what_have_you_planned_for_your_career,WHAT HAVE YOU PLAN YOUR CAREER,isl_csltr,3,val
+what is thecost of tickets,islvt_s066,tickets cost  what,islvt,1,train
+what is your phone number,csltr_what_is_your_phone_number,WHAT YOUR PHONE NUMBER,isl_csltr,7,train
+what you want,csltr_what_you_want,WHAT YOU WANT,isl_csltr,7,train
+when will the train leave,csltr_when_will_the_train_leave,WHEN TRAIN LEAVE,isl_csltr,7,train
+where are you from,csltr_where_are_you_from,WHERE YOU FROM,isl_csltr,7,train
+which collegeschool are you from,csltr_which_collegeschool_are_you_from,WHICH COLLEGESCHOOL ARE YOU FROM,isl_csltr,7,train
+which places can we go to see,islvt_s017,we place see go  which,islvt,2,train
+who are you,csltr_who_are_you,WHO YOU,isl_csltr,7,val
+why are you angry,csltr_why_are_you_angry,WHY YOU ANGRY,isl_csltr,7,train
+why are you crying,csltr_why_are_you_crying,WHY YOU CRY,isl_csltr,7,train
+why are you disappointed,csltr_why_are_you_disappointed,WHY YOU DISAPPOINTED,isl_csltr,7,train
+you are bad,csltr_you_are_bad,YOU BAD,isl_csltr,7,train
+you are good,csltr_you_are_good,YOU GOOD,isl_csltr,7,train
+you are welcome,csltr_you_are_welcome,YOU WELCOME,isl_csltr,7,train
+you can do it,csltr_you_can_do_it,YOU DO IT,isl_csltr,7,train
+you do anything i do not care,csltr_you_do_anything_i_do_not_care,"YOU DO ANYTHING, I DO NOT CARE",isl_csltr,6,train
+you need a medicine take this one,csltr_you_need_a_medicine_take_this_one,"YOU NEED A MEDICINE, TAKE THIS ONE",isl_csltr,7,train

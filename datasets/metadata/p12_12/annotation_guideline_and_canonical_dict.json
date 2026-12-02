@@ -1,0 +1,99 @@
+{
+  "document_title": "SignBridge AI — Phase 12.12 Continuous ISL Annotation Guideline & Canonical Gloss Dictionary Template",
+  "status": "OPERATIONAL_TEMPLATE_NO_ANNOTATION_PERFORMED",
+  "mandatory_utterance_schema": [
+    "sample_id",
+    "original_video_ref",
+    "signer_id",
+    "signer_consent_status",
+    "sentence_prompt_id",
+    "camera_viewpoint",
+    "frame_count",
+    "fps",
+    "duration_sec",
+    "raw_ordered_isl_gloss",
+    "canonical_ordered_isl_gloss",
+    "english_translation",
+    "annotator_id",
+    "verification_status",
+    "split",
+    "license_and_usage_permission"
+  ],
+  "mandatory_annotation_rules": [
+    {
+      "rule_id": "R1_DEAF_ANNOTATOR_CENTRAL",
+      "rule": "A fluent native deaf ISL annotator must serve as primary transcriber for continuous ISL utterance glossing."
+    },
+    {
+      "rule_id": "R2_SECOND_ANNOTATOR_REVIEW",
+      "rule": "A second qualified ISL annotator/interpreter must independently review 100% of val/test clips, >=25% of train clips, and 100% of flagged disagreements."
+    },
+    {
+      "rule_id": "R3_PRESERVE_ACTUAL_ISL_ORDER",
+      "rule": "Transcribe signs strictly in the temporal order actually produced by the signer (e.g. SOV, topic-comment, sentence-final WH), never reordering to match English grammar."
+    },
+    {
+      "rule_id": "R4_NO_ENGLISH_ASSUMPTION",
+      "rule": "NEVER translate prompt English words directly into assumed glosses. Do not invent omitted copulas ('IS', 'ARE') or articles ('A', 'THE') unless explicitly fingerspelled or lexically signed."
+    },
+    {
+      "rule_id": "R5_EXPLICIT_CANONICAL_DICTIONARY",
+      "rule": "Map spelling variants, typos, and regional synonyms strictly through an audited explicit alias dictionary; never run blind fuzzy/edit-distance merging."
+    },
+    {
+      "rule_id": "R6_PRESERVE_RAW_TRANSCRIPTION",
+      "rule": "Always preserve raw_ordered_isl_gloss untouched alongside every canonicalization rule or reviewer correction."
+    },
+    {
+      "rule_id": "R7_RECORD_UNCERTAINTY",
+      "rule": "If a sign is occluded, truncated, fingerspelled ambiguously, or regionally unfamiliar, record '[UNCERTAIN:notes]' and set verification_status='uncertain_needs_review' or 'excluded' rather than guessing."
+    }
+  ],
+  "optional_temporal_boundary_protocol": {
+    "required_for_standard_ctc": false,
+    "explanation": "Sentence-level ordered gloss sequences (canonical_ordered_isl_gloss) are sufficient for standard CTC training. Frame-level gloss timestamps are optional auxiliary supervision.",
+    "target_subset_size": "50 to 100 representative multi-clause utterances (across all cohort signers and both Protocol A/B test sets)",
+    "recommended_tool": "ELAN (.eaf tier export -> JSONL/CSV)",
+    "tier_structure": [
+      "Tier_1_Raw_ISL_Gloss (token start_ms/end_ms, start_frame/end_frame)",
+      "Tier_2_Canonical_ISL_Gloss",
+      "Tier_3_NonManual_and_Uncertainty_Notes (headshake/WH/eyebrow notes for linguistic QA only; NEVER extracted into ML visual features)",
+      "Tier_4_English_Translation (utterance-level reference for Stage B)"
+    ],
+    "strict_boundary_rules": [
+      "Mark sign onset when active hand leaves rest/previous transition hold and enters target articulation.",
+      "Do NOT synthesize uniform timestamps (e.g. duration / num_glosses).",
+      "Do NOT treat Stage A CTC spike peaks or forced Viterbi alignments as ground-truth timestamps."
+    ]
+  },
+  "canonical_gloss_dictionary_template": {
+    "formatting_standard": {
+      "case": "UPPERCASE_ASCII",
+      "multi_word_single_sign_joiner": "UNDERSCORE (e.g. WAKE_UP, VITAMIN_MINERAL, NAME_PLACEHOLDER)",
+      "fingerspelling_prefix": "FS:<WORD> when explicitly fingerspelled by signer (mapped separately from lexical vocabulary or kept flagged)",
+      "placeholder_convention": "NAME_PLACEHOLDER (replaces de-identified XXXXXXXX)"
+    },
+    "seeded_verified_aliases_from_p12_8": {
+      "CONGRATULATIIONS": "CONGRATULATIONS",
+      "COFFE": "COFFEE",
+      "MARRAIGE": "MARRIAGE",
+      "SEPERATE": "SEPARATE",
+      "TOPINGS": "TOPPINGS",
+      "FURNAC": "FURNACE",
+      "APET": "PET",
+      "DONOT": "DO NOT",
+      "COLLEGESCHOOL": "COLLEGE SCHOOL",
+      "EYESCOLOR": "EYES COLOR",
+      "(AGE)": "AGE",
+      "XXXXXXXX": "NAME_PLACEHOLDER",
+      "VITAMIN-MINERAL": "VITAMIN_MINERAL"
+    },
+    "new_pilot_alias_entry_schema": {
+      "raw_token": "",
+      "canonical_tokens": [],
+      "action": "alias_replace | split | compound_join | regional_variant_retain",
+      "visual_verification_note": "Required: confirm via video inspection whether 1 sign or 2 distinct signs were produced",
+      "approved_by_annotator_ids": []
+    }
+  }
+}

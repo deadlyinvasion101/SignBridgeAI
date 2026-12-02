@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "project": "SignBridge AI — P12 ISL Dataset Integration",
+  "generated_at": "2026-11-24T20:20:00+05:30",
+  "collection_definitions": {
+    "Collection_A_Visual_Lexicon": {
+      "purpose": "Learn grounded, signer-invariant representations for individual ISL signs and vocabulary concepts.",
+      "priority_datasets": ["FDMSE-ISL", "INCLUDE", "INCLUDE-50", "ISL_Alphabets_Numerals"],
+      "expected_vocabulary_size": "2,250+ distinct ISL lexical concepts",
+      "annotation_granularity": "word / alphabet / numeral",
+      "supervision_type": "lexical classification and semantic contrastive pretraining"
+    },
+    "Collection_B_Sentence_Translation": {
+      "purpose": "Learn complete conversational sentence translation and ISL-to-English grammar mappings.",
+      "priority_datasets": ["ISL-CSLTR", "ISLVT", "IIITB_ISLI", "iSign_GloSL", "ISH_NEWS"],
+      "expected_sentence_pairs": "6,000+ continuous sentence clips with paired English text and glosses",
+      "annotation_granularity": "sentence-level continuous signing with temporal boundaries",
+      "supervision_type": "continuous sequence-to-sequence translation with gloss anchoring"
+    }
+  },
+  "standardized_manifest_columns": {
+    "sample_id": "Unique identifier formatted as <dataset_source>_<original_id>",
+    "collection_type": "lexicon | translation",
+    "dataset_source": "fdmse | include | alphabet | isl_csltr | islvt | iiitb | glosl | ish_news",
+    "signer_id": "Documented signer code (e.g. signer_01) or 'unknown' if unannotated",
+    "video_ref": "Source video or recording session ID",
+    "camera_view": "frontal | left | right | side",
+    "isl_gloss": "Space-separated ISL gloss transcription (uppercase) if available",
+    "english_translation": "Target English text or word label",
+    "additional_language": "Marathi translation (for ISLVT) or null",
+    "annotation_level": "word | alphabet | numeral | sentence",
+    "duration_sec": "Duration of signing sequence in seconds",
+    "frame_count": "Total valid frames in sequence",
+    "fps": "Video recording frame rate (e.g. 25, 30, 60)",
+    "has_300d_features": "Boolean indicating whether 300-D face-free features exist",
+    "feature_path": "Relative path to pre-extracted .npy feature tensor",
+    "split": "train | dev | test (strictly signer-disjoint where signer IDs are available)",
+    "license": "CC BY 4.0 | CC BY-NC 4.0 | Academic Research Use | Apache 2.0"
+  },
+  "signer_aware_split_policy": {
+    "rule_1": "No individual signer may overlap between train, dev, and test sets.",
+    "rule_2": "Where signer IDs are unavailable, source video sessions must be strictly disjoint.",
+    "rule_3": "Test split must contain at least one native deaf signer whose recordings never appear in train or dev.",
+    "rule_4": "Multi-view recordings of the same utterance (e.g. FDMSE left/front/right or ISLVT front/side) must remain in the same split partition."
+  }
+}

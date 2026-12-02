@@ -1,0 +1,95 @@
+# =============================================================================
+# SignBridge AI — Pilot 25-Class Experiment Configuration
+# =============================================================================
+# This configuration defines our Phase 1 pilot dataset of 25 isolated signs
+# sourced from the INCLUDE dataset (Sridhar et al., ACM MM 2020; CC BY 4.0).
+# =============================================================================
+
+name: "pilot25"
+version: "1.0.0"
+description: "25-class isolated ISL recognition pilot covering greetings, pronouns, people, adjectives, and places"
+
+# ----- Vocabulary (25 verified classes from INCLUDE) -----
+signs:
+  # Greetings (5)
+  - {id: 0,  label: "Hello",         gloss: "HELLO",         category: "Greetings", include: "Greetings/48. Hello"}
+  - {id: 1,  label: "Thank you",     gloss: "THANK-YOU",     category: "Greetings", include: "Greetings/55. Thank you"}
+  - {id: 2,  label: "How are you",   gloss: "HOW-ARE-YOU",   category: "Greetings", include: "Greetings/49. How are you"}
+  - {id: 3,  label: "Alright",       gloss: "ALRIGHT",       category: "Greetings", include: "Greetings/50. Alright"}
+  - {id: 4,  label: "Good Morning",  gloss: "GOOD-MORNING",  category: "Greetings", include: "Greetings/51. Good Morning"}
+  # Pronouns (5)
+  - {id: 5,  label: "I",             gloss: "I",             category: "Pronouns",  include: "Pronouns/40. I"}
+  - {id: 6,  label: "You",           gloss: "YOU",           category: "Pronouns",  include: "Pronouns/41. you"}
+  - {id: 7,  label: "He",            gloss: "HE",            category: "Pronouns",  include: "Pronouns/42. he"}
+  - {id: 8,  label: "She",           gloss: "SHE",           category: "Pronouns",  include: "Pronouns/43. she"}
+  - {id: 9,  label: "We",            gloss: "WE",            category: "Pronouns",  include: "Pronouns/45. we"}
+  # People & Family (4)
+  - {id: 10, label: "Father",        gloss: "FATHER",        category: "People",    include: "People/61. Father"}
+  - {id: 11, label: "Mother",        gloss: "MOTHER",        category: "People",    include: "People/60. Mother"}
+  - {id: 12, label: "Brother",       gloss: "BROTHER",       category: "People",    include: "People/66. Brother"}
+  - {id: 13, label: "Sister",        gloss: "SISTER",        category: "People",    include: "People/67. Sister"}
+  # Adjectives & Feelings (5)
+  - {id: 14, label: "Happy",         gloss: "HAPPY",         category: "Adjectives",include: "Adjectives/3. happy"}
+  - {id: 15, label: "Good",          gloss: "GOOD",          category: "Adjectives",include: "Adjectives/94. good"}
+  - {id: 16, label: "Bad",           gloss: "BAD",           category: "Adjectives",include: "Adjectives/95. bad"}
+  - {id: 17, label: "Hot",           gloss: "HOT",           category: "Adjectives",include: "Adjectives/87. hot"}
+  - {id: 18, label: "Cold",          gloss: "COLD",          category: "Adjectives",include: "Adjectives/88. cold"}
+  # Places & Institutions (3)
+  - {id: 19, label: "House",         gloss: "HOUSE",         category: "Places",    include: "Places/19. House"}
+  - {id: 20, label: "School",        gloss: "SCHOOL",        category: "Places",    include: "Places/24. School"}
+  - {id: 21, label: "Hospital",      gloss: "HOSPITAL",      category: "Places",    include: "Places/30. Hospital"}
+  # Occupations & Community (3)
+  - {id: 22, label: "Teacher",       gloss: "TEACHER",       category: "Jobs",      include: "Jobs/84. Teacher"}
+  - {id: 23, label: "Doctor",        gloss: "DOCTOR",        category: "Jobs",      include: "Jobs/87. Doctor"}
+  - {id: 24, label: "Police",        gloss: "POLICE",        category: "Jobs",      include: "Jobs/92. Police"}
+
+# ----- Storage & Dataset Paths -----
+data:
+  raw_dir: "datasets/raw"
+  processed_dir: "datasets/processed/pilot25"
+  metadata_dir: "datasets/metadata"
+  splits_dir: "datasets/splits"
+  manifest_path: "datasets/metadata/manifest.csv"
+  split_source: "official"               # Use AI4Bharat official split lists
+  val_from_train_ratio: 0.15             # Stratified 15% train->val fallback if a class lacks val entries
+
+# ----- Feature Extraction & Preprocessing -----
+features:
+  fps: 15                                # Subsample video to 15 frames per second
+  seq_len: 64                            # Fixed sequence length after linear resampling
+  feature_dim: 108                       # (12 pose + 21 left hand + 21 right hand) * 2 coordinates
+  normalization: "minmax"                # Part-wise min-max scaling to [-1, 1] per axis
+  min_hand_confidence: 0.7
+  min_pose_confidence: 0.7
+
+# ----- Augmentation Settings (Applied to Training Split Only) -----
+augmentation:
+  enabled: true
+  target_samples_per_class: 100          # Augment train samples until ~100 per class
+  noise_std: [15.0, 30.0]                # Gaussian pixel noise on raw frames
+  max_rotation_deg: 7.0                  # Subtle rotation (-7 to +7 degrees)
+  cutout_area: [0.10, 0.20]              # 10-20% occluding patch
+
+# ----- Neural Network Model -----
+model:
+  architecture: "bilstm_attention"       # "mlp" | "lstm" | "gru" | "bilstm" | "bilstm_attention"
+  input_size: 108
+  hidden_size: 256
+  num_layers: 2
+  num_classes: 25
+  dropout: 0.5
+  bidirectional: true
+
+# ----- Training Hyperparameters -----
+training:
+  seed: 42
+  device: "auto"                         # Auto-selects CUDA if RTX 4050 is detected
+  batch_size: 32
+  learning_rate: 0.001
+  weight_decay: 0.01
+  optimizer: "adamw"
+  max_epochs: 150
+  early_stopping_patience: 15
+  scheduler: "reduce_on_plateau"
+  scheduler_factor: 0.5
+  scheduler_patience: 5

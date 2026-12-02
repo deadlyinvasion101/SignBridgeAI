@@ -1,0 +1,26 @@
+class_id,gloss,category,dataset_source,sample_count,selection_status
+0,HELLO,Greetings,INCLUDE/Greetings/48. Hello,21,verified_downloaded
+1,THANK-YOU,Greetings,INCLUDE/Greetings/55. Thank you,21,verified_downloaded
+2,HOW-ARE-YOU,Greetings,INCLUDE/Greetings/49. How are you,21,verified_downloaded
+3,ALRIGHT,Greetings,INCLUDE/Greetings/50. Alright,21,verified_downloaded
+4,GOOD-MORNING,Greetings,INCLUDE/Greetings/51. Good Morning,21,verified_downloaded
+5,I,Pronouns,INCLUDE/Pronouns/40. I,21,verified_downloaded
+6,YOU,Pronouns,INCLUDE/Pronouns/41. you,21,verified_downloaded
+7,HE,Pronouns,INCLUDE/Pronouns/42. he,21,verified_downloaded
+8,SHE,Pronouns,INCLUDE/Pronouns/43. she,21,verified_downloaded
+9,WE,Pronouns,INCLUDE/Pronouns/45. we,21,verified_downloaded
+10,FATHER,People,INCLUDE/People/61. Father,20,verified_downloaded
+11,MOTHER,People,INCLUDE/People/60. Mother,20,verified_downloaded
+12,BROTHER,People,INCLUDE/People/66. Brother,21,verified_downloaded
+13,SISTER,People,INCLUDE/People/67. Sister,20,verified_downloaded
+14,HAPPY,Adjectives,INCLUDE/Adjectives/3. happy,21,verified_downloaded
+15,GOOD,Adjectives,INCLUDE/Adjectives/94. good,21,verified_downloaded
+16,BAD,Adjectives,INCLUDE/Adjectives/95. bad,21,verified_downloaded
+17,HOT,Adjectives,INCLUDE/Adjectives/87. hot,21,verified_downloaded
+18,COLD,Adjectives,INCLUDE/Adjectives/88. cold,20,verified_downloaded
+19,HOUSE,Places,INCLUDE/Places/19. House,21,verified_downloaded
+20,SCHOOL,Places,INCLUDE/Places/24. School,20,verified_downloaded
+21,HOSPITAL,Places,INCLUDE/Places/30. Hospital,20,verified_downloaded
+22,TEACHER,Jobs,INCLUDE/Jobs/84. Teacher,14,verified_downloaded
+23,DOCTOR,Jobs,INCLUDE/Jobs/87. Doctor,14,verified_downloaded
+24,POLICE,Jobs,INCLUDE/Jobs/92. Police,14,verified_downloaded

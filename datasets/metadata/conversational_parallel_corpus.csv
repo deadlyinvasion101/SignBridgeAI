@@ -1,0 +1,180 @@
+sentence_id,source,english_sentence,isl_gloss,marathi_sentence,split
+csltr_are_you_free_today,isl_csltr,are you free today,YOU FREE TODAY,,train
+csltr_are_you_hiding_something,isl_csltr,are you hiding something,YOU HIDE SOMETHING,,train
+csltr_bring_water_for_me,isl_csltr,bring water for me,BRING WATER ME,,train
+csltr_can_i_help_you,isl_csltr,can i help you,I HELP YOU,,train
+csltr_can_you_repeat_that_please,isl_csltr,can you repeat that please,YOU REPEAT PLEASE,,train
+csltr_comb_your_hair,isl_csltr,comb your hair,COMB YOU HAIR,,train
+csltr_congratulations,isl_csltr,congratulations,CONGRATULATIIONS,,train
+csltr_could_you_please_talk_slower,isl_csltr,could you please talk slower,YOU PLEASE TALK SLOWER,,train
+csltr_do_me_a_favour,isl_csltr,do me a favour,DO ME FAVOUR,,train
+csltr_do_not_abuse_him,isl_csltr,do not abuse him,DONOT ABUSE HIM,,train
+csltr_do_not_be_stubborn,isl_csltr,do not be stubborn,DONOT BE STUBBORN,,train
+csltr_do_not_hurt_me,isl_csltr,do not hurt me,DONOT HURT ME,,train
+csltr_do_not_make_me_angry,isl_csltr,do not make me angry,DO NOT MAKE ME ANGRY,,train
+csltr_do_not_take_it_to_the_heart,isl_csltr,do not take it to the heart,DO NOT TAKE IT HEART,,train
+csltr_do_not_worry,isl_csltr,do not worry,DO NOT WORRY,,train
+csltr_do_you_need_something,isl_csltr,do you need something,DO YOU NEED SOMETHING,,train
+csltr_go_and_sleep,isl_csltr,go and sleep,GO SLEEP,,train
+csltr_had_your_food,isl_csltr,had your food,YOUR FOOD,,train
+csltr_he_came_by_train,isl_csltr,he came by train,HE CAME TRAIN,,train
+csltr_he_is_going_into_the_room,isl_csltr,he is going into the room,HE GO INTO ROOM,,train
+csltr_he_is_on_the_way,isl_csltr,he is on the way,HE ON WAY,,train
+csltr_he_she_is_my_friend,isl_csltr,he she is my friend,HE SHE MY FRIEND,,train
+csltr_he_would_be_coming_today,isl_csltr,he would be coming today,HE COMING TODAY,,train
+csltr_help_me,isl_csltr,help me,HELP ME,,train
+csltr_hi_how_are_you,isl_csltr,hi how are you,HI HOW YOU,,train
+csltr_how_are_things,isl_csltr,how are things,HOW THINGS,,train
+csltr_how_can_i_help_you,isl_csltr,how can i help you,HOW I HELP YOU,,train
+csltr_how_can_i_trust_you,isl_csltr,how can i trust you,HOW I TRUST YOU,,train
+csltr_how_dare_you,isl_csltr,how dare you,HOW DARE YOU,,train
+csltr_how_old_are_you,isl_csltr,how old are you,HOW OLD YOU,,train
+csltr_i_am_age,isl_csltr,i am (age),I (AGE),,train
+csltr_i_am_afraid_of_that,isl_csltr,i am afraid of that,I AFRAID THAT,,train
+csltr_i_am_crying,isl_csltr,i am crying,I CRY,,train
+csltr_i_am_feeling_bored,isl_csltr,i am feeling bored,I FEELING BORED,,train
+csltr_i_am_feeling_cold,isl_csltr,i am feeling cold,I FEELING COLD,,train
+csltr_i_am_fine_thank_you_sir,isl_csltr,i am fine. thank you sir,I FINE. THANK YOU SIR,,train
+csltr_i_am_hungry,isl_csltr,i am hungry,I HUNGRY,,train
+csltr_i_am_in_dilemma_what_to_do,isl_csltr,i am in dilemma what to do,I IN DILEMMA WHAT TO DO,,train
+csltr_i_am_not_really_sure,isl_csltr,i am not really sure,I NOT REALLY SURE,,train
+csltr_i_am_really_grateful,isl_csltr,i am really grateful,I REALLY GRATEFUL,,train
+csltr_i_am_sitting_in_the_class,isl_csltr,i am sitting in the class,I SITTING IN THE CLASS,,train
+csltr_i_am_so_sorry_to_hear_that,isl_csltr,i am so sorry to hear that,I AM SO SORRY TO HEAR THAT,,train
+csltr_i_am_suffering_from_fever,isl_csltr,i am suffering from fever,I SUFFERING FROM FEVER,,train
+csltr_i_am_tired,isl_csltr,i am tired,I TIRED,,train
+csltr_i_am_very_happy,isl_csltr,i am very happy,I VERY HAPPY,,train
+csltr_i_can_not_help_you_there,isl_csltr,i can not help you there,I NOT HELP YOU THERE,,train
+csltr_i_do_not_agree,isl_csltr,i do not agree,I DONOT AGREE,,train
+csltr_i_do_not_like_it,isl_csltr,i do not like it,I DO NOT LIKE IT,,train
+csltr_i_do_not_mean_it,isl_csltr,i do not mean it,I DO NOT MEAN IT,,train
+csltr_i_dont_agree,isl_csltr,i dont agree,I DONT AGREE,,train
+csltr_i_enjoyed_a_lot,isl_csltr,i enjoyed a lot,I ENJOYED A LOT,,train
+csltr_i_got_hurt,isl_csltr,i got hurt,I GOT HURT,,train
+csltr_i_like_you_i_love_you,isl_csltr,i like you i love you,I LIKE YOU I LOVE YOU,,train
+csltr_i_need_water,isl_csltr,i need water,I NEED WATER,,train
+csltr_i_promise,isl_csltr,i promise,I PROMISE,,train
+csltr_i_really_appreciate_it,isl_csltr,i really appreciate it,I REALLY APPRECIATE IT,,train
+csltr_i_somehow_got_to_know_about_it,isl_csltr,i somehow got to know about it,I SOMEHOW GOT KNOW ABOUT IT,,train
+csltr_i_was_stopped_by_some_one,isl_csltr,i was stopped by some one,I STOPPED BY SOMEONE,,train
+csltr_it_does_not_make_any_difference_to_me,isl_csltr,it does not make any difference to me,IT DO NOT MAKE ANY DIFFERENCE TO ME,,train
+csltr_it_was_nice_chatting_with_you,isl_csltr,it was nice chatting with you,IT NICE CHAT WITH YOU,,train
+csltr_let_him_take_time,isl_csltr,let him take time,LET HIM TAKE TIME,,train
+csltr_my_name_is_xxxxxxxx,isl_csltr,my name is xxxxxxxx,MY NAME XXXXXXXX,,train
+csltr_nice_to_meet_you,isl_csltr,nice to meet you,NICE MEET YOU,,train
+csltr_no_need_to_worry_dont_worry,isl_csltr,no need to worry dont worry,NO NEED WORRY DONT WORRY,,train
+csltr_now_onwards_he_will_never_hurt_you,isl_csltr,now onwards he will never hurt you,NOW ONWARDS HE NEVER HURT YOU,,train
+csltr_pour_some_more_water_into_the_glass,isl_csltr,pour some more water into the glass,POUR SOME MORE WATER INTO THE GLASS,,train
+csltr_prepare_the_bed,isl_csltr,prepare the bed,PREPARE BED,,train
+csltr_serve_the_food,isl_csltr,serve the food,SERVE FOOD,,train
+csltr_shall_we_go_outside,isl_csltr,shall we go outside,WE GO OUTSIDE,,train
+csltr_speak_softly,isl_csltr,speak softly,SPEAK SOFTLY,,train
+csltr_take_care_of_yourself,isl_csltr,take care of yourself,TAKE CARE OF YOURSELF,,train
+csltr_tell_me_truth,isl_csltr,tell me truth,TELL ME TRUTH,,train
+csltr_thank_you_so_much,isl_csltr,thank you so much,THANK YOU SO MUCH,,train
+csltr_that_is_so_kind_of_you,isl_csltr,that is so kind of you,THAT KIND YOU,,train
+csltr_this_place_is_beautiful,isl_csltr,this place is beautiful,THIS PLACE BEAUTIFUL,,train
+csltr_try_to_understand,isl_csltr,try to understand,TRY TO UNDERSTAND,,train
+csltr_turn_on_light_turn_off_light,isl_csltr,turn on light turn off light,TURN ON LIGHT TURN OFF LIGHT,,train
+csltr_we_are_all_with_you,isl_csltr,we are all with you,WE ALL WITH YOU,,train
+csltr_wear_the_shirt,isl_csltr,wear the shirt,WEAR SHIRT,,train
+csltr_what_are_you_doing,isl_csltr,what are you doing,WHAT YOU DO,,train
+csltr_what_did_you_tell_him,isl_csltr,what did you tell him,WHAT YOU TELL HIM,,train
+csltr_what_do_you_do,isl_csltr,what do you do,WHAT YOU DO,,train
+csltr_what_do_you_think,isl_csltr,what do you think,WHAT DO YOU THINK,,train
+csltr_what_do_you_want_to_become,isl_csltr,what do you want to become,WHAT DO YOU WANT BECOME,,train
+csltr_what_happened,isl_csltr,what happened,WHAT HAPPENED,,train
+csltr_what_have_you_planned_for_your_career,isl_csltr,what have you planned for your career,WHAT HAVE YOU PLAN YOUR CAREER,,train
+csltr_what_is_your_phone_number,isl_csltr,what is your phone number,WHAT YOUR PHONE NUMBER,,train
+csltr_what_you_want,isl_csltr,what you want,WHAT YOU WANT,,train
+csltr_when_will_the_train_leave,isl_csltr,when will the train leave,WHEN TRAIN LEAVE,,train
+csltr_where_are_you_from,isl_csltr,where are you from,WHERE YOU FROM,,train
+csltr_which_college_school_are_you_from,isl_csltr,which college school are you from,WHICH COLLEGE SCHOOL YOU FROM,,train
+csltr_who_are_you,isl_csltr,who are you,WHO YOU,,train
+csltr_why_are_you_angry,isl_csltr,why are you angry,WHY YOU ANGRY,,train
+csltr_why_are_you_crying,isl_csltr,why are you crying,WHY YOU CRY,,train
+csltr_why_are_you_disappointed,isl_csltr,why are you disappointed,WHY YOU DISAPPOINTED,,train
+csltr_you_are_bad,isl_csltr,you are bad,YOU BAD,,train
+csltr_you_are_good,isl_csltr,you are good,YOU GOOD,,train
+csltr_you_are_welcome,isl_csltr,you are welcome,YOU WELCOME,,train
+csltr_you_can_do_it,isl_csltr,you can do it,YOU DO IT,,train
+csltr_you_do_anything_i_do_not_care,isl_csltr,"you do anything, i do not care","YOU DO ANYTHING, I DO NOT CARE",,train
+csltr_you_need_a_medicine_take_this_one,isl_csltr,"you need a medicine, take this one","YOU NEED A MEDICINE, TAKE THIS ONE",,train
+islvt_s001,islvt,hello how are you,hello you how?,नमस्कार कसा आहेस,train
+islvt_s002,islvt,welcome home,Home welcome,घरात स्वागत आहे,train
+islvt_s003,islvt,familly is big,family big,कुटुंब मोठे आहे,train
+islvt_s004,islvt,mother cooks food,mother food cook,आई अन्न शिजवते,train
+islvt_s005,islvt,boy is short,boy short,मुलगा लहान आहे,train
+islvt_s006,islvt,girl is hungry,girl hungry,मुलगी भुकेली आहे,train
+islvt_s007,islvt,marriage is today,marraige today,आज लग्न आहे,train
+islvt_s008,islvt,aunty is watring plants,aunty plants water,आंटी झाडांना पाणी देत ​​आहे,train
+islvt_s009,islvt,uncle gets fruits,uncle fruits get,काकांना फळे मिळतात,train
+islvt_s010,islvt,grandfather is sick,grandfather sick,आजोबा आजारी आहेत,train
+islvt_s011,islvt,grand mother is going to market,grand mother market go,आजी बाजारात जाणार आहेत,train
+islvt_s012,islvt,grandmother will go the market,grandmother market go will,आजी बाजारात जाईल,train
+islvt_s013,islvt,grandmother had gone to market,before grand mother market go finish,आजी बाजारात गेली होती,train
+islvt_s014,islvt,baby is cute,baby cute,बाळ गोंडस आहे,train
+islvt_s015,islvt,the couple just seperated,both just seperate,हे जोडपे नुकतेच विभक्त झाले,train
+islvt_s016,islvt,they were granted divorced,they apply divorce,त्यांना घटस्फोट मंजूर करण्यात आला,train
+islvt_s017,islvt,which places can we go to see,we place see go which,आपण कोणत्या ठिकाणी जाऊन पाहू शकतो,train
+islvt_s018,islvt,i came home very late,i home reach very late,मी खूप उशीरा घरी आलो,test
+islvt_s019,islvt,this is not mywork,this work my not,हे माझे काम नाही,train
+islvt_s020,islvt,i will let you know in a day,this day i inform you,मी तुम्हाला एका दिवसात कळवेल,train
+islvt_s021,islvt,we are going out in night,we night go out,आम्ही रात्री बाहेर जात आहोत,test
+islvt_s022,islvt,this week we are having holiday,we this week holiday,या आठवड्यात आम्हाला सुट्टी आहे,train
+islvt_s023,islvt,christmas is a month of celebration,christmas month celebration,ख्रिसमस हा उत्सवाचा महिना आहे,test
+islvt_s024,islvt,this is not a leap year,this year feb 29 date leap not,हे लीप वर्ष नाही,test
+islvt_s025,islvt,raju came before tanu,raju first come tanu after,राजू तनुच्या आधी आला,train
+islvt_s026,islvt,i will eat after him,first him eat after i eat,मी त्याच्या मागे खाईन,train
+islvt_s028,islvt,finish your work,you work finish,तुमचे काम पूर्ण करा,train
+islvt_s029,islvt,the temparature near furnac is hot,furnac machine near temperature hot,भट्टीजवळचे तापमान गरम असते,train
+islvt_s030,islvt,it is veryhot here,hot very here,येथे खूप गरम आहे,train
+islvt_s031,islvt,food is tastty,food taste good,अन्न चवदार आहे,val
+islvt_s032,islvt,it is cold coffee,it cold coffee,ती थंड कॉफी आहे,val
+islvt_s033,islvt,it is cold in pune,pune cold,पुनरमध्ये थंडी आहे,val
+islvt_s034,islvt,pizza is not healhty food,pizza food healthy not,पिझ्झा हे आरोग्यदायी अन्न नाही,val
+islvt_s035,islvt,milk is good for health,milk health good,दूध आरोग्यासाठी चांगले आहे,val
+islvt_s036,islvt,children like to drink milk,children milk drink like,मुलांना दूध प्यायला आवडते,val
+islvt_s037,islvt,coffee is hot,coffee hot,कॉफी गरम आहे,train
+islvt_s038,islvt,curd is sweet,curd sweet,दही गोड आहे,train
+islvt_s039,islvt,eggs are white,egg white,अंडी पांढरी आहेत,train
+islvt_s040,islvt,my bag is of blue colour,my bag color blue,माझी बॅग निळ्या रंगाची आहे,train
+islvt_s041,islvt,the dress is in green,dress color green,ड्रेस हिरव्या रंगात आहे,train
+islvt_s043,islvt,black eyes,eyescolor black,काळे डोळे,train
+islvt_s044,islvt,i love black coffee,i black coffe like,मला ब्लॅक कॉफी आवडते,train
+islvt_s045,islvt,she has no money,she money not,तिच्याकडे पैसे नाहीत,train
+islvt_s046,islvt,apple are nutricious,apple in vitamin-mineral have,सफरचंद पौष्टिक आहेत,train
+islvt_s047,islvt,cheese toppings are good,cheese topings good,चीज टॉपी जीएस चांगले आहेत,train
+islvt_s048,islvt,he drinks too much,he drink more,तो खूप मद्यपान करतो,train
+islvt_s049,islvt,she is born with silver spoon,she live life like queen,ती चांदीच्या चमच्याने जन्मली आहे,train
+islvt_s050,islvt,i eat fruits with fork,i fruit fork eat,मी काट्याने फ्युट्स खातो,train
+islvt_s051,islvt,cup is of white colour,Cup color white light,कप पांढऱ्या रंगाचा आहे,train
+islvt_s052,islvt,cereals have protein,cereals protein have,तृणधान्यांमध्ये प्रथिने असतात,train
+islvt_s053,islvt,water is cold,water cold,पाणी थंड आहे,val
+islvt_s054,islvt,cookies are stale,cookies stale,कुकीज शिळ्या आहेत,val
+islvt_s055,islvt,cookies are fresh,cookies fresh,कुकीज ताज्या आहेत,val
+islvt_s056,islvt,clothes are old,clothes old,कपडे जुने आहेत,val
+islvt_s057,islvt,shirt is white,shirt white,शर्ट पांढरा आहे,train
+islvt_s058,islvt,pants are old,pants old,पॅंट जुनी आहे,train
+islvt_s059,islvt,socks are torn,socks torn,मोजे फाटलेले आहेत,train
+islvt_s060,islvt,shoes are dirty,shoes dirty,शूज गलिच्छ आहेत,train
+islvt_s061,islvt,health is important,Health important,आरोग्य महत्वाचे आहे,train
+islvt_s062,islvt,wash your hands,your hands wash,आपले हात धुआ,train
+islvt_s063,islvt,i have to give her ten rupees,i her give ten rupees have,मला तिला दहा रुपये द्यावे लागतील.,train
+islvt_s064,islvt,dollars are american currency,Money american use dollars,डॉलर हे अमेरिकन चलन आहे.,train
+islvt_s065,islvt,coins are too many,coins many too,मला तिला दहा रुपये द्यावे लागतील,train
+islvt_s066,islvt,what is thecost of tickets,tickets cost what,तिकिटांची किंमत किती आहे?,train
+islvt_s067,islvt,i have five paisa,i paisa five have,नाणी खूप आहेत,train
+islvt_s068,islvt,there are many animals in zoo,there zoo in animals many,तिकिटांची किंमत काय आहे,train
+islvt_s069,islvt,cat is apet animal,Cat apet animal,मांजर हा चपखल प्राणी आहे,train
+islvt_s070,islvt,dog is a pet animal,dog pet animal,कुत्रा हा पाळीव प्राणी आहे,train
+islvt_s071,islvt,birds fly in sky,birds sky fly,पक्षी आकाशात उडतात,train
+islvt_s072,islvt,i go to bathroom,i bathroom go,मी बाथरूमला जातो,train
+islvt_s073,islvt,i brush my teeth,my teeth brush,मी दात घासतो,train
+islvt_s074,islvt,she broke her teeth,her teeth broke,तिने तिचे दात तोडले,train
+islvt_s075,islvt,sleep well,sleep well,चांगली झोप,test
+islvt_s076,islvt,he will comb his hair,his hair comb will,तो त्याचे केस चोळणार आहे.,test
+islvt_s077,islvt,there is sun light in room,room in sun light,खोलीत सूर्यप्रकाश आहे,test
+islvt_s079,islvt,clean yourteeth,your Teeth clean,आपले दात स्वच्छ करा,test
+islvt_s080,islvt,clean the floor,floor clean,फरशी स्वच्छ करा,test
+islvt_s081,islvt,this is a wooden comb,this comb wooden,ही एक लाकडी कंगवा आहे,test

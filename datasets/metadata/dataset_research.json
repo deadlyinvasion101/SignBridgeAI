@@ -1,0 +1,131 @@
+{
+  "project": "SignBridge AI",
+  "milestone": "Milestone 2: Dataset Research, Verification & Selection",
+  "generated_at": "2026-11-22T00:34:00+05:30",
+  "datasets": [
+    {
+      "dataset_name": "INCLUDE",
+      "full_title": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
+      "authors": [
+        "Advaith Sridhar",
+        "Rohith Gandhi Ganesan",
+        "Pratyush Kumar",
+        "Mitesh M. Khapra"
+      ],
+      "institution": "AI4Bharat, IIT Madras",
+      "publication": "ACM Multimedia 2020",
+      "research_status": "Selected as Primary Dataset for Phase 1",
+      "task_type": "Isolated Sign Language Recognition (ISLR)",
+      "target_language": "Indian Sign Language (ISL)",
+      "source_links": {
+        "zenodo_record": "https://zenodo.org/records/4010759",
+        "zenodo_api": "https://zenodo.org/api/records/4010759",
+        "github_repository": "https://github.com/AI4Bharat/INCLUDE",
+        "huggingface_metadata": "https://huggingface.co/datasets/ai4bharat/INCLUDE",
+        "official_splits_url": "https://raw.githubusercontent.com/AI4Bharat/INCLUDE/master/train_test_paths/{name}.txt"
+      },
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "access_method": "Open access (HTTP direct download / Zenodo API / HTTP Range requests on category zips)",
+      "dataset_metrics": {
+        "total_classes": 263,
+        "total_videos": 4292,
+        "standard_subsets": [
+          {
+            "name": "INCLUDE-50",
+            "classes": 50,
+            "train_videos": 766,
+            "test_videos": 192
+          }
+        ],
+        "categories_count": 15,
+        "categories_list": [
+          "Adjectives",
+          "Animals",
+          "Clothes",
+          "Colours",
+          "Days and Time",
+          "Electronics",
+          "Greetings",
+          "Home",
+          "Jobs",
+          "Means of Transportation",
+          "People",
+          "Places",
+          "Pronouns",
+          "Seasons",
+          "Society"
+        ],
+        "signers_count": 7,
+        "signer_details": "Deaf student signers from St. Louis School for the Deaf, Adyar, Chennai",
+        "samples_per_class": "10 to 30 repetitions (average 15-20 across 7 signers)",
+        "video_specifications": {
+          "resolution": "1920x1080 (Full HD)",
+          "frame_rate": "25-30 FPS",
+          "format": ".MOV / .mp4",
+          "channels": "RGB"
+        },
+        "signer_id_annotated": false,
+        "official_splits_available": true
+      },
+      "storage_requirements": {
+        "full_dataset_raw_gb": 56.8,
+        "target_25_class_subset_raw_gb": 4.5,
+        "target_25_class_landmarks_mb": 350,
+        "include50_raw_gb": 12.5,
+        "hardware_feasible": true
+      },
+      "evaluation_findings": {
+        "suitability_for_isolated_recognition": "High",
+        "suitability_for_continuous_translation": "Low (requires synthetic concatenation)",
+        "selective_download_supported": true
+      }
+    },
+    {
+      "dataset_name": "iSign / ISLTranslate",
+      "full_title": "ISLTranslate (ACL 2023) / iSign: A Benchmark for Indian Sign Language Processing (ACL 2024)",
+      "authors": [
+        "Abhinav Joshi",
+        "Susmit Agrawal",
+        "Ashutosh Modi",
+        "et al."
+      ],
+      "institution": "Exploration Lab, IIT Gandhinagar",
+      "publication": "ACL 2023 & ACL 2024 Findings",
+      "research_status": "Evaluated & Recommended for Phase 2 / Phase 3",
+      "task_type": "Continuous Sign Language Translation (SLT) & Sign Language Processing",
+      "target_language": "Indian Sign Language (ISL) to English",
+      "source_links": {
+        "project_website": "https://exploration-lab.github.io/iSign/",
+        "huggingface_repository": "https://huggingface.co/datasets/Exploration-Lab/iSign",
+        "github_repository": "https://github.com/Exploration-Lab/ISLTranslate"
+      },
+      "license": "Research / Non-Commercial Use (CC BY-NC or Academic User Agreement)",
+      "access_method": "Hugging Face dataset download / GitHub multi-part tar.gz archives",
+      "dataset_metrics": {
+        "isltranslate_pairs": 31222,
+        "isign_pairs": 118000,
+        "english_vocabulary_size": 11655,
+        "supported_tasks": [
+          "SignVideo2Text",
+          "SignPose2Text",
+          "Text2Pose",
+          "Word Prediction",
+          "Sign Semantics"
+        ],
+        "video_style": "Continuous signing (full sentences and conversational phrases)",
+        "gloss_level_annotations": false,
+        "temporal_alignment_provided": false
+      },
+      "storage_requirements": {
+        "full_dataset_raw_gb": 228.0,
+        "pose_features_only_gb": 35.0,
+        "hardware_feasible": false
+      },
+      "evaluation_findings": {
+        "suitability_for_isolated_recognition": "Inappropriate (no fine-grained word boundaries)",
+        "suitability_for_continuous_translation": "High (ideal for end-to-end sentence translation)",
+        "selective_download_supported": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "total_records": 498,
+  "verified_readable": 498,
+  "corrupted_or_missing": 0,
+  "classes_represented": 25,
+  "class_breakdown": {
+    "ALRIGHT": {
+      "train": 15,
+      "val": 2,
+      "test": 4
+    },
+    "BAD": {
+      "train": 15,
+      "val": 2,
+      "test": 4
+    },
+    "BROTHER": {
+      "train": 15,
+      "test": 4,
+      "val": 2
+    },
+    "COLD": {
+      "val": 1,
+      "train": 15,
+      "test": 4
+    },
+    "DOCTOR": {
+      "train": 11,
+      "test": 2,
+      "val": 1
+    },
+    "FATHER": {
+      "train": 14,
+      "test": 4,
+      "val": 2
+    },
+    "GOOD": {
+      "train": 15,
+      "test": 4,
+      "val": 2
+    },
+    "GOOD-MORNING": {
+      "train": 15,
+      "test": 4,
+      "val": 2
+    },
+    "HAPPY": {
+      "train": 15,
+      "test": 4,
+      "val": 2
+    },
+    "HE": {
+      "test": 4,
+      "train": 15,
+      "val": 2
+    },
+    "HELLO": {
+      "test": 4,
+      "train": 15,
+      "val": 2
+    },
+    "HOSPITAL": {
+      "train": 15,
+      "test": 4,
+      "val": 1
+    },
+    "HOT": {
+      "test": 4,
+      "train": 15,
+      "val": 2
+    },
+    "HOUSE": {
+      "train": 15,
+      "test": 4,
+      "val": 2
+    },
+    "HOW-ARE-YOU": {
+      "test": 4,
+      "train": 15,
+      "val": 2
+    },
+    "I": {
+      "test": 4,
+      "train": 15,
+      "val": 2
+    },
+    "MOTHER": {
+      "train": 14,
+      "test": 4,
+      "val": 2
+    },
+    "POLICE": {
+      "train": 10,
+      "test": 3,
+      "val": 1
+    },
+    "SCHOOL": {
+      "train": 14,
+      "test": 4,
+      "val": 2
+    },
+    "SHE": {
+      "val": 2,
+      "train": 15,
+      "test": 4
+    },
+    "SISTER": {
+      "train": 14,
+      "test": 4,
+      "val": 2
+    },
+    "TEACHER": {
+      "train": 11,
+      "val": 1,
+      "test": 2
+    },
+    "THANK-YOU": {
+      "train": 15,
+      "test": 4,
+      "val": 2
+    },
+    "WE": {
+      "train": 15,
+      "test": 4,
+      "val": 2
+    },
+    "YOU": {
+      "train": 15,
+      "test": 4,
+      "val": 2
+    }
+  }
+}

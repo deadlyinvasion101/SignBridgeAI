@@ -1,0 +1,102 @@
+{
+  "audit_phase": "P12.12.1",
+  "verified_date": "2026-11-25",
+  "non_legal_advice_disclaimer": "This evidence index documents factual license texts, repository metadata, checksums, and observed HTTP responses as of 2026-11-25. It does not constitute legal advice or blanket legal clearance.",
+  "original_register_preservation": {
+    "datasets/metadata/dataset_source_license_and_policy_register.csv": "DOES_NOT_EXIST_IN_REPO",
+    "datasets/metadata/p12_12/dataset_source_license_and_policy_register.csv": {
+      "preserved_unmodified": true,
+      "size_bytes": 5423,
+      "sha256": "adbf6626260c69c2bcbb2b0b55586db204a1c65955988797dfbdf099282e8274"
+    }
+  },
+  "local_isign_snapshot_provenance": {
+    "local_file": "datasets/metadata/isltranslate_isign/annotations.csv",
+    "size_bytes": 17729635,
+    "sha256": "7effbdbd937b9bd3c073ca370a536736be22c6245e818cd7bdc131ddc87b4fee",
+    "row_count": 126846,
+    "splits": {"train": 101481, "dev": 12683, "test": 12682},
+    "unique_video_ref": 6058,
+    "cross_split_video_ref_overlap": 0,
+    "non_null_field_audit": {
+      "text": 126846,
+      "fps": 126846,
+      "gloss": 0,
+      "gloss_type": 0,
+      "signer": 0,
+      "start": 0,
+      "end": 0
+    },
+    "verified_upstream_match": {
+      "repo": "https://huggingface.co/datasets/pedroodb/glosl-isl",
+      "commit_sha": "745795543fef509799e7e72640f286605c2ec670",
+      "split_policy": "glosl-splits-v1 (2026-10-09, grouped_topic over video_ref); metadata field glosl_version=0.2",
+      "upstream_annotations_csv_sha256": "7effbdbd937b9bd3c073ca370a536736be22c6245e818cd7bdc131ddc87b4fee",
+      "byte_identical_match": true,
+      "downloader_script_in_repo": "scripts/prepare_5k_dataset.py (fetches poses/<NNNN>/<id>.pose from pedroodb/glosl-isl)",
+      "upstream_card_vs_local_note": "Current upstream pedroodb/glosl-isl card.json ALSO reports annotation_types=[], signers=null, samples=126846, splits={train:101481,dev:12683,test:12682} — matching the local snapshot 100%. Discrepancy arose only when earlier local tables merged Exploration-Lab/iSign, ISLTranslate GitHub, and GloSL into one label or checked non-identical v1.1 auxiliary CSVs on Exploration-Lab/iSign."
+    }
+  },
+  "sources": {
+    "ISL-CSLTR": {
+      "url": "https://data.mendeley.com/datasets/kcmpdxky7p/1",
+      "doi": "10.17632/kcmpdxky7p.1",
+      "evidence_file": "logs/mendeley_kcmpdxky7p_metadata.json",
+      "license_verified": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "ISLVT": {
+      "url": "https://data.mendeley.com/datasets/98mzk82wbb/1",
+      "doi": "10.17632/98mzk82wbb.1",
+      "evidence_file": "logs/mendeley_98mzk82wbb_metadata.json",
+      "license_verified": "CC BY 4.0 (field: data_licence.short_name)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "INCLUDE": {
+      "url": "https://zenodo.org/records/4010759",
+      "doi": "10.1145/3394171.3413528",
+      "evidence_api": "https://zenodo.org/api/records/4010759 (HTTP 200)",
+      "license_verified": "cc-by-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "ISL-FS-Dense": {
+      "url": "https://huggingface.co/datasets/kirandevraj/ISL-Fingerspelling",
+      "project_page": "https://kirandevraj.github.io/ISL-Fingerspelling/",
+      "evidence_api": "https://huggingface.co/api/datasets/kirandevraj/ISL-Fingerspelling (HTTP 200)",
+      "license_verified": "cc-by-nc-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "Exploration-Lab/iSign": {
+      "url": "https://huggingface.co/datasets/Exploration-Lab/iSign",
+      "evidence_api": "https://huggingface.co/api/datasets/Exploration-Lab/iSign (HTTP 200; gated=auto; raw README HTTP 401 unauthenticated)",
+      "license_verified": "cc-by-nc-sa-4.0 (+ gated non-commercial / no-reupload terms)",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "pedroodb/glosl-isl": {
+      "url": "https://huggingface.co/datasets/pedroodb/glosl-isl",
+      "evidence_api": "https://huggingface.co/api/datasets/pedroodb/glosl-isl (HTTP 200; raw README & card.json HTTP 200)",
+      "license_verified": "CC BY-NC 4.0 (README/HF tag); card.json access.reupload_ok='public-nc-sa' quoting Ashutosh Modi (8 Oct 2026) pose-only permission",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "Exploration-Lab/ISLTranslate": {
+      "url": "https://github.com/Exploration-Lab/ISLTranslate",
+      "evidence_api": "https://api.github.com/repos/Exploration-Lab/ISLTranslate (HTTP 200; license=null; LICENSE HTTP 404; README CC BY-NC 4.0 badge for CISLR)",
+      "license_verified": "README CC BY-NC 4.0 badge/text for CISLR dataset (no repo LICENSE file)",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    "FDMSE-ISL": {
+      "url": "https://cs.rkmvu.ac.in/~isl/isl-dataset/",
+      "evidence_http": "HTTP 503 Service Unavailable during 2026-11-25 audit; RKMVERI/FDMSE institutional portal and Dr. Soumitra Samanta contacts verified via institutional web search",
+      "license_verified": "Institutionally Approved Academic / Non-Commercial Access Agreement (EULA required)"
+    },
+    "ISH-NEWS": {
+      "article_url": "https://www.nature.com/articles/s41598-026-60893-0",
+      "doi": "10.1038/s41598-026-60893-0",
+      "article_license_verified": "CC BY-NC-ND 4.0",
+      "article_license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "gdrive_data_availability": "https://drive.google.com/drive/folders/1cr2CETamR8qrkJQ-eHDreAsTavBXMOj6?usp=drive_link (HTML wrapper HTTP 200; separate license unresolved)",
+      "zenodo_code_availability": "https://doi.org/10.5281/zenodo.21027046 (HTTP 403 to automated audit; code license unresolved)",
+      "raw_videos_status": "Cannot be redistributed due to third-party copyright (ISH News)"
+    }
+  }
+}

@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SignBridge AI — Project-1 Report (Medicaps University Format)</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 30mm 20mm 22mm 30mm;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Times New Roman", Times, Georgia, serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #111111;
+    margin: 0;
+    padding: 0;
+  }
+  .sheet {
+    width: 160mm;
+    height: 244.5mm;
+    position: relative;
+    page-break-after: always;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .sheet:last-child {
+    page-break-after: auto;
+  }
+  .sheet-body {
+    width: 100%;
+  }
+  .page-footer {
+    text-align: center;
+    font-size: 10.5pt;
+    color: #111111;
+    padding-top: 2mm;
+    line-height: 1;
+  }
+  .front-heading {
+    text-align: center;
+    font-size: 16pt;
+    font-weight: bold;
+    margin: 0 0 8mm 0;
+    color: #0D1B2A;
+  }
+  .chap-num {
+    text-align: center;
+    font-size: 18pt;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #0D1B2A;
+  }
+  .chap-title {
+    text-align: center;
+    font-size: 18pt;
+    font-weight: bold;
+    line-height: 1.25;
+    margin: 2mm 0 8mm 0;
+    color: #0D1B2A;
+  }
+  .sec-title {
+    text-align: left;
+    font-size: 15pt;
+    font-weight: bold;
+    margin: 5mm 0 2.5mm 0;
+    color: #1C2541;
+  }
+  .sub-title {
+    text-align: left;
+    font-size: 13.5pt;
+    font-weight: bold;
+    margin: 4mm 0 2mm 0;
+    color: #1C2541;
+  }
+  p {
+    text-align: justify;
+    margin: 0 0 3.5mm 0;
+  }
+  ul {
+    margin: 2mm 0 4mm 6mm;
+    padding-left: 4mm;
+  }
+  li {
+    margin-bottom: 1.8mm;
+    text-align: justify;
+  }
+  .tbl-title {
+    font-size: 11pt;
+    font-weight: bold;
+    text-align: center;
+    margin: 3.5mm 0 1.8mm 0;
+    color: #111111;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 0 4.5mm 0;
+    font-size: 9.6pt;
+    line-height: 1.32;
+  }
+  th {
+    background-color: #1C2541;
+    color: #FFFFFF;
+    font-weight: bold;
+    text-align: left;
+    padding: 4.5px 7px;
+    border: 1px solid #1C2541;
+  }
+  td {
+    padding: 4px 7px;
+    border: 1px solid #94A3B8;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td {
+    background-color: #F8FAFC;
+  }
+  .toc-table {
+    font-size: 10.2pt;
+    line-height: 1.34;
+  }
+  .toc-chap td {
+    background-color: #E2E8F0 !important;
+  }
+  td.pg {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  .fig-wrap {
+    text-align: center;
+    margin: 3.5mm 0 4.5mm 0;
+  }
+  .fig-wrap img {
+    max-width: 97%;
+    border: 1px solid #CBD5E1;
+    border-radius: 3px;
+    padding: 2px;
+    background: #FFFFFF;
+  }
+  .screen-wrap img {
+    border: 1.5px solid #1C2541;
+  }
+  .fig-cap {
+    font-size: 10pt;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 1.8mm;
+    color: #111111;
+    line-height: 1.3;
+  }
+  .algo-box {
+    border: 1px solid #64748B;
+    background-color: #F8FAFC;
+    padding: 6px 9px;
+    font-family: "Consolas", monospace;
+    font-size: 8.6pt;
+    line-height: 1.35;
+    white-space: pre-wrap;
+    margin: 2.5mm 0 4mm 0;
+  }
+  .eq-line {
+    text-align: center;
+    font-style: italic;
+    margin: 3mm 0;
+    font-size: 11.2pt;
+  }
+  code {
+    font-family: "Consolas", monospace;
+    font-size: 9.2pt;
+    background: #F1F5F9;
+    padding: 0 3px;
+  }
+  .bib {
+    padding-left: 8mm;
+    text-indent: -8mm;
+    margin-bottom: 1.8mm;
+    font-size: 10pt;
+    line-height: 1.32;
+    text-align: justify;
+  }
+</style>
+</head>
+<body>
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div style="text-align:center; padding-top:4mm;">
+      <div style="font-size:17.5pt; font-weight:bold; line-height:1.3; margin-bottom:10mm;">
+        SignBridge AI: Real-Time Indian Sign Language<br>Recognition and Translation System
+      </div>
+      <div style="font-size:12pt; margin-bottom:2mm;">A Project-1 Report</div>
+      <div style="font-size:12pt; margin-bottom:2mm;">Submitted in partial fulfillment of requirement of the</div>
+      <div style="font-size:12pt; margin-bottom:3mm;">Degree of</div>
+      <div style="font-size:12.5pt; font-weight:bold; line-height:1.35; margin-bottom:8mm;">
+        BACHELOR OF TECHNOLOGY in COMPUTER SCIENCE &amp;<br>ENGINEERING
+      </div>
+      <div style="font-size:12pt; margin-bottom:2.5mm;">BY</div>
+      <div style="font-size:12pt; font-weight:bold; margin-bottom:1.5mm;">Shivam Choudhary (EN23CS301961)</div>
+      <div style="font-size:12pt; font-weight:bold; margin-bottom:8mm;">Shruti Agrawal (EN23CS301997)</div>
+      <div style="font-size:12pt; margin-bottom:2mm;">Under the Guidance of</div>
+      <div style="font-size:12pt; font-weight:bold;">Prof. Kamini Vishwakarma</div>
+      <div style="font-size:11.5pt; margin-bottom:5mm;">Assistant Professor, Department of CSE</div>
+      <div style="margin:3mm auto 3mm auto;">
+<svg width="215" height="175" viewBox="0 0 240 195" xmlns="http://www.w3.org/2000/svg" aria-label="Medicaps University Logo">
+  <defs>
+    <linearGradient id="muGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#132578"/>
+      <stop offset="52%" stop-color="#5B1B57"/>
+      <stop offset="100%" stop-color="#9B112B"/>
+    </linearGradient>
+    <clipPath id="shieldClip">
+      <path d="M62,10 L178,10 L178,56 C178,94 148,118 120,122 C92,118 62,94 62,56 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#shieldClip)">
+    <rect x="60" y="8" width="120" height="118" fill="url(#muGrad)"/>
+    <!-- Crisp white geometric canopy lattice -->
+    <g stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round">
+      <line x1="120" y1="10" x2="120" y2="124"/>
+      <line x1="60" y1="36" x2="180" y2="36"/>
+      <line x1="60" y1="62" x2="180" y2="62"/>
+      <line x1="88" y1="8" x2="88" y2="80"/>
+      <line x1="152" y1="8" x2="152" y2="80"/>
+      <line x1="62" y1="10" x2="120" y2="66"/>
+      <line x1="178" y1="10" x2="120" y2="66"/>
+      <line x1="90" y1="10" x2="152" y2="70"/>
+      <line x1="150" y1="10" x2="88" y2="70"/>
+      <line x1="62" y1="42" x2="120" y2="92"/>
+      <line x1="178" y1="42" x2="120" y2="92"/>
+      <line x1="62" y1="74" x2="120" y2="112"/>
+      <line x1="178" y1="74" x2="120" y2="112"/>
+    </g>
+    <!-- Lower solid U-base split by center trunk -->
+    <path d="M60,72 Q90,94 116,96 L116,124 L60,124 Z" fill="url(#muGrad)"/>
+    <path d="M180,72 Q150,94 124,96 L124,124 L180,124 Z" fill="url(#muGrad)"/>
+    <rect x="115.5" y="76" width="9" height="48" fill="#FFFFFF"/>
+    <path d="M60,70 Q90,92 115.5,95 M180,70 Q150,92 124.5,95" stroke="#FFFFFF" stroke-width="4" fill="none"/>
+  </g>
+  <text x="120" y="156" text-anchor="middle" fill="url(#muGrad)" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="800" letter-spacing="1.5">MEDICAPS</text>
+  <text x="120" y="182" text-anchor="middle" fill="url(#muGrad)" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="600" letter-spacing="5.5">UNIVERSITY</text>
+</svg>
+</div>
+      <div style="font-size:11.5pt; font-weight:bold; line-height:1.4; margin-top:2mm;">
+        Department of Computer Science &amp; Engineering<br>
+        Faculty of Engineering<br>
+        MEDICAPS UNIVERSITY, INDORE - 453331
+      </div>
+      <div style="font-size:12pt; font-weight:bold; margin-top:5mm;">December-2026</div>
+      <div style="font-size:11.5pt;">Session: 2026-2027</div>
+    </div>
+    
+  </div>
+  
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="front-heading">Report Approval</div>
+    <p>The Project-1 &ldquo;SignBridge AI: Real-Time Indian Sign Language Recognition and Translation System&rdquo; is hereby approved as a creditable study of an engineering/computer application subject carried out and presented in a manner satisfactory to warrant its acceptance as prerequisite for the Degree for which it has been submitted.</p>
+    <p>It is to be understood that by this approval the undersigned do not endorse or approve any statement made, opinion expressed, or conclusion drawn therein; but approve the &ldquo;Project-1 Report&rdquo; only for the purpose for which it has been submitted.</p>
+    <div style="display:flex; justify-content:space-between; margin-top:16mm; gap:8mm;">
+      <div style="width:48%; line-height:1.9;">
+        <strong>Internal Examiner</strong><br>
+        Signature: _____________________<br>
+        Name: Prof. Kamini Vishwakarma<br>
+        Designation: Assistant Professor<br>
+        Affiliation: Dept. of CSE, Medicaps University<br>
+        Date: _________________________
+      </div>
+      <div style="width:48%; line-height:1.9;">
+        <strong>External Examiner</strong><br>
+        Signature: _____________________<br>
+        Name: _________________________<br>
+        Designation: ___________________<br>
+        Affiliation: _____________________<br>
+        Date: _________________________
+      </div>
+    </div>
+    
+  </div>
+  <div class="page-footer">ii</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="front-heading" style="text-decoration:underline;">Declaration</div>
+    <p>We hereby declare that the project entitled &ldquo;SignBridge AI: Real-Time Indian Sign Language Recognition and Translation System&rdquo; submitted in partial fulfillment for the award of the degree of Bachelor of Technology in &lsquo;Computer Science &amp; Engineering&rsquo; completed under the supervision of Prof. Kamini Vishwakarma, Assistant Professor, Department of Computer Science &amp; Engineering, Faculty of Engineering, Medicaps University, Indore is an authentic work.</p>
+    <p>Further, we declare that the content of this Project work, in full or in parts, have neither been taken from any other source nor have been submitted to any other Institute or University for the award of any degree or diploma.</p>
+    <div style="text-align:right; margin-top:20mm; line-height:1.5;">
+      _________________________________<br>
+      <strong>Shivam Choudhary</strong><br>
+      Enrollment No.: EN23CS301961<br>
+      Date: ______________
+    </div>
+    <div style="text-align:right; margin-top:16mm; line-height:1.5;">
+      _________________________________<br>
+      <strong>Shruti Agrawal</strong><br>
+      Enrollment No.: EN23CS301997<br>
+      Date: ______________
+    </div>
+    <div style="margin-top:16mm;">Place: Indore</div>
+    
+  </div>
+  <div class="page-footer">iii</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="front-heading" style="text-decoration:underline;">Certificate</div>
+    <p>I, Prof. Kamini Vishwakarma, certify that the project entitled &ldquo;SignBridge AI: Real-Time Indian Sign Language Recognition and Translation System&rdquo; submitted in partial fulfillment for the award of the degree of Bachelor of Technology in &lsquo;Computer Science &amp; Engineering&rsquo; by Shivam Choudhary (EN23CS301961) and Shruti Agrawal (EN23CS301997) is the record carried out by them under my guidance and supervision during the session 2026-2027 and that the work has not formed the basis of award of any other degree elsewhere.</p>
+    <div style="text-align:right; margin-top:26mm; line-height:1.5;">
+      _________________________________<br>
+      <strong>Prof. Kamini Vishwakarma</strong><br>
+      Assistant Professor<br>
+      Department of Computer Science &amp; Engineering<br>
+      Medicaps University, Indore
+    </div>
+    <div style="text-align:right; margin-top:24mm; line-height:1.5;">
+      _________________________________<br>
+      <strong>Prof. (Dr.) Kailash Chandra Bandhu</strong><br>
+      Head of the Department<br>
+      Computer Science &amp; Engineering<br>
+      Medicaps University, Indore
+    </div>
+    
+  </div>
+  <div class="page-footer">iv</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="front-heading">Acknowledgements</div>
+    <p>We would like to express our deepest gratitude to the Honorable Chancellor, Shri R. C. Mittal, who has provided us with every facility to successfully carry out this project, and our profound indebtedness to Prof. (Dr.) D. K. Patnaik, Vice Chancellor, Medicaps University, whose unfailing support and enthusiasm have always boosted up our morale. We also thank Prof. (Dr.) Ratnesh Litoriya, Associate Dean Computing &amp; Allied Branches, Medicaps University, for giving us a chance to work on this project. We would also like to thank our Head of the Department Prof. (Dr.) Kailash Chandra Bandhu for his continuous encouragement for the betterment of the project.</p>
+    <p>We would also like to express our sincere gratitude to our guide Prof. Kamini Vishwakarma, Assistant Professor, Department of Computer Science &amp; Engineering. It is her help, regular technical reviews, and support, due to which we became able to complete the SignBridge AI system and this technical report. Without her support this would not have been possible.</p>
+    <p>Developing SignBridge AI gave us deep practical experience in bridging computer vision research with accessible software engineering&mdash;from extracting MediaPipe upper-body and hand landmarks, training Bidirectional LSTM Attention and fingerspelling MLP models on CUDA, engineering temporal debouncing and explicit user controls, to delivering a WCAG 2.2 AA web application backed by 354 automated tests. We also thank our classmates and families for their encouragement throughout the project.</p>
+    <div style="margin-top:12mm; line-height:1.55;">
+      <strong>Shivam Choudhary (EN23CS301961)</strong><br>
+      <strong>Shruti Agrawal (EN23CS301997)</strong><br>
+      B.Tech. IV Year<br>
+      Department of Computer Science &amp; Engineering<br>
+      Faculty of Engineering<br>
+      Medicaps University, Indore
+    </div>
+    
+  </div>
+  <div class="page-footer">v</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="front-heading">Abstract</div>
+    <p>Indian Sign Language (ISL) is the natural primary language for millions of deaf and hard-of-hearing citizens in India, yet limited ISL fluency among hearing speakers makes everyday interaction in schools, clinics, and offices dependent on human interpreters. <strong>SignBridge AI</strong> addresses this gap with a local, privacy-preserving dual-engine ISL recognition and English translation platform running on commodity laptops (NVIDIA RTX 4050 CUDA acceleration with CPU fallback) through an accessible <em>Midnight Signal 2.0</em> Streamlit and WebRTC web interface.</p>
+    <p>First, <strong>Phase 1 (Isolated Word Signs)</strong> tracks 54 MediaPipe upper-body and hand landmarks (12 Pose + 21 Left Hand + 21 Right Hand = 108 part-wise min-max normalized coordinates per frame, resampled to 64 frames at 15 FPS for uploads) and classifies 25 everyday ISL signs via a 2-layer Bidirectional LSTM with Additive Attention (<code>BiLSTMAttention</code>, 2,530,801 parameters). On the held-out INCLUDE test partition (95 unseen clips), Phase 1 achieves <strong>93.68% Top-1 accuracy (89/95)</strong>, <strong>98.95% Top-3 coverage (94/95)</strong>, 0.95 Macro Precision, 0.94 Macro Recall, and 0.9336 Macro F1-score, stabilized live by a dual-gated 3-frame <code>TemporalDebouncer</code>.</p>
+    <p>Second, <strong>Phase 2 (Experimental Alphabet &amp; Numerals)</strong> extracts 128-D presence-masked dual-hand features for a lightweight <code>AlphabetMLP</code> (21,122 parameters, 34 static classes: 1&ndash;10 and A&ndash;I, K&ndash;Y) plus dynamic J/Z trajectory matching (DTW). On ISLAN (362 files, 6 signers), baseline MLP attains 70.69% Top-1 on Signer 5 validation and 58.33% on Signer 6 test (48 letters), whereas Step 2B wrist-canonical alignment (<code>canonical_v2</code>) improves unseen Signer-6 Top-1 to <strong>91.67%</strong> and Top-3 to <strong>100.0%</strong>. Third, <strong>Phase 3 (<code>GlossToEnglishTranslator</code>)</strong> converts Subject&ndash;Object&ndash;Verb (SOV) gloss sequences and spelled entities into English offline. No video frames are stored on disk, and all 354 automated tests pass.</p>
+    <p style="font-size:10.8pt; line-height:1.38;"><strong>Report Layout:</strong> Chapter 1 introduces the problem, literature review, objectives, significance, research design, and data sources. Chapter 2 specifies user roles, functional requirements, dependencies, performance, hardware, and constraints. Chapter 3 presents the normalization, neural, debouncing, and translation algorithms alongside system DFDs, UML diagrams, and data design. Chapter 4 details tools, the 354-test verification plan, installation, and user guide. Chapter 5 presents live website screenshots, quantitative evaluation, confusion analysis, and backend representations. Chapter 6 gives conclusions and Chapter 7 outlines continuous ISL future work, followed by Appendix I and the IEEE Bibliography.</p>
+    <p style="font-size:10.8pt;"><strong>Keywords:</strong> Indian Sign Language, BiLSTM with Attention, MediaPipe Landmarks, Fingerspelling, Temporal Debouncing, Streamlit-WebRTC, Assistive AI, Gloss-to-English Translation.</p>
+    
+  </div>
+  <div class="page-footer">vi</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="front-heading" style="text-decoration:underline; margin-bottom:4mm;">Table of Contents</div>
+    <table class="toc-table">
+      <thead><tr><th style="width:20%;">Section</th><th>Title</th><th style="width:14%; text-align:right;">Page No.</th></tr></thead>
+      <tbody>
+        <tr><td></td><td>Report Approval</td><td class="pg">ii</td></tr>
+        <tr><td></td><td>Declaration</td><td class="pg">iii</td></tr>
+        <tr><td></td><td>Certificate</td><td class="pg">iv</td></tr>
+        <tr><td></td><td>Acknowledgements</td><td class="pg">v</td></tr>
+        <tr><td></td><td>Abstract</td><td class="pg">vi</td></tr>
+        <tr><td></td><td>Table of Contents</td><td class="pg">vii</td></tr>
+        <tr><td></td><td>List of Figures</td><td class="pg">ix</td></tr>
+        <tr><td></td><td>List of Tables</td><td class="pg">x</td></tr>
+        <tr><td></td><td>Abbreviations</td><td class="pg">xi</td></tr>
+        <tr><td></td><td>Notations &amp; Symbols</td><td class="pg">xii</td></tr>
+        <tr class="toc-chap"><td><strong>Chapter 1</strong></td><td><strong>Introduction</strong></td><td class="pg"><strong>1</strong></td></tr>
+        <tr><td></td><td>1.1 Introduction</td><td class="pg">1</td></tr>
+        <tr><td></td><td>1.2 Literature Review</td><td class="pg">1</td></tr>
+        <tr><td></td><td>1.3 Objectives</td><td class="pg">2</td></tr>
+        <tr><td></td><td>1.4 Significance</td><td class="pg">2</td></tr>
+        <tr><td></td><td>1.5 Research Design</td><td class="pg">3</td></tr>
+        <tr><td></td><td>1.6 Source of Data</td><td class="pg">3</td></tr>
+        <tr><td></td><td>1.7 Chapter Scheme</td><td class="pg">4</td></tr>
+        <tr class="toc-chap"><td><strong>Chapter 2</strong></td><td><strong>Requirement Specification</strong></td><td class="pg"><strong>5</strong></td></tr>
+        <tr><td></td><td>2.1 User Characteristics</td><td class="pg">5</td></tr>
+        <tr><td></td><td>2.2 Functional Requirements</td><td class="pg">5</td></tr>
+        <tr><td></td><td>2.3 Dependencies</td><td class="pg">6</td></tr>
+        <tr><td></td><td>2.4 Performance Requirements</td><td class="pg">7</td></tr>
+        <tr><td></td><td>2.5 Hardware Requirements</td><td class="pg">7</td></tr>
+        <tr><td></td><td>2.6 Constraints and Assumptions</td><td class="pg">7</td></tr>
+      </tbody>
+    </table>
+    
+  </div>
+  <div class="page-footer">vii</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <table class="toc-table">
+      <thead><tr><th style="width:20%;">Section</th><th>Title</th><th style="width:14%; text-align:right;">Page No.</th></tr></thead>
+      <tbody>
+        <tr class="toc-chap"><td><strong>Chapter 3</strong></td><td><strong>Design</strong></td><td class="pg"><strong>8</strong></td></tr>
+        <tr><td></td><td>3.1 Algorithms</td><td class="pg">8</td></tr>
+        <tr><td></td><td>3.2 Function Oriented Design</td><td class="pg">9</td></tr>
+        <tr><td></td><td>3.3 System Design</td><td class="pg">10</td></tr>
+        <tr><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;3.3.1 Data Flow Diagrams (Level 0, Level 1)</td><td class="pg">10</td></tr>
+        <tr><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;3.3.2 Activity Diagram &nbsp;|&nbsp; 3.3.3 Flow Chart</td><td class="pg">11</td></tr>
+        <tr><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;3.3.4 Class Diagram &nbsp;|&nbsp; 3.3.5 ER Diagram</td><td class="pg">12</td></tr>
+        <tr><td></td><td>&nbsp;&nbsp;&nbsp;&nbsp;3.3.6 Sequence Diagram</td><td class="pg">13</td></tr>
+        <tr><td></td><td>3.4 Database &amp; Data Design (Logical &amp; Physical)</td><td class="pg">13</td></tr>
+        <tr class="toc-chap"><td><strong>Chapter 4</strong></td><td><strong>Implementation, Testing and Maintenance</strong></td><td class="pg"><strong>14</strong></td></tr>
+        <tr><td></td><td>4.1 Introduction to Languages, IDEs, Tools and Technologies</td><td class="pg">14</td></tr>
+        <tr><td></td><td>4.2 Testing Techniques and Test Plans (354 Tests)</td><td class="pg">14</td></tr>
+        <tr><td></td><td>4.3 Installation Instructions</td><td class="pg">15</td></tr>
+        <tr><td></td><td>4.4 End User Instructions</td><td class="pg">15</td></tr>
+        <tr class="toc-chap"><td><strong>Chapter 5</strong></td><td><strong>Results and Discussions</strong></td><td class="pg"><strong>16</strong></td></tr>
+        <tr><td></td><td>5.1 User Interface Representation</td><td class="pg">16</td></tr>
+        <tr><td></td><td>5.2 Brief Description of Various Modules of the System</td><td class="pg">16</td></tr>
+        <tr><td></td><td>5.3 Snapshots of System with Brief Detail (Screenshots)</td><td class="pg">16</td></tr>
+        <tr><td></td><td>5.4 Quantitative Performance &amp; Error Discussions</td><td class="pg">19</td></tr>
+        <tr><td></td><td>5.5 Back End Representation &amp; State Snapshots</td><td class="pg">21</td></tr>
+        <tr class="toc-chap"><td><strong>Chapter 6</strong></td><td><strong>Summary and Conclusions</strong></td><td class="pg"><strong>22</strong></td></tr>
+        <tr class="toc-chap"><td><strong>Chapter 7</strong></td><td><strong>Future Scope</strong></td><td class="pg"><strong>23</strong></td></tr>
+        <tr><td><strong>Appendix I</strong></td><td>Runtime Configuration &amp; Checkpoint Inventory</td><td class="pg">24</td></tr>
+        <tr><td></td><td>Bibliography (IEEE Style)</td><td class="pg">25</td></tr>
+      </tbody>
+    </table>
+    
+  </div>
+  <div class="page-footer">viii</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="front-heading" style="text-decoration:underline; margin-bottom:4mm;">List of Figures</div>
+    <table class="toc-table">
+      <thead><tr><th style="width:10%;">S.No.</th><th style="width:18%;">Figure No.</th><th>Figure Name</th><th style="width:12%; text-align:right;">Page No.</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Figure 1.1</td><td>SignBridge AI Four-Layer Modular System Architecture</td><td class="pg">3</td></tr>
+        <tr><td>2</td><td>Figure 1.2</td><td>Phase 1 INCLUDE Pilot25 &amp; Phase 2 ISLAN Class Breakdown</td><td class="pg">4</td></tr>
+        <tr><td>3</td><td>Figure 2.1</td><td>Use Cases and Actors of the SignBridge AI Web Application</td><td class="pg">5</td></tr>
+        <tr><td>4</td><td>Figure 3.1</td><td>Level 0 Context Data Flow Diagram of SignBridge AI</td><td class="pg">10</td></tr>
+        <tr><td>5</td><td>Figure 3.2</td><td>Level 1 Modular Data Flow Diagram (Processes 1.0&ndash;6.0 &amp; D1&ndash;D3)</td><td class="pg">10</td></tr>
+        <tr><td>6</td><td>Figure 3.3</td><td>Dual-Engine Live Recognition Activity Diagram</td><td class="pg">11</td></tr>
+        <tr><td>7</td><td>Figure 3.4</td><td>Inference Guardrails, Consensus &amp; Sentence Assembly Flowchart</td><td class="pg">11</td></tr>
+        <tr><td>8</td><td>Figure 3.5</td><td>Core Class Diagram of WebRTC, PyTorch Models &amp; Translator</td><td class="pg">12</td></tr>
+        <tr><td>9</td><td>Figure 3.6</td><td>Real-Time WebRTC Capture, Post-Inference Mirror &amp; Fragment Sequence</td><td class="pg">13</td></tr>
+        <tr><td>10</td><td>Figure 5.1</td><td>Website Screenshot: Overview Dashboard Hero &amp; Workspace Launchers</td><td class="pg">16</td></tr>
+        <tr><td>11</td><td>Figure 5.2</td><td>Website Screenshot: Hardware Diagnostics &amp; Phase 1 Held-Out KPIs</td><td class="pg">17</td></tr>
+        <tr><td>12</td><td>Figure 5.3</td><td>Website Screenshot: Capabilities Matrix &amp; Recent Activity State</td><td class="pg">17</td></tr>
+        <tr><td>13</td><td>Figure 5.4</td><td>Website Screenshot: Live Translate (Phase 1 Word Signs &mdash; &ldquo;Alright&rdquo;)</td><td class="pg">18</td></tr>
+        <tr><td>14</td><td>Figure 5.5</td><td>Website Screenshot: Live Translate (Phase 2 Alphabet &amp; Numerals &mdash; &ldquo;5&rdquo;)</td><td class="pg">18</td></tr>
+        <tr><td>15</td><td>Figure 5.6</td><td>Website Screenshot: Model Evaluation Workspace &amp; Class Inspector</td><td class="pg">19</td></tr>
+        <tr><td>16</td><td>Figure 5.7</td><td>Phase 1 25-Class Held-Out Test Confusion Matrix (95 Clips)</td><td class="pg">20</td></tr>
+        <tr><td>17</td><td>Figure 5.8</td><td>Phase 1 Training and Validation Accuracy/Loss Curves (26 Epochs)</td><td class="pg">20</td></tr>
+        <tr><td>18</td><td>Figure 5.9</td><td>Phase 2 Baseline (v1) vs Canonicalized (v2) Signer-6 Comparison</td><td class="pg">21</td></tr>
+        <tr><td>19</td><td>Figure 7.1</td><td>Operational Datasets vs Continuous Expansion &amp; Pilot Inventory</td><td class="pg">23</td></tr>
+      </tbody>
+    </table>
+    
+  </div>
+  <div class="page-footer">ix</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="front-heading" style="text-decoration:underline; margin-bottom:4mm;">List of Tables</div>
+    <table class="toc-table">
+      <thead><tr><th style="width:10%;">S.No.</th><th style="width:18%;">Table No.</th><th>Table Name</th><th style="width:12%; text-align:right;">Page No.</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Table 1.1</td><td>Comparative Analysis of Sign Language Recognition Approaches</td><td class="pg">2</td></tr>
+        <tr><td>2</td><td>Table 2.1</td><td>Functional Requirement Specification Summary (FR-01&ndash;FR-08)</td><td class="pg">6</td></tr>
+        <tr><td>3</td><td>Table 2.2</td><td>Software Dependencies of SignBridge AI</td><td class="pg">6</td></tr>
+        <tr><td>4</td><td>Table 2.3</td><td>Hardware Requirements</td><td class="pg">7</td></tr>
+        <tr><td>5</td><td>Table 3.1</td><td>Modules and Their Architectural Responsibilities</td><td class="pg">9</td></tr>
+        <tr><td>6</td><td>Table 3.2</td><td>Physical &amp; Logical Runtime Data Artifacts</td><td class="pg">13</td></tr>
+        <tr><td>7</td><td>Table 4.1</td><td>Implementation Languages, Frameworks and Tools</td><td class="pg">14</td></tr>
+        <tr><td>8</td><td>Table 4.2</td><td>Automated Test Plan and Verification Matrix (354 Tests)</td><td class="pg">15</td></tr>
+        <tr><td>9</td><td>Table 5.1</td><td>User Interface Workspace Modules (Midnight Signal 2.0)</td><td class="pg">16</td></tr>
+        <tr><td>10</td><td>Table 5.2</td><td>Quantitative Recognition Evaluation Summary (Phase 1 &amp; Phase 2)</td><td class="pg">19</td></tr>
+        <tr><td>11</td><td>Table A.1</td><td>Runtime Configuration &amp; Checkpoint Inventory</td><td class="pg">24</td></tr>
+      </tbody>
+    </table>
+    
+  </div>
+  <div class="page-footer">x</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="front-heading" style="text-decoration:underline; margin-bottom:4mm;">Abbreviations</div>
+    <table class="toc-table">
+      <thead><tr><th style="width:10%;">S.No.</th><th style="width:22%;">Acronym</th><th>Abbreviation / Meaning</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>AI / DL</td><td>Artificial Intelligence / Deep Learning</td></tr>
+        <tr><td>2</td><td>ARIA</td><td>Accessible Rich Internet Applications</td></tr>
+        <tr><td>3</td><td>BGR</td><td>Blue-Green-Red Video Frame Channel Order (OpenCV)</td></tr>
+        <tr><td>4</td><td>BiLSTM</td><td>Bidirectional Long Short-Term Memory</td></tr>
+        <tr><td>5</td><td>BiGRU-CTC</td><td>Bidirectional Gated Recurrent Unit with Connectionist Temporal Classification</td></tr>
+        <tr><td>6</td><td>CSV</td><td>Comma-Separated Values</td></tr>
+        <tr><td>7</td><td>CUDA</td><td>Compute Unified Device Architecture (NVIDIA GPU Acceleration)</td></tr>
+        <tr><td>8</td><td>DFD</td><td>Data Flow Diagram</td></tr>
+        <tr><td>9</td><td>DTW</td><td>Dynamic Time Warping</td></tr>
+        <tr><td>10</td><td>FPS</td><td>Frames Per Second</td></tr>
+        <tr><td>11</td><td>HUD</td><td>Heads-Up Display</td></tr>
+        <tr><td>12</td><td>IEEE</td><td>Institute of Electrical and Electronics Engineers</td></tr>
+        <tr><td>13</td><td>ISL</td><td>Indian Sign Language</td></tr>
+        <tr><td>14</td><td>ISLAN</td><td>Indian Sign Language Alphanumeric Dataset</td></tr>
+        <tr><td>15</td><td>MLP</td><td>Multilayer Perceptron</td></tr>
+        <tr><td>16</td><td>SOV</td><td>Subject&ndash;Object&ndash;Verb Clause Order</td></tr>
+        <tr><td>17</td><td>TER</td><td>Token Error Rate</td></tr>
+        <tr><td>18</td><td>UML</td><td>Unified Modeling Language</td></tr>
+        <tr><td>19</td><td>WCAG</td><td>Web Content Accessibility Guidelines (2.2 Level AA)</td></tr>
+        <tr><td>20</td><td>WebRTC</td><td>Web Real-Time Communication</td></tr>
+      </tbody>
+    </table>
+    
+  </div>
+  <div class="page-footer">xi</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="front-heading" style="text-decoration:underline; margin-bottom:4mm;">Notations &amp; Symbols</div>
+    <table class="toc-table">
+      <thead><tr><th style="width:10%;">S.No.</th><th style="width:28%;">Symbol</th><th>Description</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>P<sub>t</sub><sup>pose</sup> &isin; R<sup>12&times;2</sup></td><td>Upper-body MediaPipe Pose landmarks (indices 11&ndash;22) at frame <i>t</i></td></tr>
+        <tr><td>2</td><td>L<sub>t</sub>, R<sub>t</sub> &isin; R<sup>21&times;2</sup></td><td>MediaPipe Left and Right Hand 21 landmarks in frame <i>t</i></td></tr>
+        <tr><td>3</td><td>x<sub>t</sub> &isin; R<sup>108</sup></td><td>Concatenated part-wise [-1, 1] min-max scaled Phase 1 frame feature vector</td></tr>
+        <tr><td>4</td><td>X &isin; R<sup>64&times;108</sup></td><td>Temporally resampled 64-frame input sequence to BiLSTMAttention</td></tr>
+        <tr><td>5</td><td>&alpha;<sub>t</sub></td><td>Normalized additive temporal attention weight at timestep <i>t</i> (&Sigma; &alpha;<sub>t</sub> = 1)</td></tr>
+        <tr><td>6</td><td>z<sub>alpha</sub> &isin; R<sup>128</sup></td><td>Phase 2 vector: 126 wrist-normalized coordinates + 2 presence mask flags</td></tr>
+        <tr><td>7</td><td>&tau;<sub>conf</sub> = 0.65</td><td>Phase 1 TemporalDebouncer minimum Top-1 softmax probability threshold</td></tr>
+        <tr><td>8</td><td>&tau;<sub>margin</sub> = 0.15</td><td>Phase 1 minimum Top-1 minus Top-2 probability margin gate</td></tr>
+        <tr><td>9</td><td>&tau;<sub>&alpha;</sub> = 0.50</td><td>Phase 2 AlphabetConsensusFilter score gate over 4-of-5 sliding window</td></tr>
+      </tbody>
+    </table>
+    
+  </div>
+  <div class="page-footer">xii</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:14mm;">
+    
+    <div class="chap-num">Chapter 1</div>
+    <div class="chap-title">Introduction</div>
+
+    <div class="sec-title">1.1 Introduction</div>
+    <p>Communication is the cornerstone of education, healthcare access, employment, and civic inclusion, yet persistent accessibility barriers isolate millions of deaf individuals. According to the Census of India 2011 profile [1], approximately five million residents have a hearing disability and two million have a speech disability. For much of India&rsquo;s deaf community, Indian Sign Language (ISL) serves as their primary visual-spatial language; however, very few hearing speakers understand ISL, forcing daily interactions to depend on scarce human interpreters.</p>
+    <p>Advances in real-time computer vision and skeletal pose estimation remove the need for intrusive sensor gloves or specialized depth cameras [2], [3], [4]. Using an ordinary RGB webcam, skeletal frameworks such as MediaPipe Tasks extract compact upper-body and hand coordinates that lightweight neural architectures can classify on consumer laptops. Nevertheless, isolated research scripts routinely fail in real use: frame-by-frame jitter floods transcripts with duplicate tokens, ISL Topic&ndash;Comment / Subject&ndash;Object&ndash;Verb (SOV) grammar remains unreadable, and fingerspelling models lose accuracy under signer wrist rotation or brief hand drop-out.</p>
+    <p><strong>SignBridge AI</strong> addresses these engineering gaps in an end-to-end, local, privacy-preserving ISL translation system implemented with PyTorch, MediaPipe Tasks, OpenCV, and Streamlit/WebRTC (<em>Midnight Signal 2.0</em>). It integrates operational Phase 1 isolated word recognition (25 signs via <code>BiLSTMAttention</code>), an experimental Phase 2 fingerspelling studio (34 static classes + dynamic J/Z trajectories), and an offline SOV-to-English translator.</p>
+
+    <div class="sec-title">1.2 Literature Review</div>
+    <p>Existing ISL and sign recognition research clusters into sensor gloves, raw RGB spatio-temporal networks, continuous sequence translation, and landmark-based RNN pipelines [2]&ndash;[14]. While raw video CNNs suffer from background and illumination variance [2] and continuous seq2seq/CTC transformers require massive multi-signer gloss corpora [7], [8], [14], skeleton-based recurrent models decouple kinematics from appearance [4], [9], [10].</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <p style="margin-bottom:2.2mm;">Public benchmarks define verifiable scope: <strong>INCLUDE</strong> [13] offers multi-signer isolated word videos under CC BY 4.0, <strong>ISLAN</strong> offers 362 multi-signer alphanumeric files, while <strong>ISL-CSLTR</strong> [12] and <strong>iSign</strong> [14] expose cross-signer continuous challenges. SignBridge AI adds live temporal debouncing, guarded repeat-aware fingerspelling, and offline SOV-to-English synthesis inside one cohesive application.</p>
+
+    <div class="tbl-title" style="margin:2mm 0 1.2mm 0;">Table 1.1: Comparative Analysis of Sign Language Recognition Approaches</div>
+    <table style="margin-bottom:3mm; font-size:9.3pt;">
+      <thead><tr><th>Approach</th><th>Input Modalities</th><th>Key Strengths</th><th>Limitations</th><th>Ref.</th></tr></thead>
+      <tbody>
+        <tr><td>Sensor / glove based</td><td>Flex &amp; IMU sensors</td><td>Direct joint-angle measurement</td><td>Requires special wearable hardware</td><td>[3]</td></tr>
+        <tr><td>Raw-pixel vision CNNs</td><td>RGB video streams</td><td>Learns texture cues directly</td><td>Sensitive to lighting &amp; background</td><td>[2]</td></tr>
+        <tr><td>Continuous seq2seq/CTC</td><td>Unsegmented streams</td><td>Full sentence translation</td><td>Large data &amp; unseen-signer TER gap</td><td>[7],[8],[14]</td></tr>
+        <tr><td>Skeletal RNN prototypes</td><td>Body/hand keypoints</td><td>Compact &amp; background-invariant</td><td>Lack live debouncing &amp; grammar layer</td><td>[4],[9],[10]</td></tr>
+        <tr><td><strong>SignBridge AI (Ours)</strong></td><td><strong>108-D &amp; 128-D vectors</strong></td><td><strong>Real-time CUDA/CPU, debounced P1 + guarded P2 + SOV UI</strong></td><td><strong>25 isolated words &amp; baseline P2; continuous CTC in research</strong></td><td><strong>[4],[5],[13]</strong></td></tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title" style="margin:3mm 0 1.5mm 0;">1.3 Objectives</div>
+    <ul style="margin:1mm 0 2.5mm 6mm; font-size:11.3pt; line-height:1.38;">
+      <li>Capture and analyze live WebRTC webcam streams and pre-recorded uploads locally with zero disk video storage.</li>
+      <li>Classify 25 isolated ISL word signs (Phase 1 <code>BiLSTMAttention</code>) and 34 static letters/numerals + dynamic J/Z (Phase 2).</li>
+      <li>Eliminate flicker via <code>TemporalDebouncer</code> (probability/margin gates + 3-frame stability) and 4/5 consensus voting.</li>
+      <li>Reconstruct fluent English sentences offline from SOV glosses and spelled entities via <code>GlossToEnglishTranslator</code>.</li>
+      <li>Maintain WCAG 2.2 AA accessibility (&ge; 4.5:1 contrast), honest reporting, and 354 passing automated tests.</li>
+    </ul>
+
+    <div class="sec-title" style="margin:2.5mm 0 1.5mm 0;">1.4 Significance</div>
+    <p style="font-size:11.4pt; line-height:1.4;">SignBridge AI proves a complete vision-to-English ISL translator runs smoothly on ordinary laptops without external cloud video APIs, separating feature extraction, PyTorch models, stabilization filters, and UI state behind 354 automated tests.</p>
+    
+  </div>
+  <div class="page-footer">2</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="sec-title">1.5 Research Design</div>
+    <p>SignBridge AI adopts a four-layer modular client/runtime architecture (Figure 1.1) isolating Streamlit/WebRTC presentation (<em>Midnight Signal 2.0</em>), lock-protected thread synchronization (<code>ThreadSafeLiveConfig</code>, <code>LiveTranslateVideoProcessor</code>), dual neural engines plus grammar translation, and local PyTorch/MediaPipe infrastructure.</p>
+    <div class="fig-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/fig_1_1_architecture.png" alt="Figure 1.1" style="max-height:92mm;">
+      <div class="fig-cap">Figure 1.1: SignBridge AI four-layer modular system architecture.</div>
+    </div>
+
+    <div class="sec-title">1.6 Source of Data</div>
+    <p>Two public CC BY 4.0 datasets power the deployed models (Figure 1.2), complemented solely by transient in-memory runtime state during live operation:</p>
+    <ul>
+      <li><strong>INCLUDE Pilot25 (Phase 1):</strong> Defined in <code>configs/pilot25.yaml</code> and <code>configs/vocabulary.csv</code>, comprising <strong>498 videos</strong> across <strong>25 isolated signs</strong> (Greetings, Pronouns, People, Adjectives, Places, Jobs), split into <strong>358 train</strong>, <strong>45 validation</strong>, and <strong>95 held-out test</strong> clips [13].</li>
+      <li><strong>ISLAN (Phase 2):</strong> <strong>362 files</strong> across <strong>6 signers</strong>: Signers 1&ndash;4 train (232 static), Signer 5 validation (58 static + 2 dynamic), Signer 6 test (48 static letters + 2 dynamic J/Z; zero Signer-6 numerals; digit <code>0</code> absent).</li>
+    </ul>
+    
+  </div>
+  <div class="page-footer">3</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="fig-wrap" style="margin-top:4mm;">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/fig_1_2_vocab_coverage.png" alt="Figure 1.2" style="max-height:88mm;">
+      <div class="fig-cap">Figure 1.2: INCLUDE Pilot25 category distribution (498 clips) and ISLAN 36-class output breakdown.</div>
+    </div>
+
+    <div class="sec-title">1.7 Chapter Scheme</div>
+    <p>The remainder of this report is organized as follows. <strong>Chapter 2</strong> details user classes, functional requirements, software dependencies, performance targets, hardware profiles, and known system constraints. <strong>Chapter 3</strong> derives the mathematical feature normalization, neural attention, temporal debouncing, and SOV-to-English algorithms along with DFDs, UML diagrams, and data storage tables. <strong>Chapter 4</strong> documents implementation tooling, the 354-test verification matrix, installation steps, and end-user guidelines. <strong>Chapter 5</strong> showcases six real SignBridge AI website screenshots alongside held-out quantitative benchmarks, confusion analysis, and runtime state payloads. <strong>Chapter 6</strong> presents conclusions, and <strong>Chapter 7</strong> details experimental continuous BiGRU-CTC research, dataset governance, and native-signer pilot preparation, followed by Appendix I and the IEEE Bibliography.</p>
+    
+  </div>
+  <div class="page-footer">4</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:14mm;">
+    
+    <div class="chap-num">Chapter 2</div>
+    <div class="chap-title">Requirement Specification</div>
+
+    <div class="sec-title">2.1 User Characteristics</div>
+    <p>SignBridge AI addresses three user personas illustrated in Figure 2.1: <strong>ISL Signers</strong> communicating via webcam or uploaded media; <strong>General Listeners</strong> reading generated English text and completed words; and <strong>Developers/Reviewers</strong> inspecting evaluation confusion matrices, CUDA telemetry, and threshold controls.</p>
+    <div class="fig-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/fig_2_1_usecase.png" alt="Figure 2.1" style="max-height:88mm;">
+      <div class="fig-cap">Figure 2.1: Use cases and actors of the SignBridge AI web application.</div>
+    </div>
+
+    <div class="sec-title">2.2 Functional Requirements</div>
+    <p>All functional behaviors of the deployed dual-engine Midnight Signal 2.0 application are catalogued in Table 2.1 across eight workspace and core inference capabilities.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="tbl-title">Table 2.1: Functional Requirement Specification Summary</div>
+    <table>
+      <thead><tr><th style="width:11%;">Req. ID</th><th style="width:22%;">Module</th><th>Functional Specification</th></tr></thead>
+      <tbody>
+        <tr><td>FR-01</td><td>Overview &amp; Telemetry</td><td>Verify local checkpoint health (<code>best.pt</code>), CUDA/CPU status, Phase 1 KPIs, and capability boundaries.</td></tr>
+        <tr><td>FR-02</td><td>Live WebRTC Capture</td><td>Acquire live camera frames without disk capture; flip video preview strictly post-inference.</td></tr>
+        <tr><td>FR-03</td><td>Landmark Extraction</td><td>Extract 108-D Pose+Hands (Phase 1) and 128-D wrist-normalized + mask features (Phase 2).</td></tr>
+        <tr><td>FR-04</td><td>Phase 1 Word Inference</td><td>Resample 64 frames for <code>BiLSTMAttention</code> (25 signs) and confirm via <code>TemporalDebouncer</code>.</td></tr>
+        <tr><td>FR-05</td><td>Phase 2 Fingerspelling</td><td>Execute <code>AlphabetMLP</code> with <code>NO_HAND</code> gating, 4/5 consensus, repeat re-arm, and manual J/Z DTW.</td></tr>
+        <tr><td>FR-06</td><td>Upload Workspace</td><td>Validate MP4/MOV (&le; 50 MB, 15 FPS resample) &amp; PNG/JPG (&le; 20 MB); visualize attention weights.</td></tr>
+        <tr><td>FR-07</td><td>Gloss Translation</td><td>Convert SOV gloss sequences and spelled entities into English offline or via optional Groq LLM.</td></tr>
+        <tr><td>FR-08</td><td>History, Eval &amp; Settings</td><td>Unify Phase 1/2/Upload logs with CSV purge, numeric class sorting, mirror/HUD sync, and WCAG 2.2 AA.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title">2.3 Dependencies</div>
+    <p>SignBridge AI executes 100% locally in a Python virtual environment without mandatory cloud APIs (Table 2.2).</p>
+    <div class="tbl-title">Table 2.2: Software Dependencies of SignBridge AI</div>
+    <table>
+      <thead><tr><th style="width:22%;">Layer</th><th style="width:32%;">Package / Component</th><th>Architectural Role</th></tr></thead>
+      <tbody>
+        <tr><td>Deep Learning</td><td><code>torch&gt;=2.4.0</code>, <code>torchvision</code></td><td>CUDA / CPU neural execution and checkpoint persistence</td></tr>
+        <tr><td>Computer Vision</td><td><code>mediapipe&gt;=0.10.14</code>, <code>opencv-python&gt;=4.10</code></td><td>Pose &amp; Hand Task landmarkers, frame decode &amp; HUD rendering</td></tr>
+        <tr><td>Web Interface</td><td><code>streamlit&gt;=1.40</code>, <code>streamlit-webrtc&gt;=0.79</code></td><td>Multi-workspace Midnight Signal UI, fragments &amp; WebRTC worker</td></tr>
+        <tr><td>Data &amp; Testing</td><td><code>numpy</code>, <code>pandas</code>, <code>scikit-learn</code>, <code>pytest&gt;=8.2</code></td><td>Sequence resampling, metrics evaluation, and 354 regression tests</td></tr>
+      </tbody>
+    </table>
+    
+  </div>
+  <div class="page-footer">6</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="sec-title">2.4 Performance Requirements</div>
+    <ul>
+      <li><strong>UI Responsiveness:</strong> Right-hand recognition cards poll snapshots at <code>500 ms</code> and the activity timeline at <code>1000 ms</code> via <code>@st.fragment</code> without blocking WebRTC video frame callbacks (~26 FPS live in Phase 2 on RTX 4050).</li>
+      <li><strong>Upload Canonical Parity:</strong> Pre-recorded Phase 1 uploads resample at <code>15.0 FPS</code> to a <code>64</code>-frame tensor matching training rates.</li>
+      <li><strong>Bounded Memory &amp; Graceful Fallback:</strong> Rolling debouncer stores max <code>40</code> frames; models cache once at startup; CPU and offline rule translation run seamlessly when CUDA or internet access are absent.</li>
+    </ul>
+
+    <div class="sec-title">2.5 Hardware Requirements</div>
+    <div class="tbl-title">Table 2.3: Hardware Requirements</div>
+    <table>
+      <thead><tr><th style="width:20%;">Component</th><th style="width:38%;">Minimum / Recommended</th><th>Verified Environment</th></tr></thead>
+      <tbody>
+        <tr><td>Workstation</td><td>Windows 10/11 64-bit, quad-core x86_64 CPU</td><td>Windows 11 Pro (64-bit)</td></tr>
+        <tr><td>GPU Accelerator</td><td>Optional (CPU fallback supported)</td><td>NVIDIA GeForce RTX 4050 Laptop GPU (CUDA)</td></tr>
+        <tr><td>System RAM</td><td>8 GB minimum; 16 GB recommended</td><td>16 GB DDR5 System Memory</td></tr>
+        <tr><td>Camera</td><td>USB / integrated webcam (640&times;480+)</td><td>Integrated 720p RGB Webcam</td></tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title">2.6 Constraints and Assumptions</div>
+    <ul>
+      <li><strong>Vocabulary Scope:</strong> Phase 1 handles 25 isolated signs; continuous conversational recognition remains experimental (Chapter 7).</li>
+      <li><strong>ISLAN Dataset Realities:</strong> Digit <code>0</code> was never recorded in ISLAN (logit <code>0</code> maps to dual-hand <code>10</code>), and Signer 6 recorded only static letters <code>A</code>&ndash;<code>Y</code> plus dynamic <code>J</code>/<code>Z</code> (zero Signer-6 numerals).</li>
+      <li><strong>Privacy Guarantee:</strong> Zero frames or biometric streams are written to disk during live or upload sessions.</li>
+    </ul>
+    
+  </div>
+  <div class="page-footer">7</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:14mm;">
+    
+    <div class="chap-num">Chapter 3</div>
+    <div class="chap-title">Design</div>
+
+    <div class="sec-title">3.1 Algorithms</div>
+    <p>Four algorithms govern SignBridge AI&rsquo;s feature extraction, sequence attention, guarded live filtering, and translation:</p>
+    <p><strong>Algorithm 3.1 (Part-Wise Min-Max Normalization &amp; Resampling):</strong> Phase 1 concatenates 12 Pose landmarks (indices 11&ndash;22), 21 Left Hand, and 21 Right Hand 2D points into <strong>108-D</strong> frame vectors scaled independently per body part into [-1, 1] and linearly interpolated onto 64 frames:</p>
+    <div class="eq-line">q'<sub>i,a</sub> = 2 &middot; (q<sub>i,a</sub> &minus; min<sub>j</sub> q<sub>j,a</sub>) / (max<sub>j</sub> q<sub>j,a</sub> &minus; min<sub>j</sub> q<sub>j,a</sub>) &minus; 1, &nbsp;&nbsp; X &isin; R<sup>64&times;108</sup> &nbsp;&nbsp;&nbsp;&nbsp; (3.1)</div>
+
+    <p><strong>Algorithm 3.2 (BiLSTM + Additive Attention &amp; TemporalDebouncer):</strong> Normalized sequences pass through <code>LayerNorm(108)</code>, a 2-layer BiLSTM (hidden 256 &rarr; 512-D), and additive temporal attention pooling c = &Sigma; &alpha;<sub>t</sub> h<sub>t</sub>. Live predictions require Top-1 probability &ge; 0.65, Top-1/Top-2 margin &ge; 0.15, and 3 consecutive matching evaluations:</p>
+    <div class="algo-box">Algorithm 3.2: TemporalDebouncer.update_prediction(top_label, p1, top3)
+1. margin = p1 - top3[1][1]  (if len(top3) &gt; 1 else 0.0)
+2. if p1 &lt; 0.65 or margin &lt; 0.15:
+       neutral_counter += 1; if neutral_counter &gt;= 10: is_armed = True
+       recent_predictions.clear(); return "Buffering / Uncertain"
+3. neutral_counter = 0; recent_predictions.append(top_label)
+4. if len(recent_predictions) == 3 and all identical == top_label:
+       if is_armed or top_label != last_confirmed_sign:
+           is_armed = False; last_confirmed_sign = top_label; return Confirmed(is_new=True)
+       return Held</div>
+    
+  </div>
+  
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <p><strong>Algorithm 3.3 (Phase 2 Presence-Masked Extraction &amp; 4-of-5 Consensus):</strong> <code>AlphabetFeatureExtractor</code> emits a 128-D vector (126 wrist-normalized coordinates + 2 presence flags; rotation-aligned in <code>canonical_v2</code>). Guard A returns <code>NO_HAND</code> immediately when <code>presence_mask.sum() == 0</code> without calling <code>AlphabetMLP</code> (128 &rarr; 96 &rarr; 64 &rarr; 34). A 5-frame queue enforces &ge; 4 agreeing predictions above &tau;<sub>&alpha;</sub> = 0.50, while explicit re-arming unlocks consecutive repeated letters (e.g., <code>BOOK</code>, <code>HAPPY</code>).</p>
+    <p><strong>Algorithm 3.4 (Offline SOV-to-English Translation):</strong> Confirmed tokens split at 1.8 s temporal pauses and undergo Subject&ndash;Object&ndash;Verb grammar reconstruction offline (<code>GlossToEnglishTranslator</code>), preserving numeric and fingerspelled entities identically.</p>
+
+    <div class="sec-title">3.2 Function Oriented Design</div>
+    <div class="tbl-title">Table 3.1: Modules and Their Architectural Responsibilities</div>
+    <table>
+      <thead><tr><th style="width:24%;">Module / Package</th><th style="width:30%;">Source File(s)</th><th>Responsibility</th></tr></thead>
+      <tbody>
+        <tr><td>App Shell &amp; Tokens</td><td><code>app/app.py</code>, <code>components/tokens.py</code></td><td>Sidebar routing, resource caching, WCAG 2.2 AA theme CSS</td></tr>
+        <tr><td>Live Translate &amp; WebRTC</td><td><code>app/views/live_translate.py</code></td><td>Worker frame loop, <code>ThreadSafeLiveConfig</code>, 500/1000ms fragments</td></tr>
+        <tr><td>Upload &amp; Model Eval</td><td><code>upload_video.py</code>, <code>model_evaluation.py</code></td><td>Media validation, attention curves, interactive confusion tables</td></tr>
+        <tr><td>History &amp; Settings</td><td><code>history.py</code>, <code>settings.py</code></td><td>Cross-phase log, CSV export, debouncer sliders &amp; mirror/HUD controls</td></tr>
+        <tr><td>Feature Extractors</td><td><code>features/processor.py</code>, <code>canonicalization.py</code></td><td>108-D Pose+Hand min-max &amp; 128-D wrist-canonicalized alignment</td></tr>
+        <tr><td>Models &amp; Filters</td><td><code>bilstm_attention.py</code>, <code>alphabet/predict.py</code></td><td><code>BiLSTMAttention</code>, <code>AlphabetMLP</code>, DTW, debouncer &amp; 4/5 consensus</td></tr>
+        <tr><td>Session &amp; Translator</td><td><code>alphabet/session.py</code>, <code>translator.py</code></td><td>Undoable word buffer, opt-in lexicon, offline/Groq English translation</td></tr>
+      </tbody>
+    </table>
+    
+  </div>
+  <div class="page-footer">9</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="sec-title">3.3 System Design</div>
+    <div class="sub-title">3.3.1 Data Flow Diagrams (Level 0 &amp; Level 1)</div>
+    <p>Figure 3.1 depicts the external actors and primary inputs/outputs at Level 0, while Figure 3.2 decomposes the pipeline into six runtime processes interacting with local assets and volatile session memory (D1&ndash;D3).</p>
+    <div class="fig-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/fig_3_2_dfd_l0.png" alt="Figure 3.1" style="max-height:66mm;">
+      <div class="fig-cap">Figure 3.1: Level 0 Context Data Flow Diagram of SignBridge AI.</div>
+    </div>
+    <div class="fig-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/fig_3_3_dfd_l1.png" alt="Figure 3.2" style="max-height:92mm;">
+      <div class="fig-cap">Figure 3.2: Level 1 Modular Data Flow Diagram (Processes 1.0&ndash;6.0 &amp; Stores D1&ndash;D3).</div>
+    </div>
+    
+  </div>
+  <div class="page-footer">10</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="sub-title">3.3.2 Activity Diagram &amp; 3.3.3 Flow Chart</div>
+    <p>Figure 3.3 traces concurrent mode routing across live recognition, while Figure 3.4 details frame validation, stability thresholds, and buffer updates.</p>
+    <div class="fig-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/fig_3_4_activity.png" alt="Figure 3.3" style="max-height:84mm;">
+      <div class="fig-cap">Figure 3.3: Dual-engine live recognition Activity Diagram.</div>
+    </div>
+    <div class="fig-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/fig_3_5_flowchart.png" alt="Figure 3.4" style="max-height:84mm;">
+      <div class="fig-cap">Figure 3.4: Inference guardrails, consensus filtering &amp; translation Flowchart.</div>
+    </div>
+    
+  </div>
+  <div class="page-footer">11</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="sub-title">3.3.4 Class Diagram</div>
+    <p>Figure 3.5 maps core Python classes spanning WebRTC stream processing, Phase 1/2 PyTorch architectures, temporal stabilization filters, and SOV translation.</p>
+    <div class="fig-wrap" style="margin-top:6mm;">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/fig_3_6_class.png" alt="Figure 3.5" style="max-height:96mm;">
+      <div class="fig-cap">Figure 3.5: Core Class Architecture Diagram of SignBridge AI.</div>
+    </div>
+
+    <div class="sub-title">3.3.5 ER Diagram</div>
+    <p>An Entity-Relationship database schema is not applicable to SignBridge AI v1.0 because zero user video or biometric records are written to persistent disk storage. Transient session state lives exclusively in lock-protected in-memory Python objects (<code>ThreadSafeSignState</code>, <code>ThreadSafeAlphabetState</code>) inside Streamlit&rsquo;s <code>st.session_state</code> and clears cleanly on page reload or explicit user purge.</p>
+    
+  </div>
+  <div class="page-footer">12</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="sub-title">3.3.6 Sequence Diagram</div>
+    <div class="fig-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/fig_3_7_sequence.png" alt="Figure 3.6" style="max-height:82mm;">
+      <div class="fig-cap">Figure 3.6: Real-time WebRTC frame extraction, post-inference mirroring, and fragment sync sequence.</div>
+    </div>
+
+    <div class="sec-title">3.4 Database &amp; Data Design (Logical &amp; Physical)</div>
+    <div class="tbl-title">Table 3.2: Physical &amp; Logical Runtime Data Artifacts</div>
+    <table>
+      <thead><tr><th style="width:28%;">Artifact / State</th><th style="width:32%;">Location / Form</th><th>Lifecycle &amp; Access</th></tr></thead>
+      <tbody>
+        <tr><td><code>best.pt</code> (29.3 MB)</td><td><code>checkpoints/best.pt</code></td><td>Read-only Phase 1 <code>BiLSTMAttention</code> weights (2,530,801 params)</td></tr>
+        <tr><td><code>best_alphabet_mlp.pt</code></td><td><code>checkpoints/phase2_alphabet/</code></td><td>Read-only Phase 2 baseline (v1) &amp; canonical (v2) MLP (21,122 params)</td></tr>
+        <tr><td><code>vocabulary.csv</code>, <code>manifest.csv</code></td><td><code>configs/</code>, <code>datasets/metadata/</code></td><td>Cached static CSVs (25-sign taxonomy &amp; 498-video split manifest)</td></tr>
+        <tr><td><code>webrtc_state</code>, <code>alphabet_shared_state</code></td><td>Volatile <code>st.session_state</code> RAM</td><td>Lock-protected history, character buffer &amp; undo stack (cleared on purge)</td></tr>
+      </tbody>
+    </table>
+    
+  </div>
+  <div class="page-footer">13</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:14mm;">
+    
+    <div class="chap-num">Chapter 4</div>
+    <div class="chap-title">Implementation, Testing and Maintenance</div>
+
+    <div class="sec-title">4.1 Introduction to Languages, IDEs, Tools and Technologies</div>
+    <div class="tbl-title">Table 4.1: Implementation Languages, Frameworks and Tools</div>
+    <table>
+      <thead><tr><th style="width:24%;">Domain</th><th style="width:36%;">Technology Stack</th><th>Role in SignBridge AI</th></tr></thead>
+      <tbody>
+        <tr><td>Application UI</td><td>Streamlit 1.40+, CSS, <code>streamlit-webrtc</code></td><td>Midnight Signal 2.0 UI, fragments, WebRTC streaming</td></tr>
+        <tr><td>Deep Learning</td><td>Python 3.12+/3.13, PyTorch (CUDA 12.4)</td><td><code>BiLSTMAttention</code> &amp; <code>AlphabetMLP</code> training/inference</td></tr>
+        <tr><td>Vision &amp; Math</td><td>MediaPipe Tasks, OpenCV, NumPy, Pandas</td><td>Hand/Pose tracking, 15 FPS resample, HUD rendering</td></tr>
+        <tr><td>Quality &amp; IDE</td><td><code>pytest</code>, Matplotlib, VS Code</td><td>354 automated tests, plots, software maintenance</td></tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title">4.2 Testing Techniques and Test Plans</div>
+    <p>Every subsystem in SignBridge AI is continuously verified using automated unit, lifecycle, controller, and UI regression tests under <code>pytest</code> (<strong>354 passed, 0 failed, 0 skipped</strong> following final P12.18 fixes).</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="tbl-title">Table 4.2: Automated Test Plan and Verification Matrix (354 Tests Passed)</div>
+    <table>
+      <thead><tr><th style="width:22%;">Test Area</th><th style="width:35%;">Representative Test Files</th><th>Verified Result</th></tr></thead>
+      <tbody>
+        <tr><td>Features &amp; Alignment</td><td><code>test_features.py</code>, <code>test_hand_canonicalization.py</code></td><td>108-D scaling, 64-frame resample, canonical V2 (Passed)</td></tr>
+        <tr><td>Models &amp; Guards</td><td><code>test_model.py</code>, <code>test_alphabet_guarded_inference.py</code></td><td>Param counts, <code>NO_HAND</code> suppression, Guard A&ndash;G (Passed)</td></tr>
+        <tr><td>Debouncing &amp; Session</td><td><code>test_temporal_debouncer.py</code>, <code>test_p12_16_*.py</code></td><td>3-frame confirm, double-letter re-arm, undo stack (Passed)</td></tr>
+        <tr><td>UI, WCAG &amp; Governance</td><td><code>test_p12_18_p0_fixes.py</code>, <code>test_p12_13_1_*.py</code></td><td>&ge;4.5:1 contrast, post-infer mirror, numeric sort (<strong>354/354 Passed</strong>)</td></tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title">4.3 Installation Instructions</div>
+    <div class="algo-box">py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+pip install -r SignBridgeAI/requirements.txt
+SignBridgeAI\.venv\Scripts\python.exe -m pytest SignBridgeAI/tests -q
+streamlit run SignBridgeAI/app/app.py</div>
+
+    <div class="sec-title">4.4 End User Instructions</div>
+    <p>Open the <strong>Overview</strong> page to confirm CUDA/CPU engine readiness. Navigate to <strong>Live Translate</strong>, select <em>Word Signs (Phase 1)</em> or <em>Alphabet &amp; Numerals (Phase 2)</em>, grant webcam permission, and hold signs steadily (~1 s for words; until <code>STABLE &bull; READY</code> for characters). Use <strong>Upload Video</strong> for saved clips/images, <strong>Recognition History</strong> to export CSV logs, and <strong>Settings</strong> to adjust thresholds, horizontal mirroring, or HUD overlays.</p>
+    
+  </div>
+  <div class="page-footer">15</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:14mm;">
+    
+    <div class="chap-num">Chapter 5</div>
+    <div class="chap-title">Results and Discussions</div>
+
+    <div class="sec-title">5.1 User Interface Representation &amp; 5.2 System Modules</div>
+    <p>The Midnight Signal 2.0 interface organizes the application into six clean navigation routes summarized in Table 5.1, achieving &ge; 4.5:1 WCAG 2.2 AA contrast across all text tokens (5.81:1 muted labels on card surfaces; 4.91:1 danger actions).</p>
+    <div class="tbl-title">Table 5.1: User Interface Workspace Modules (Midnight Signal 2.0)</div>
+    <table>
+      <thead><tr><th style="width:24%;">Workspace Route</th><th>Key Features &amp; Verified Runtime Behavior</th></tr></thead>
+      <tbody>
+        <tr><td>Overview Dashboard</td><td>Hero launcher, live GPU/CPU telemetry (RTX 4050 CUDA), Phase 1 test KPIs, operational vs experimental split</td></tr>
+        <tr><td>Live Translate</td><td>65/35 camera/telemetry workspace; Word Signs &amp; Alphabet Studio tabs; 500ms/1000ms auto-updating fragments</td></tr>
+        <tr><td>Upload Video</td><td>MP4/MOV (&le;50 MB, 15 FPS) &amp; PNG/JPG (&le;20 MB) analysis with Phase 1 64-frame attention weights plot</td></tr>
+        <tr><td>Recognition History</td><td>Unified chronological log across Phase 1 live, Phase 2 words/buffer &amp; uploads; filter &amp; CSV purge</td></tr>
+        <tr><td>Model Evaluation &amp; Settings</td><td>Confusion matrices, numeric class sorting, debouncer presets, post-inference mirror &amp; HUD switches</td></tr>
+      </tbody>
+    </table>
+
+    <div class="sec-title">5.3 Snapshots of System with Brief Detail</div>
+    <div class="fig-wrap screen-wrap" style="margin:2.5mm 0 2mm 0;">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/01_overview_hero.jpg" alt="Figure 5.1 Overview Hero" style="max-height:58mm;">
+      <div class="fig-cap">Figure 5.1: Overview Dashboard hero, System Profile card, GPU status badge, and workspace quick launchers.</div>
+    </div>
+    
+  </div>
+  
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="fig-wrap screen-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/02_overview_telemetry.jpg" alt="Figure 5.2 Overview Telemetry" style="max-height:92mm;">
+      <div class="fig-cap">Figure 5.2: System Overview diagnostics (2,530,801 params, NVIDIA RTX 4050 CUDA) and Phase 1 test KPIs (93.68% Top-1, 98.95% Top-3).</div>
+    </div>
+    <div class="fig-wrap screen-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/03_overview_capabilities.png" alt="Figure 5.3 Overview Capabilities" style="max-height:92mm;">
+      <div class="fig-cap">Figure 5.3: Capabilities matrix transparently separating Operational Phase 1 modules from Experimental Phase 2 baselines.</div>
+    </div>
+    
+  </div>
+  <div class="page-footer">17</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="fig-wrap screen-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/04_live_translate_phase1.jpg" alt="Figure 5.4 Live Translate Phase 1" style="max-height:92mm;">
+      <div class="fig-cap">Figure 5.4: Live Translate (Word Signs Mode) confirming &ldquo;Alright (&checkmark;)&rdquo; at 90.0% confidence on CUDA with HUD &amp; Sentence Builder.</div>
+    </div>
+    <div class="fig-wrap screen-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/06_live_translate_phase2.jpg" alt="Figure 5.5 Live Translate Phase 2" style="max-height:92mm;">
+      <div class="fig-cap">Figure 5.5: Live Translate (Alphabet &amp; Numerals Mode) showing &ldquo;Number: 5&rdquo; at 26.4 FPS, STABLE &bull; READY gate, Top-3 suggestions &amp; Buffer.</div>
+    </div>
+    
+  </div>
+  <div class="page-footer">18</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="fig-wrap screen-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/05_model_evaluation_phase1.png" alt="Figure 5.6 Model Evaluation" style="max-height:92mm;">
+      <div class="fig-cap">Figure 5.6: Model Evaluation workspace displaying the 25-class test confusion matrix and Interactive Class Inspector (&ldquo;Alright&rdquo;: 1.00 F1).</div>
+    </div>
+
+    <div class="sec-title">5.4 Quantitative Performance &amp; Error Discussions</div>
+    <div class="tbl-title">Table 5.2: Quantitative Recognition Evaluation Summary (Phase 1 &amp; Phase 2)</div>
+    <table>
+      <thead><tr><th>Model / Split</th><th>Top-1 Acc.</th><th>Top-3 Acc.</th><th>Macro F1</th><th>Key Observations</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Phase 1 <code>BiLSTMAttention</code></strong> (INCLUDE 95 test)</td><td><strong>93.68% (89/95)</strong></td><td><strong>98.95% (94/95)</strong></td><td><strong>0.9336</strong></td><td>20/25 signs at 1.00 F1; best Val 97.78% Ep. 11</td></tr>
+        <tr><td>Phase 2 Baseline MLP (Val S5 / Test S6)</td><td>70.69% / 58.33%</td><td>86.21% / 87.50%</td><td>0.6265 / 0.4861</td><td>Unseen Signer-6 rotation shifts drop accuracy</td></tr>
+        <tr><td><strong>Phase 2 Canonical <code>v2</code></strong> (Val S5 / Test S6)</td><td><strong>82.76% / 91.67%</strong></td><td><strong>91.38% / 100.0%</strong></td><td><strong>0.7768 / 0.8889</strong></td><td>+33.34 pp Signer-6 gain via wrist canonicalization</td></tr>
+        <tr><td>Phase 2 Dynamic DTW (J, Z: S5 / S6)</td><td>100% / 50.0%</td><td>&mdash;</td><td>&mdash;</td><td>1 video/class exploratory baseline; manual confirm</td></tr>
+      </tbody>
+    </table>
+    
+  </div>
+  <div class="page-footer">19</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="fig-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/confusion_matrix_p1.png" alt="Figure 5.7 Confusion Matrix" style="max-height:98mm;">
+      <div class="fig-cap">Figure 5.7: Phase 1 25-class held-out test confusion matrix (95 videos, 93.68% Top-1).</div>
+    </div>
+    <div class="fig-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/training_curves_p1.png" alt="Figure 5.8 Training Curves" style="max-height:74mm;">
+      <div class="fig-cap">Figure 5.8: Phase 1 training and validation convergence curves over 26 epochs (early stopped).</div>
+    </div>
+    
+  </div>
+  <div class="page-footer">20</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="fig-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/fig_5_9_phase2_comparison.png" alt="Figure 5.9 Phase 2 Comparison" style="max-height:80mm;">
+      <div class="fig-cap">Figure 5.9: Phase 2 unseen-signer generalization: Baseline (v1) vs Wrist-Canonicalized (v2) on ISLAN.</div>
+    </div>
+
+    <div class="sec-title">5.5 Back End Representation &amp; State Snapshots</div>
+    <p>Across 95 Phase 1 test clips, the 6 errors stem from closely related hand/arm motions: <code>I</code> (0.50 recall) vs <code>You</code> (0.67 precision), <code>Brother</code> (0.50 recall) vs <code>Sister</code> (0.67 precision), <code>Hot</code> (0.75 recall), <code>We</code> (0.75 F1), and <code>Teacher</code> (0.67 precision). In runtime memory, both engines emit compact thread-safe JSON/dataclass snapshots without touching disk:</p>
+    <div class="algo-box">{"phase1_debouncer": {"status": "Confirmed", "confirmed_label": "Alright", "confidence": 0.90, "stability": "3/3"},
+ "phase2_session":   {"status": "STABLE", "candidate": "5", "buffer_tokens": ["5","X","X","V","V"], "can_undo": true}}</div>
+    
+  </div>
+  <div class="page-footer">21</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:14mm;">
+    
+    <div class="chap-num">Chapter 6</div>
+    <div class="chap-title">Summary and Conclusions</div>
+    <p style="margin-top:6mm;">This project set out to bridge the gap between offline sign-language research models and practical, accessible everyday communication tools for Indian Sign Language users on commodity hardware. The resulting <strong>SignBridge AI</strong> platform integrates two neural recognition pipelines, temporal stabilization filters, an offline SOV-to-English translator, and an accessible <em>Midnight Signal 2.0</em> Streamlit/WebRTC workspace executing locally with zero cloud video transmission.</p>
+    <p>Quantitative evaluation confirms strong held-out accuracy in the deployed isolated-word engine: on the official INCLUDE Pilot25 test partition (95 unseen videos across 25 everyday classes), <code>BiLSTMAttention</code> (2,530,801 parameters) achieved <strong>93.68% Top-1 accuracy (89/95)</strong>, <strong>98.95% Top-3 coverage (94/95)</strong>, and <strong>0.9336 Macro F1</strong>, with 20 of 25 signs reaching 1.00 F1-score. In Phase 2 fingerspelling on ISLAN, wrist-canonicalized alignment (<code>canonical_v2</code>) lifted unseen Signer-6 generalization from 58.33% to <strong>91.67% Top-1</strong> and <strong>100.0% Top-3</strong> using only 21,122 parameters.</p>
+    <p>Engineering verification across <strong>354 automated <code>pytest</code> tests</strong> confirms thread-safe WebRTC state isolation, post-inference horizontal mirroring, explicit fingerspelling repeat controls, WCAG 2.2 AA contrast (&ge; 4.5:1), and full ephemeral memory purge integrity. Remaining scope boundaries&mdash;such as isolated sign pauses, zero Signer-6 numerals, absent digit <code>0</code> in ISLAN, and continuous signer-independent generalization&mdash;are documented transparently and define the Phase 2/Stage A continuation in Chapter 7.</p>
+    
+  </div>
+  
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:14mm;">
+    
+    <div class="chap-num">Chapter 7</div>
+    <div class="chap-title">Future Scope</div>
+    <ul>
+      <li><strong>Continuous ISL Recognition (<code>Stage A Masked BiGRU-CTC</code>):</strong> Experimental Stage A models trained on ISL-CSLTR (663 verified sequences, 7 signers) and ISLVT (147 sequences, 1 signer) still show ~84.7%&ndash;89.2% CSLTR TER and ~100% sentence-held-out ISLVT TER on unseen signers; multi-signer continuous supervision must mature before production UI deployment.</li>
+      <li><strong>Dataset Governance &amp; Provenance Quarantine:</strong> An authoritative license register (<code>v2_p12_12_1</code>) and ingestion validator enforce attribution and cross-dataset conflict quarantine (7 overlapping ISL-FS-Dense/iSign videos quarantined; 807/810 conversational &amp; 46/46 fingerspelling CTC segments verified eligible).</li>
+      <li><strong>Native ISL Signer Recording Pilot:</strong> A 50-prompt continuous protocol, ethics draft package, and offline JSON/MP4 intake validator are ready (0 participants recruited pending institutional approval).</li>
+      <li><strong>Browser Speech Synthesis &amp; Playwright Browser QA:</strong> Adding optional Web Speech API playback and automated headless browser screenshot QA across all views.</li>
+    </ul>
+    <div class="fig-wrap">
+      <img src="file:///C:/Users/shivam/SignBridgeAI-Workspace/SignBridgeAI/docs/report_assets/fig_7_1_continuous_roadmap.png" alt="Figure 7.1 Roadmap" style="max-height:84mm;">
+      <div class="fig-cap">Figure 7.1: Operational datasets vs governed continuous expansion corpora and unrecorded native pilot inventory.</div>
+    </div>
+    
+  </div>
+  
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="chap-num">Appendix I</div>
+    <div class="chap-title">Runtime Configuration &amp; Checkpoints</div>
+    <div class="tbl-title">Table A.1: Runtime Configuration &amp; Checkpoint Inventory</div>
+    <table>
+      <thead><tr><th style="width:30%;">Parameter / Path</th><th style="width:32%;">Configured Value</th><th>Function</th></tr></thead>
+      <tbody>
+        <tr><td><code>configs/pilot25.yaml</code></td><td><code>fps: 15, seq_len: 64, dim: 108</code></td><td>Phase 1 feature pipeline &amp; BiLSTMAttention config</td></tr>
+        <tr><td><code>checkpoints/best.pt</code></td><td>29.3 MB (Ep. 11 val 97.78%)</td><td>Production 25-sign Phase 1 checkpoint</td></tr>
+        <tr><td><code>phase2_alphabet/best_alphabet_mlp.pt</code></td><td>261 KB (21,122 params, 34 cls)</td><td>Phase 2 baseline alphanumeric classifier</td></tr>
+        <tr><td><code>phase2_alphabet/canonical_v2/</code></td><td>Candidate wrist-aligned model</td><td>91.67% Signer-6 Top-1 candidate checkpoint</td></tr>
+        <tr><td><code>TemporalDebouncer</code></td><td><code>conf=0.65, margin=0.15, k=3</code></td><td>Live Phase 1 stability &amp; cooldown re-arming</td></tr>
+        <tr><td><code>AlphabetConsensusFilter</code></td><td><code>threshold=0.50, window=4/5</code></td><td>Live Phase 2 candidate gate &amp; repeat guard</td></tr>
+        <tr><td><code>GlossToEnglishTranslator</code></td><td><code>pause=1.8s, min_conf=0.40</code></td><td>Offline SOV grammar engine (optional Groq API)</td></tr>
+      </tbody>
+    </table>
+    
+  </div>
+  <div class="page-footer">24</div>
+</section>
+
+
+<section class="sheet">
+  <div class="sheet-body" style="padding-top:0;">
+    
+    <div class="front-heading" style="margin-bottom:5mm;">Bibliography</div>
+    <div class="bib">[1] Ministry of Statistics and Programme Implementation, Govt. of India, &ldquo;Disabled Persons in India: A Statistical Profile 2016,&rdquo; New Delhi, India, 2016.</div>
+    <div class="bib">[2] R. Rastgoo, K. Kiani, and S. Escalera, &ldquo;Sign language recognition: A deep survey,&rdquo; <em>Expert Systems with Applications</em>, vol. 164, Art. no. 113794, Feb. 2021.</div>
+    <div class="bib">[3] M. J. Cheok, Z. Omar, and M. H. Jaward, &ldquo;A review of hand gesture and sign language recognition techniques,&rdquo; <em>Int. J. Mach. Learn. Cybern.</em>, vol. 10, no. 1, pp. 131&ndash;153, Jan. 2019.</div>
+    <div class="bib">[4] F. Zhang et al., &ldquo;MediaPipe Hands: On-device real-time hand tracking,&rdquo; <em>arXiv:2006.10214</em>, Jun. 2020.</div>
+    <div class="bib">[5] A. Paszke et al., &ldquo;PyTorch: An imperative style, high-performance deep learning library,&rdquo; in <em>Advances in Neural Information Processing Systems (NeurIPS)</em>, vol. 32, pp. 8024&ndash;8035, 2019.</div>
+    <div class="bib">[6] D. Bahdanau, K. Cho, and Y. Bengio, &ldquo;Neural machine translation by jointly learning to align and translate,&rdquo; in <em>Proc. ICLR</em>, May 2015.</div>
+    <div class="bib">[7] T. Starner, J. Weaver, and A. Pentland, &ldquo;Real-time American Sign Language recognition using desk and wearable computer based video,&rdquo; <em>IEEE Trans. Pattern Anal. Mach. Intell.</em>, vol. 20, no. 12, pp. 1371&ndash;1375, Dec. 1998.</div>
+    <div class="bib">[8] N. C. Camgoz, S. Hadfield, O. Koller, H. Ney, and R. Bowden, &ldquo;Neural sign language translation,&rdquo; in <em>Proc. IEEE/CVF CVPR</em>, Jun. 2018, pp. 7784&ndash;7793.</div>
+    <div class="bib">[9] D. Kothadiya et al., &ldquo;DeepSign: Sign language detection and recognition using deep learning,&rdquo; <em>Electronics</em>, vol. 11, no. 11, Art. no. 1780, Jun. 2022.</div>
+    <div class="bib">[10] C. Lugaresi et al., &ldquo;MediaPipe: A framework for building perception pipelines,&rdquo; <em>arXiv:1906.08172</em>, Jun. 2019.</div>
+    <div class="bib">[11] G. Sung et al., &ldquo;On-device real-time hand gesture recognition,&rdquo; <em>arXiv:2111.00038</em>, Nov. 2021.</div>
+    <div class="bib">[12] R. Elakkiya and B. Natarajan, &ldquo;ISL-CSLTR: Indian Sign Language dataset for continuous sign language translation and recognition,&rdquo; <em>Mendeley Data</em>, V1, Jan. 2021, doi: 10.17632/kcmpdxky7p.1.</div>
+    <div class="bib">[13] A. Sridhar, R. G. Ganesan, P. Kumar, and M. Khapra, &ldquo;INCLUDE: A large scale dataset for Indian Sign Language recognition,&rdquo; in <em>Proc. 28th ACM Int. Conf. Multimedia (MM &rsquo;20)</em>, Oct. 2020, pp. 1366&ndash;1375.</div>
+    <div class="bib">[14] A. Joshi et al., &ldquo;iSign: A benchmark for Indian Sign Language processing,&rdquo; in <em>Findings Assoc. Comput. Linguistics (ACL)</em>, 2024, arXiv:2407.05404.</div>
+    <div class="bib">[15] A. Graves, S. Fern&aacute;ndez, F. Gomez, and J. Schmidhuber, &ldquo;Connectionist temporal classification: Labelling unsegmented sequence data with recurrent neural networks,&rdquo; in <em>Proc. ICML</em>, pp. 369&ndash;376, 2006.</div>
+    
+  </div>
+  <div class="page-footer">25</div>
+</section>
+
+</body>
+</html>

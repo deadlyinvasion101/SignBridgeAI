@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_name": "SignBridgeAI_StageA_Continuous_Supervision_Schema",
+  "schema_version": "1.0.0",
+  "created_phase": "P12.11",
+  "compatible_feature_schema": "SignBridgeAI_Conversational_300D_V2_Hybrid (datasets/metadata/feature_schema_300d_v2_p12_8.json)",
+  "purpose": "Strict dataset ingestion and supervision specification for experimental Stage A continuous ISL gloss recognition (CTC and segmental/aligned CTC). Enforces separation between English translations, verified ordered ISL glosses, and optional temporal boundary annotations.",
+  "required_fields": [
+    "sample_id",
+    "dataset_source",
+    "signer_id",
+    "native_signer_status",
+    "sentence_id",
+    "camera_view",
+    "video_or_feature_path",
+    "fps",
+    "frame_count",
+    "duration_sec",
+    "english_translation",
+    "ordered_isl_gloss",
+    "gloss_verification_status",
+    "split",
+    "license"
+  ],
+  "optional_fields": [
+    "gloss_timestamps",
+    "source_video_id",
+    "canonical_recording_group_id",
+    "marathi_translation",
+    "fingerspelling_spans",
+    "mediapipe_pose_path",
+    "feature_norm_version",
+    "ctc_loss_eligible",
+    "exclusion_reason",
+    "annotator_id",
+    "qa_reviewer_id",
+    "notes"
+  ],
+  "properties": {
+    "sample_id": {
+      "type": "string",
+      "description": "Globally unique clip identifier (<dataset_source>_<signer_or_session>_<clip_idx>)."
+    },
+    "dataset_source": {
+      "type": "string",
+      "enum": [
+        "isl_csltr",
+        "islvt",
+        "isign_annotated",
+        "isl_fs_dense",
+        "ish_news_annotated",
+        "native_pilot_v1"
+      ]
+    },
+    "signer_id": {
+      "type": "string",
+      "description": "Verified physical signer ID. 'unknown' is PERMITTED ONLY if dataset is excluded from signer-disjoint evaluation and flagged explicitly; preferred: distinct verified ID per person."
+    },
+    "native_signer_status": {
+      "type": "string",
+      "enum": [
+        "native_deaf",
+        "certified_interpreter",
+        "coda",
+        "volunteer_hearing",
+        "unknown"
+      ]
+    },
+    "sentence_id": {
+      "type": "string",
+      "description": "Canonical utterance/sentence group ID used to prevent duplicate or multi-view leakage across train/val/test."
+    },
+    "camera_view": {
+      "type": "string",
+      "enum": [
+        "frontal",
+        "oblique_30",
+        "side",
+        "left",
+        "right",
+        "broadcast_frontal"
+      ]
+    },
+    "video_or_feature_path": {
+      "type": "string",
+      "description": "Workspace-relative path to raw video, .pose container, or float32 V2 300-D .npy array."
+    },
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "frame_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "duration_sec": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "english_translation": {
+      "type": "string",
+      "description": "Natural written English sentence for Stage B Text2Text / translation ONLY. NEVER use directly as a Stage A CTC gloss target."
+    },
+    "ordered_isl_gloss": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Space-separated uppercase canonical ISL gloss tokens in actual signed temporal order (e.g. 'YOU NAME WHAT'). Null when human-verified gloss transcription does not exist."
+    },
+    "gloss_verification_status": {
+      "type": "string",
+      "enum": [
+        "verified_deaf_annotator",
+        "verified_interpreter",
+        "corpus_published_gloss",
+        "unverified_auto",
+        "missing"
+      ],
+      "description": "Stage A CTC training ONLY accepts 'verified_deaf_annotator', 'verified_interpreter', or 'corpus_published_gloss' (when ordered_isl_gloss is non-null). Rows with 'unverified_auto' or 'missing' MUST be rejected from Stage A CTC loss."
+    },
+    "split": {
+      "type": "string",
+      "enum": [
+        "train",
+        "val",
+        "test",
+        "excluded"
+      ]
+    },
+    "license": {
+      "type": "string"
+    },
+    "gloss_timestamps": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "Optional dense temporal boundary annotations aligned 1-to-1 with ordered_isl_gloss tokens (or character tokens for fingerspelling spans). Null if only sequence-level glosses exist.",
+      "items": {
+        "type": "object",
+        "required": [
+          "token_index",
+          "gloss_token",
+          "start_frame",
+          "end_frame",
+          "start_sec",
+          "end_sec",
+          "boundary_verified"
+        ],
+        "properties": {
+          "token_index": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "gloss_token": {
+            "type": "string"
+          },
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "start_sec": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end_sec": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "boundary_verified": {
+            "type": "boolean"
+          },
+          "boundary_source": {
+            "type": "string",
+            "enum": [
+              "human_frame_annotation",
+              "isl_fs_dense_validated",
+              "eaf_elan_tier"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "annotation_separation_rules": {
+    "rule_1_no_english_as_gloss": "english_translation MUST NEVER be copied, lemmatized, or stopword-stripped automatically to populate ordered_isl_gloss. English SVO syntax diverges from ISL SOV/topic-comment order and spatial indexing.",
+    "rule_2_strict_stage_a_ctc_gate": "A row is ctc_loss_eligible=true ONLY IF ordered_isl_gloss is non-empty, gloss_verification_status in {'verified_deaf_annotator','verified_interpreter','corpus_published_gloss'}, frame_count >= required_min_frames_for_ctc_length, and split in {'train','val','test'}.",
+    "rule_3_no_synthetic_boundaries": "gloss_timestamps MUST remain null unless produced by human frame annotation or verified dense annotation (e.g. ISL-FS-Dense). Never generate fake uniform timestamps by dividing frame_count by gloss count.",
+    "rule_4_multi_view_deduplication": "Synchronized camera views (e.g. ISLVT frontal+side or native pilot frontal+oblique) MUST share sentence_id / canonical_recording_group_id, stay strictly in the same split, and MUST NOT be counted as independent unique sentences when reporting linguistic vocabulary coverage.",
+    "rule_5_signer_disjoint_eval": "All validation and test splits claiming unseen-signer generalization MUST guarantee zero signer_id overlap with train and include at least one native_deaf test signer."
+  }
+}

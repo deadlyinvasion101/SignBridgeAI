@@ -1,0 +1,2786 @@
+{
+  "schema_name": "SignBridgeAI_Conversational_300D_V1",
+  "schema_version": "1.1.0",
+  "verified_date": "2026-11-25",
+  "total_dimensions": 300,
+  "dtype": "float32",
+  "facial_landmarks_included": false,
+  "nose_landmark_included": false,
+  "layout_summary": {
+    "spatial_positions": {
+      "column_range": [
+        0,
+        149
+      ],
+      "total_dims": 150,
+      "blocks": {
+        "upper_body_pose": {
+          "column_range": [
+            0,
+            23
+          ],
+          "num_landmarks": 8,
+          "mediapipe_pose_indices": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            23,
+            24
+          ],
+          "dims_per_landmark": 3,
+          "total_dims": 24
+        },
+        "left_hand": {
+          "column_range": [
+            24,
+            86
+          ],
+          "num_landmarks": 21,
+          "mediapipe_hand_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "dims_per_landmark": 3,
+          "total_dims": 63
+        },
+        "right_hand": {
+          "column_range": [
+            87,
+            149
+          ],
+          "num_landmarks": 21,
+          "mediapipe_hand_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "dims_per_landmark": 3,
+          "total_dims": 63
+        }
+      }
+    },
+    "temporal_velocity_deltas": {
+      "column_range": [
+        150,
+        299
+      ],
+      "total_dims": 150,
+      "definition": "V[0, :] = 0.0; V[t, :] = S[t, :] - S[t-1, :] for t >= 1",
+      "blocks": {
+        "upper_body_pose_vel": [
+          150,
+          173
+        ],
+        "left_hand_vel": [
+          174,
+          236
+        ],
+        "right_hand_vel": [
+          237,
+          299
+        ]
+      }
+    }
+  },
+  "normalization_convention": {
+    "origin": "Midpoint of left shoulder (pose idx 11) and right shoulder (pose idx 12) in (x, y) and mean shoulder depth z",
+    "scale_formula": "if d_sh < 0.01: scale = 1.0 else: scale = max(d_sh, 0.05)",
+    "exact_branch_order": "1) Compute d_sh = ||P11_xy - P12_xy||_2. 2) Check d_sh < 0.01 FIRST -> fallback 1.0 (undetected/degenerate pose). 3) Else clamp max(d_sh, 0.05) to prevent small-denominator blowup when 0.01 <= d_sh < 0.05.",
+    "runtime_branch_verification": [
+      {
+        "raw_d_shoulder": 0.0,
+        "v1_scale_used": 1.0,
+        "v1_regime": "undetected_fallback_1.0",
+        "v2_hybrid_scale_with_d_torso_0.35": 0.14525
+      },
+      {
+        "raw_d_shoulder": 0.005,
+        "v1_scale_used": 1.0,
+        "v1_regime": "undetected_fallback_1.0",
+        "v2_hybrid_scale_with_d_torso_0.35": 0.14525
+      },
+      {
+        "raw_d_shoulder": 0.0099,
+        "v1_scale_used": 1.0,
+        "v1_regime": "undetected_fallback_1.0",
+        "v2_hybrid_scale_with_d_torso_0.35": 0.14525
+      },
+      {
+        "raw_d_shoulder": 0.0101,
+        "v1_scale_used": 0.05,
+        "v1_regime": "clamped_floor_0.05",
+        "v2_hybrid_scale_with_d_torso_0.35": 0.14525
+      },
+      {
+        "raw_d_shoulder": 0.03,
+        "v1_scale_used": 0.05,
+        "v1_regime": "clamped_floor_0.05",
+        "v2_hybrid_scale_with_d_torso_0.35": 0.14525
+      },
+      {
+        "raw_d_shoulder": 0.0499,
+        "v1_scale_used": 0.05,
+        "v1_regime": "clamped_floor_0.05",
+        "v2_hybrid_scale_with_d_torso_0.35": 0.14525
+      },
+      {
+        "raw_d_shoulder": 0.0501,
+        "v1_scale_used": 0.0501,
+        "v1_regime": "exact_d_shoulder",
+        "v2_hybrid_scale_with_d_torso_0.35": 0.14525
+      },
+      {
+        "raw_d_shoulder": 0.12,
+        "v1_scale_used": 0.12,
+        "v1_regime": "exact_d_shoulder",
+        "v2_hybrid_scale_with_d_torso_0.35": 0.14525
+      },
+      {
+        "raw_d_shoulder": 0.25,
+        "v1_scale_used": 0.25,
+        "v1_regime": "exact_d_shoulder",
+        "v2_hybrid_scale_with_d_torso_0.35": 0.25
+      }
+    ]
+  },
+  "discrepancy_resolution": {
+    "specification_a_verified": true,
+    "specification_b_status": "DOCUMENTATION_TYPO_ONLY",
+    "explanation": "All 808 arrays on disk and Video300DExtractor strictly implement Specification A (8 pose x 3 = 24 + 42 hand x 3 = 126 = 150 spatial + 150 velocities = 300). The P12.6 report description mentioning '12 upper-body x 3 = 36 + 138 motion = 300' was a prose documentation typo conflating Phase 1's 12 pose landmarks (src/features/processor.py) with the 300-D pipeline."
+  },
+  "verification_stats_across_808_arrays": {
+    "arrays_on_disk": 808,
+    "arrays_in_manifest": 808,
+    "exact_filename_match": true,
+    "total_frames_audited": 45120,
+    "shape_mismatches": 0,
+    "dtype_mismatches": 0,
+    "nan_inf_violations": 0,
+    "max_velocity_t0_abs_error": 0.0,
+    "max_velocity_diff_abs_error": 0.0,
+    "max_shoulder_midpoint_symmetry_error": 1.1920928955078125e-06,
+    "always_zero_columns_count": 0,
+    "pose_activity_pct_per_landmark": [
+      99.99,
+      99.99,
+      99.99,
+      99.99,
+      99.99,
+      99.99,
+      99.99,
+      99.99
+    ],
+    "mean_left_hand_active_pct": 99.97,
+    "mean_right_hand_active_pct": 99.99,
+    "hip_presence_by_source_view": {
+      "isl_csltr_frontal": {
+        "count": 663.0,
+        "mean": 0.9997,
+        "min": 0.9333
+      },
+      "islvt_frontal": {
+        "count": 75.0,
+        "mean": 1.0,
+        "min": 1.0
+      },
+      "islvt_side": {
+        "count": 70.0,
+        "mean": 1.0,
+        "min": 1.0
+      }
+    }
+  },
+  "source_implementation": "scripts/extract_conversational_features.py :: Video300DExtractor.process_frame (lines 98-114)",
+  "columns": [
+    {
+      "index": 0,
+      "name": "pos_pose_11_left_shoulder_x",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 11,
+      "axis": "x"
+    },
+    {
+      "index": 1,
+      "name": "pos_pose_11_left_shoulder_y",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 11,
+      "axis": "y"
+    },
+    {
+      "index": 2,
+      "name": "pos_pose_11_left_shoulder_z",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 11,
+      "axis": "z"
+    },
+    {
+      "index": 3,
+      "name": "pos_pose_12_right_shoulder_x",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 12,
+      "axis": "x"
+    },
+    {
+      "index": 4,
+      "name": "pos_pose_12_right_shoulder_y",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 12,
+      "axis": "y"
+    },
+    {
+      "index": 5,
+      "name": "pos_pose_12_right_shoulder_z",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 12,
+      "axis": "z"
+    },
+    {
+      "index": 6,
+      "name": "pos_pose_13_left_elbow_x",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 13,
+      "axis": "x"
+    },
+    {
+      "index": 7,
+      "name": "pos_pose_13_left_elbow_y",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 13,
+      "axis": "y"
+    },
+    {
+      "index": 8,
+      "name": "pos_pose_13_left_elbow_z",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 13,
+      "axis": "z"
+    },
+    {
+      "index": 9,
+      "name": "pos_pose_14_right_elbow_x",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 14,
+      "axis": "x"
+    },
+    {
+      "index": 10,
+      "name": "pos_pose_14_right_elbow_y",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 14,
+      "axis": "y"
+    },
+    {
+      "index": 11,
+      "name": "pos_pose_14_right_elbow_z",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 14,
+      "axis": "z"
+    },
+    {
+      "index": 12,
+      "name": "pos_pose_15_left_wrist_x",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 15,
+      "axis": "x"
+    },
+    {
+      "index": 13,
+      "name": "pos_pose_15_left_wrist_y",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 15,
+      "axis": "y"
+    },
+    {
+      "index": 14,
+      "name": "pos_pose_15_left_wrist_z",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 15,
+      "axis": "z"
+    },
+    {
+      "index": 15,
+      "name": "pos_pose_16_right_wrist_x",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 16,
+      "axis": "x"
+    },
+    {
+      "index": 16,
+      "name": "pos_pose_16_right_wrist_y",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 16,
+      "axis": "y"
+    },
+    {
+      "index": 17,
+      "name": "pos_pose_16_right_wrist_z",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 16,
+      "axis": "z"
+    },
+    {
+      "index": 18,
+      "name": "pos_pose_23_left_hip_x",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 23,
+      "axis": "x"
+    },
+    {
+      "index": 19,
+      "name": "pos_pose_23_left_hip_y",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 23,
+      "axis": "y"
+    },
+    {
+      "index": 20,
+      "name": "pos_pose_23_left_hip_z",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 23,
+      "axis": "z"
+    },
+    {
+      "index": 21,
+      "name": "pos_pose_24_right_hip_x",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 24,
+      "axis": "x"
+    },
+    {
+      "index": 22,
+      "name": "pos_pose_24_right_hip_y",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 24,
+      "axis": "y"
+    },
+    {
+      "index": 23,
+      "name": "pos_pose_24_right_hip_z",
+      "feature_type": "spatial_position",
+      "component": "upper_body_pose",
+      "mediapipe_index": 24,
+      "axis": "z"
+    },
+    {
+      "index": 24,
+      "name": "pos_left_hand_0_wrist_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 0,
+      "axis": "x"
+    },
+    {
+      "index": 25,
+      "name": "pos_left_hand_0_wrist_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 0,
+      "axis": "y"
+    },
+    {
+      "index": 26,
+      "name": "pos_left_hand_0_wrist_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 0,
+      "axis": "z"
+    },
+    {
+      "index": 27,
+      "name": "pos_left_hand_1_thumb_cmc_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 1,
+      "axis": "x"
+    },
+    {
+      "index": 28,
+      "name": "pos_left_hand_1_thumb_cmc_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 1,
+      "axis": "y"
+    },
+    {
+      "index": 29,
+      "name": "pos_left_hand_1_thumb_cmc_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 1,
+      "axis": "z"
+    },
+    {
+      "index": 30,
+      "name": "pos_left_hand_2_thumb_mcp_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 2,
+      "axis": "x"
+    },
+    {
+      "index": 31,
+      "name": "pos_left_hand_2_thumb_mcp_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 2,
+      "axis": "y"
+    },
+    {
+      "index": 32,
+      "name": "pos_left_hand_2_thumb_mcp_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 2,
+      "axis": "z"
+    },
+    {
+      "index": 33,
+      "name": "pos_left_hand_3_thumb_ip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 3,
+      "axis": "x"
+    },
+    {
+      "index": 34,
+      "name": "pos_left_hand_3_thumb_ip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 3,
+      "axis": "y"
+    },
+    {
+      "index": 35,
+      "name": "pos_left_hand_3_thumb_ip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 3,
+      "axis": "z"
+    },
+    {
+      "index": 36,
+      "name": "pos_left_hand_4_thumb_tip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 4,
+      "axis": "x"
+    },
+    {
+      "index": 37,
+      "name": "pos_left_hand_4_thumb_tip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 4,
+      "axis": "y"
+    },
+    {
+      "index": 38,
+      "name": "pos_left_hand_4_thumb_tip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 4,
+      "axis": "z"
+    },
+    {
+      "index": 39,
+      "name": "pos_left_hand_5_index_finger_mcp_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 5,
+      "axis": "x"
+    },
+    {
+      "index": 40,
+      "name": "pos_left_hand_5_index_finger_mcp_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 5,
+      "axis": "y"
+    },
+    {
+      "index": 41,
+      "name": "pos_left_hand_5_index_finger_mcp_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 5,
+      "axis": "z"
+    },
+    {
+      "index": 42,
+      "name": "pos_left_hand_6_index_finger_pip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 6,
+      "axis": "x"
+    },
+    {
+      "index": 43,
+      "name": "pos_left_hand_6_index_finger_pip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 6,
+      "axis": "y"
+    },
+    {
+      "index": 44,
+      "name": "pos_left_hand_6_index_finger_pip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 6,
+      "axis": "z"
+    },
+    {
+      "index": 45,
+      "name": "pos_left_hand_7_index_finger_dip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 7,
+      "axis": "x"
+    },
+    {
+      "index": 46,
+      "name": "pos_left_hand_7_index_finger_dip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 7,
+      "axis": "y"
+    },
+    {
+      "index": 47,
+      "name": "pos_left_hand_7_index_finger_dip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 7,
+      "axis": "z"
+    },
+    {
+      "index": 48,
+      "name": "pos_left_hand_8_index_finger_tip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 8,
+      "axis": "x"
+    },
+    {
+      "index": 49,
+      "name": "pos_left_hand_8_index_finger_tip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 8,
+      "axis": "y"
+    },
+    {
+      "index": 50,
+      "name": "pos_left_hand_8_index_finger_tip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 8,
+      "axis": "z"
+    },
+    {
+      "index": 51,
+      "name": "pos_left_hand_9_middle_finger_mcp_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 9,
+      "axis": "x"
+    },
+    {
+      "index": 52,
+      "name": "pos_left_hand_9_middle_finger_mcp_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 9,
+      "axis": "y"
+    },
+    {
+      "index": 53,
+      "name": "pos_left_hand_9_middle_finger_mcp_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 9,
+      "axis": "z"
+    },
+    {
+      "index": 54,
+      "name": "pos_left_hand_10_middle_finger_pip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 10,
+      "axis": "x"
+    },
+    {
+      "index": 55,
+      "name": "pos_left_hand_10_middle_finger_pip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 10,
+      "axis": "y"
+    },
+    {
+      "index": 56,
+      "name": "pos_left_hand_10_middle_finger_pip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 10,
+      "axis": "z"
+    },
+    {
+      "index": 57,
+      "name": "pos_left_hand_11_middle_finger_dip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 11,
+      "axis": "x"
+    },
+    {
+      "index": 58,
+      "name": "pos_left_hand_11_middle_finger_dip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 11,
+      "axis": "y"
+    },
+    {
+      "index": 59,
+      "name": "pos_left_hand_11_middle_finger_dip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 11,
+      "axis": "z"
+    },
+    {
+      "index": 60,
+      "name": "pos_left_hand_12_middle_finger_tip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 12,
+      "axis": "x"
+    },
+    {
+      "index": 61,
+      "name": "pos_left_hand_12_middle_finger_tip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 12,
+      "axis": "y"
+    },
+    {
+      "index": 62,
+      "name": "pos_left_hand_12_middle_finger_tip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 12,
+      "axis": "z"
+    },
+    {
+      "index": 63,
+      "name": "pos_left_hand_13_ring_finger_mcp_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 13,
+      "axis": "x"
+    },
+    {
+      "index": 64,
+      "name": "pos_left_hand_13_ring_finger_mcp_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 13,
+      "axis": "y"
+    },
+    {
+      "index": 65,
+      "name": "pos_left_hand_13_ring_finger_mcp_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 13,
+      "axis": "z"
+    },
+    {
+      "index": 66,
+      "name": "pos_left_hand_14_ring_finger_pip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 14,
+      "axis": "x"
+    },
+    {
+      "index": 67,
+      "name": "pos_left_hand_14_ring_finger_pip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 14,
+      "axis": "y"
+    },
+    {
+      "index": 68,
+      "name": "pos_left_hand_14_ring_finger_pip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 14,
+      "axis": "z"
+    },
+    {
+      "index": 69,
+      "name": "pos_left_hand_15_ring_finger_dip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 15,
+      "axis": "x"
+    },
+    {
+      "index": 70,
+      "name": "pos_left_hand_15_ring_finger_dip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 15,
+      "axis": "y"
+    },
+    {
+      "index": 71,
+      "name": "pos_left_hand_15_ring_finger_dip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 15,
+      "axis": "z"
+    },
+    {
+      "index": 72,
+      "name": "pos_left_hand_16_ring_finger_tip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 16,
+      "axis": "x"
+    },
+    {
+      "index": 73,
+      "name": "pos_left_hand_16_ring_finger_tip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 16,
+      "axis": "y"
+    },
+    {
+      "index": 74,
+      "name": "pos_left_hand_16_ring_finger_tip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 16,
+      "axis": "z"
+    },
+    {
+      "index": 75,
+      "name": "pos_left_hand_17_pinky_mcp_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 17,
+      "axis": "x"
+    },
+    {
+      "index": 76,
+      "name": "pos_left_hand_17_pinky_mcp_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 17,
+      "axis": "y"
+    },
+    {
+      "index": 77,
+      "name": "pos_left_hand_17_pinky_mcp_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 17,
+      "axis": "z"
+    },
+    {
+      "index": 78,
+      "name": "pos_left_hand_18_pinky_pip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 18,
+      "axis": "x"
+    },
+    {
+      "index": 79,
+      "name": "pos_left_hand_18_pinky_pip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 18,
+      "axis": "y"
+    },
+    {
+      "index": 80,
+      "name": "pos_left_hand_18_pinky_pip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 18,
+      "axis": "z"
+    },
+    {
+      "index": 81,
+      "name": "pos_left_hand_19_pinky_dip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 19,
+      "axis": "x"
+    },
+    {
+      "index": 82,
+      "name": "pos_left_hand_19_pinky_dip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 19,
+      "axis": "y"
+    },
+    {
+      "index": 83,
+      "name": "pos_left_hand_19_pinky_dip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 19,
+      "axis": "z"
+    },
+    {
+      "index": 84,
+      "name": "pos_left_hand_20_pinky_tip_x",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 20,
+      "axis": "x"
+    },
+    {
+      "index": 85,
+      "name": "pos_left_hand_20_pinky_tip_y",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 20,
+      "axis": "y"
+    },
+    {
+      "index": 86,
+      "name": "pos_left_hand_20_pinky_tip_z",
+      "feature_type": "spatial_position",
+      "component": "left_hand",
+      "mediapipe_index": 20,
+      "axis": "z"
+    },
+    {
+      "index": 87,
+      "name": "pos_right_hand_0_wrist_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 0,
+      "axis": "x"
+    },
+    {
+      "index": 88,
+      "name": "pos_right_hand_0_wrist_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 0,
+      "axis": "y"
+    },
+    {
+      "index": 89,
+      "name": "pos_right_hand_0_wrist_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 0,
+      "axis": "z"
+    },
+    {
+      "index": 90,
+      "name": "pos_right_hand_1_thumb_cmc_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 1,
+      "axis": "x"
+    },
+    {
+      "index": 91,
+      "name": "pos_right_hand_1_thumb_cmc_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 1,
+      "axis": "y"
+    },
+    {
+      "index": 92,
+      "name": "pos_right_hand_1_thumb_cmc_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 1,
+      "axis": "z"
+    },
+    {
+      "index": 93,
+      "name": "pos_right_hand_2_thumb_mcp_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 2,
+      "axis": "x"
+    },
+    {
+      "index": 94,
+      "name": "pos_right_hand_2_thumb_mcp_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 2,
+      "axis": "y"
+    },
+    {
+      "index": 95,
+      "name": "pos_right_hand_2_thumb_mcp_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 2,
+      "axis": "z"
+    },
+    {
+      "index": 96,
+      "name": "pos_right_hand_3_thumb_ip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 3,
+      "axis": "x"
+    },
+    {
+      "index": 97,
+      "name": "pos_right_hand_3_thumb_ip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 3,
+      "axis": "y"
+    },
+    {
+      "index": 98,
+      "name": "pos_right_hand_3_thumb_ip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 3,
+      "axis": "z"
+    },
+    {
+      "index": 99,
+      "name": "pos_right_hand_4_thumb_tip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 4,
+      "axis": "x"
+    },
+    {
+      "index": 100,
+      "name": "pos_right_hand_4_thumb_tip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 4,
+      "axis": "y"
+    },
+    {
+      "index": 101,
+      "name": "pos_right_hand_4_thumb_tip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 4,
+      "axis": "z"
+    },
+    {
+      "index": 102,
+      "name": "pos_right_hand_5_index_finger_mcp_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 5,
+      "axis": "x"
+    },
+    {
+      "index": 103,
+      "name": "pos_right_hand_5_index_finger_mcp_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 5,
+      "axis": "y"
+    },
+    {
+      "index": 104,
+      "name": "pos_right_hand_5_index_finger_mcp_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 5,
+      "axis": "z"
+    },
+    {
+      "index": 105,
+      "name": "pos_right_hand_6_index_finger_pip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 6,
+      "axis": "x"
+    },
+    {
+      "index": 106,
+      "name": "pos_right_hand_6_index_finger_pip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 6,
+      "axis": "y"
+    },
+    {
+      "index": 107,
+      "name": "pos_right_hand_6_index_finger_pip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 6,
+      "axis": "z"
+    },
+    {
+      "index": 108,
+      "name": "pos_right_hand_7_index_finger_dip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 7,
+      "axis": "x"
+    },
+    {
+      "index": 109,
+      "name": "pos_right_hand_7_index_finger_dip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 7,
+      "axis": "y"
+    },
+    {
+      "index": 110,
+      "name": "pos_right_hand_7_index_finger_dip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 7,
+      "axis": "z"
+    },
+    {
+      "index": 111,
+      "name": "pos_right_hand_8_index_finger_tip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 8,
+      "axis": "x"
+    },
+    {
+      "index": 112,
+      "name": "pos_right_hand_8_index_finger_tip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 8,
+      "axis": "y"
+    },
+    {
+      "index": 113,
+      "name": "pos_right_hand_8_index_finger_tip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 8,
+      "axis": "z"
+    },
+    {
+      "index": 114,
+      "name": "pos_right_hand_9_middle_finger_mcp_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 9,
+      "axis": "x"
+    },
+    {
+      "index": 115,
+      "name": "pos_right_hand_9_middle_finger_mcp_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 9,
+      "axis": "y"
+    },
+    {
+      "index": 116,
+      "name": "pos_right_hand_9_middle_finger_mcp_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 9,
+      "axis": "z"
+    },
+    {
+      "index": 117,
+      "name": "pos_right_hand_10_middle_finger_pip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 10,
+      "axis": "x"
+    },
+    {
+      "index": 118,
+      "name": "pos_right_hand_10_middle_finger_pip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 10,
+      "axis": "y"
+    },
+    {
+      "index": 119,
+      "name": "pos_right_hand_10_middle_finger_pip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 10,
+      "axis": "z"
+    },
+    {
+      "index": 120,
+      "name": "pos_right_hand_11_middle_finger_dip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 11,
+      "axis": "x"
+    },
+    {
+      "index": 121,
+      "name": "pos_right_hand_11_middle_finger_dip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 11,
+      "axis": "y"
+    },
+    {
+      "index": 122,
+      "name": "pos_right_hand_11_middle_finger_dip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 11,
+      "axis": "z"
+    },
+    {
+      "index": 123,
+      "name": "pos_right_hand_12_middle_finger_tip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 12,
+      "axis": "x"
+    },
+    {
+      "index": 124,
+      "name": "pos_right_hand_12_middle_finger_tip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 12,
+      "axis": "y"
+    },
+    {
+      "index": 125,
+      "name": "pos_right_hand_12_middle_finger_tip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 12,
+      "axis": "z"
+    },
+    {
+      "index": 126,
+      "name": "pos_right_hand_13_ring_finger_mcp_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 13,
+      "axis": "x"
+    },
+    {
+      "index": 127,
+      "name": "pos_right_hand_13_ring_finger_mcp_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 13,
+      "axis": "y"
+    },
+    {
+      "index": 128,
+      "name": "pos_right_hand_13_ring_finger_mcp_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 13,
+      "axis": "z"
+    },
+    {
+      "index": 129,
+      "name": "pos_right_hand_14_ring_finger_pip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 14,
+      "axis": "x"
+    },
+    {
+      "index": 130,
+      "name": "pos_right_hand_14_ring_finger_pip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 14,
+      "axis": "y"
+    },
+    {
+      "index": 131,
+      "name": "pos_right_hand_14_ring_finger_pip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 14,
+      "axis": "z"
+    },
+    {
+      "index": 132,
+      "name": "pos_right_hand_15_ring_finger_dip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 15,
+      "axis": "x"
+    },
+    {
+      "index": 133,
+      "name": "pos_right_hand_15_ring_finger_dip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 15,
+      "axis": "y"
+    },
+    {
+      "index": 134,
+      "name": "pos_right_hand_15_ring_finger_dip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 15,
+      "axis": "z"
+    },
+    {
+      "index": 135,
+      "name": "pos_right_hand_16_ring_finger_tip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 16,
+      "axis": "x"
+    },
+    {
+      "index": 136,
+      "name": "pos_right_hand_16_ring_finger_tip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 16,
+      "axis": "y"
+    },
+    {
+      "index": 137,
+      "name": "pos_right_hand_16_ring_finger_tip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 16,
+      "axis": "z"
+    },
+    {
+      "index": 138,
+      "name": "pos_right_hand_17_pinky_mcp_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 17,
+      "axis": "x"
+    },
+    {
+      "index": 139,
+      "name": "pos_right_hand_17_pinky_mcp_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 17,
+      "axis": "y"
+    },
+    {
+      "index": 140,
+      "name": "pos_right_hand_17_pinky_mcp_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 17,
+      "axis": "z"
+    },
+    {
+      "index": 141,
+      "name": "pos_right_hand_18_pinky_pip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 18,
+      "axis": "x"
+    },
+    {
+      "index": 142,
+      "name": "pos_right_hand_18_pinky_pip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 18,
+      "axis": "y"
+    },
+    {
+      "index": 143,
+      "name": "pos_right_hand_18_pinky_pip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 18,
+      "axis": "z"
+    },
+    {
+      "index": 144,
+      "name": "pos_right_hand_19_pinky_dip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 19,
+      "axis": "x"
+    },
+    {
+      "index": 145,
+      "name": "pos_right_hand_19_pinky_dip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 19,
+      "axis": "y"
+    },
+    {
+      "index": 146,
+      "name": "pos_right_hand_19_pinky_dip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 19,
+      "axis": "z"
+    },
+    {
+      "index": 147,
+      "name": "pos_right_hand_20_pinky_tip_x",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 20,
+      "axis": "x"
+    },
+    {
+      "index": 148,
+      "name": "pos_right_hand_20_pinky_tip_y",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 20,
+      "axis": "y"
+    },
+    {
+      "index": 149,
+      "name": "pos_right_hand_20_pinky_tip_z",
+      "feature_type": "spatial_position",
+      "component": "right_hand",
+      "mediapipe_index": 20,
+      "axis": "z"
+    },
+    {
+      "index": 150,
+      "name": "vel_pose_11_left_shoulder_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 11,
+      "axis": "x",
+      "source_spatial_index": 0
+    },
+    {
+      "index": 151,
+      "name": "vel_pose_11_left_shoulder_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 11,
+      "axis": "y",
+      "source_spatial_index": 1
+    },
+    {
+      "index": 152,
+      "name": "vel_pose_11_left_shoulder_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 11,
+      "axis": "z",
+      "source_spatial_index": 2
+    },
+    {
+      "index": 153,
+      "name": "vel_pose_12_right_shoulder_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 12,
+      "axis": "x",
+      "source_spatial_index": 3
+    },
+    {
+      "index": 154,
+      "name": "vel_pose_12_right_shoulder_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 12,
+      "axis": "y",
+      "source_spatial_index": 4
+    },
+    {
+      "index": 155,
+      "name": "vel_pose_12_right_shoulder_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 12,
+      "axis": "z",
+      "source_spatial_index": 5
+    },
+    {
+      "index": 156,
+      "name": "vel_pose_13_left_elbow_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 13,
+      "axis": "x",
+      "source_spatial_index": 6
+    },
+    {
+      "index": 157,
+      "name": "vel_pose_13_left_elbow_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 13,
+      "axis": "y",
+      "source_spatial_index": 7
+    },
+    {
+      "index": 158,
+      "name": "vel_pose_13_left_elbow_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 13,
+      "axis": "z",
+      "source_spatial_index": 8
+    },
+    {
+      "index": 159,
+      "name": "vel_pose_14_right_elbow_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 14,
+      "axis": "x",
+      "source_spatial_index": 9
+    },
+    {
+      "index": 160,
+      "name": "vel_pose_14_right_elbow_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 14,
+      "axis": "y",
+      "source_spatial_index": 10
+    },
+    {
+      "index": 161,
+      "name": "vel_pose_14_right_elbow_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 14,
+      "axis": "z",
+      "source_spatial_index": 11
+    },
+    {
+      "index": 162,
+      "name": "vel_pose_15_left_wrist_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 15,
+      "axis": "x",
+      "source_spatial_index": 12
+    },
+    {
+      "index": 163,
+      "name": "vel_pose_15_left_wrist_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 15,
+      "axis": "y",
+      "source_spatial_index": 13
+    },
+    {
+      "index": 164,
+      "name": "vel_pose_15_left_wrist_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 15,
+      "axis": "z",
+      "source_spatial_index": 14
+    },
+    {
+      "index": 165,
+      "name": "vel_pose_16_right_wrist_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 16,
+      "axis": "x",
+      "source_spatial_index": 15
+    },
+    {
+      "index": 166,
+      "name": "vel_pose_16_right_wrist_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 16,
+      "axis": "y",
+      "source_spatial_index": 16
+    },
+    {
+      "index": 167,
+      "name": "vel_pose_16_right_wrist_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 16,
+      "axis": "z",
+      "source_spatial_index": 17
+    },
+    {
+      "index": 168,
+      "name": "vel_pose_23_left_hip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 23,
+      "axis": "x",
+      "source_spatial_index": 18
+    },
+    {
+      "index": 169,
+      "name": "vel_pose_23_left_hip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 23,
+      "axis": "y",
+      "source_spatial_index": 19
+    },
+    {
+      "index": 170,
+      "name": "vel_pose_23_left_hip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 23,
+      "axis": "z",
+      "source_spatial_index": 20
+    },
+    {
+      "index": 171,
+      "name": "vel_pose_24_right_hip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 24,
+      "axis": "x",
+      "source_spatial_index": 21
+    },
+    {
+      "index": 172,
+      "name": "vel_pose_24_right_hip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 24,
+      "axis": "y",
+      "source_spatial_index": 22
+    },
+    {
+      "index": 173,
+      "name": "vel_pose_24_right_hip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "upper_body_pose",
+      "mediapipe_index": 24,
+      "axis": "z",
+      "source_spatial_index": 23
+    },
+    {
+      "index": 174,
+      "name": "vel_left_hand_0_wrist_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 0,
+      "axis": "x",
+      "source_spatial_index": 24
+    },
+    {
+      "index": 175,
+      "name": "vel_left_hand_0_wrist_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 0,
+      "axis": "y",
+      "source_spatial_index": 25
+    },
+    {
+      "index": 176,
+      "name": "vel_left_hand_0_wrist_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 0,
+      "axis": "z",
+      "source_spatial_index": 26
+    },
+    {
+      "index": 177,
+      "name": "vel_left_hand_1_thumb_cmc_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 1,
+      "axis": "x",
+      "source_spatial_index": 27
+    },
+    {
+      "index": 178,
+      "name": "vel_left_hand_1_thumb_cmc_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 1,
+      "axis": "y",
+      "source_spatial_index": 28
+    },
+    {
+      "index": 179,
+      "name": "vel_left_hand_1_thumb_cmc_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 1,
+      "axis": "z",
+      "source_spatial_index": 29
+    },
+    {
+      "index": 180,
+      "name": "vel_left_hand_2_thumb_mcp_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 2,
+      "axis": "x",
+      "source_spatial_index": 30
+    },
+    {
+      "index": 181,
+      "name": "vel_left_hand_2_thumb_mcp_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 2,
+      "axis": "y",
+      "source_spatial_index": 31
+    },
+    {
+      "index": 182,
+      "name": "vel_left_hand_2_thumb_mcp_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 2,
+      "axis": "z",
+      "source_spatial_index": 32
+    },
+    {
+      "index": 183,
+      "name": "vel_left_hand_3_thumb_ip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 3,
+      "axis": "x",
+      "source_spatial_index": 33
+    },
+    {
+      "index": 184,
+      "name": "vel_left_hand_3_thumb_ip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 3,
+      "axis": "y",
+      "source_spatial_index": 34
+    },
+    {
+      "index": 185,
+      "name": "vel_left_hand_3_thumb_ip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 3,
+      "axis": "z",
+      "source_spatial_index": 35
+    },
+    {
+      "index": 186,
+      "name": "vel_left_hand_4_thumb_tip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 4,
+      "axis": "x",
+      "source_spatial_index": 36
+    },
+    {
+      "index": 187,
+      "name": "vel_left_hand_4_thumb_tip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 4,
+      "axis": "y",
+      "source_spatial_index": 37
+    },
+    {
+      "index": 188,
+      "name": "vel_left_hand_4_thumb_tip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 4,
+      "axis": "z",
+      "source_spatial_index": 38
+    },
+    {
+      "index": 189,
+      "name": "vel_left_hand_5_index_finger_mcp_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 5,
+      "axis": "x",
+      "source_spatial_index": 39
+    },
+    {
+      "index": 190,
+      "name": "vel_left_hand_5_index_finger_mcp_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 5,
+      "axis": "y",
+      "source_spatial_index": 40
+    },
+    {
+      "index": 191,
+      "name": "vel_left_hand_5_index_finger_mcp_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 5,
+      "axis": "z",
+      "source_spatial_index": 41
+    },
+    {
+      "index": 192,
+      "name": "vel_left_hand_6_index_finger_pip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 6,
+      "axis": "x",
+      "source_spatial_index": 42
+    },
+    {
+      "index": 193,
+      "name": "vel_left_hand_6_index_finger_pip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 6,
+      "axis": "y",
+      "source_spatial_index": 43
+    },
+    {
+      "index": 194,
+      "name": "vel_left_hand_6_index_finger_pip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 6,
+      "axis": "z",
+      "source_spatial_index": 44
+    },
+    {
+      "index": 195,
+      "name": "vel_left_hand_7_index_finger_dip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 7,
+      "axis": "x",
+      "source_spatial_index": 45
+    },
+    {
+      "index": 196,
+      "name": "vel_left_hand_7_index_finger_dip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 7,
+      "axis": "y",
+      "source_spatial_index": 46
+    },
+    {
+      "index": 197,
+      "name": "vel_left_hand_7_index_finger_dip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 7,
+      "axis": "z",
+      "source_spatial_index": 47
+    },
+    {
+      "index": 198,
+      "name": "vel_left_hand_8_index_finger_tip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 8,
+      "axis": "x",
+      "source_spatial_index": 48
+    },
+    {
+      "index": 199,
+      "name": "vel_left_hand_8_index_finger_tip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 8,
+      "axis": "y",
+      "source_spatial_index": 49
+    },
+    {
+      "index": 200,
+      "name": "vel_left_hand_8_index_finger_tip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 8,
+      "axis": "z",
+      "source_spatial_index": 50
+    },
+    {
+      "index": 201,
+      "name": "vel_left_hand_9_middle_finger_mcp_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 9,
+      "axis": "x",
+      "source_spatial_index": 51
+    },
+    {
+      "index": 202,
+      "name": "vel_left_hand_9_middle_finger_mcp_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 9,
+      "axis": "y",
+      "source_spatial_index": 52
+    },
+    {
+      "index": 203,
+      "name": "vel_left_hand_9_middle_finger_mcp_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 9,
+      "axis": "z",
+      "source_spatial_index": 53
+    },
+    {
+      "index": 204,
+      "name": "vel_left_hand_10_middle_finger_pip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 10,
+      "axis": "x",
+      "source_spatial_index": 54
+    },
+    {
+      "index": 205,
+      "name": "vel_left_hand_10_middle_finger_pip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 10,
+      "axis": "y",
+      "source_spatial_index": 55
+    },
+    {
+      "index": 206,
+      "name": "vel_left_hand_10_middle_finger_pip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 10,
+      "axis": "z",
+      "source_spatial_index": 56
+    },
+    {
+      "index": 207,
+      "name": "vel_left_hand_11_middle_finger_dip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 11,
+      "axis": "x",
+      "source_spatial_index": 57
+    },
+    {
+      "index": 208,
+      "name": "vel_left_hand_11_middle_finger_dip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 11,
+      "axis": "y",
+      "source_spatial_index": 58
+    },
+    {
+      "index": 209,
+      "name": "vel_left_hand_11_middle_finger_dip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 11,
+      "axis": "z",
+      "source_spatial_index": 59
+    },
+    {
+      "index": 210,
+      "name": "vel_left_hand_12_middle_finger_tip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 12,
+      "axis": "x",
+      "source_spatial_index": 60
+    },
+    {
+      "index": 211,
+      "name": "vel_left_hand_12_middle_finger_tip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 12,
+      "axis": "y",
+      "source_spatial_index": 61
+    },
+    {
+      "index": 212,
+      "name": "vel_left_hand_12_middle_finger_tip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 12,
+      "axis": "z",
+      "source_spatial_index": 62
+    },
+    {
+      "index": 213,
+      "name": "vel_left_hand_13_ring_finger_mcp_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 13,
+      "axis": "x",
+      "source_spatial_index": 63
+    },
+    {
+      "index": 214,
+      "name": "vel_left_hand_13_ring_finger_mcp_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 13,
+      "axis": "y",
+      "source_spatial_index": 64
+    },
+    {
+      "index": 215,
+      "name": "vel_left_hand_13_ring_finger_mcp_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 13,
+      "axis": "z",
+      "source_spatial_index": 65
+    },
+    {
+      "index": 216,
+      "name": "vel_left_hand_14_ring_finger_pip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 14,
+      "axis": "x",
+      "source_spatial_index": 66
+    },
+    {
+      "index": 217,
+      "name": "vel_left_hand_14_ring_finger_pip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 14,
+      "axis": "y",
+      "source_spatial_index": 67
+    },
+    {
+      "index": 218,
+      "name": "vel_left_hand_14_ring_finger_pip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 14,
+      "axis": "z",
+      "source_spatial_index": 68
+    },
+    {
+      "index": 219,
+      "name": "vel_left_hand_15_ring_finger_dip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 15,
+      "axis": "x",
+      "source_spatial_index": 69
+    },
+    {
+      "index": 220,
+      "name": "vel_left_hand_15_ring_finger_dip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 15,
+      "axis": "y",
+      "source_spatial_index": 70
+    },
+    {
+      "index": 221,
+      "name": "vel_left_hand_15_ring_finger_dip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 15,
+      "axis": "z",
+      "source_spatial_index": 71
+    },
+    {
+      "index": 222,
+      "name": "vel_left_hand_16_ring_finger_tip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 16,
+      "axis": "x",
+      "source_spatial_index": 72
+    },
+    {
+      "index": 223,
+      "name": "vel_left_hand_16_ring_finger_tip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 16,
+      "axis": "y",
+      "source_spatial_index": 73
+    },
+    {
+      "index": 224,
+      "name": "vel_left_hand_16_ring_finger_tip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 16,
+      "axis": "z",
+      "source_spatial_index": 74
+    },
+    {
+      "index": 225,
+      "name": "vel_left_hand_17_pinky_mcp_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 17,
+      "axis": "x",
+      "source_spatial_index": 75
+    },
+    {
+      "index": 226,
+      "name": "vel_left_hand_17_pinky_mcp_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 17,
+      "axis": "y",
+      "source_spatial_index": 76
+    },
+    {
+      "index": 227,
+      "name": "vel_left_hand_17_pinky_mcp_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 17,
+      "axis": "z",
+      "source_spatial_index": 77
+    },
+    {
+      "index": 228,
+      "name": "vel_left_hand_18_pinky_pip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 18,
+      "axis": "x",
+      "source_spatial_index": 78
+    },
+    {
+      "index": 229,
+      "name": "vel_left_hand_18_pinky_pip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 18,
+      "axis": "y",
+      "source_spatial_index": 79
+    },
+    {
+      "index": 230,
+      "name": "vel_left_hand_18_pinky_pip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 18,
+      "axis": "z",
+      "source_spatial_index": 80
+    },
+    {
+      "index": 231,
+      "name": "vel_left_hand_19_pinky_dip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 19,
+      "axis": "x",
+      "source_spatial_index": 81
+    },
+    {
+      "index": 232,
+      "name": "vel_left_hand_19_pinky_dip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 19,
+      "axis": "y",
+      "source_spatial_index": 82
+    },
+    {
+      "index": 233,
+      "name": "vel_left_hand_19_pinky_dip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 19,
+      "axis": "z",
+      "source_spatial_index": 83
+    },
+    {
+      "index": 234,
+      "name": "vel_left_hand_20_pinky_tip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 20,
+      "axis": "x",
+      "source_spatial_index": 84
+    },
+    {
+      "index": 235,
+      "name": "vel_left_hand_20_pinky_tip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 20,
+      "axis": "y",
+      "source_spatial_index": 85
+    },
+    {
+      "index": 236,
+      "name": "vel_left_hand_20_pinky_tip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "left_hand",
+      "mediapipe_index": 20,
+      "axis": "z",
+      "source_spatial_index": 86
+    },
+    {
+      "index": 237,
+      "name": "vel_right_hand_0_wrist_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 0,
+      "axis": "x",
+      "source_spatial_index": 87
+    },
+    {
+      "index": 238,
+      "name": "vel_right_hand_0_wrist_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 0,
+      "axis": "y",
+      "source_spatial_index": 88
+    },
+    {
+      "index": 239,
+      "name": "vel_right_hand_0_wrist_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 0,
+      "axis": "z",
+      "source_spatial_index": 89
+    },
+    {
+      "index": 240,
+      "name": "vel_right_hand_1_thumb_cmc_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 1,
+      "axis": "x",
+      "source_spatial_index": 90
+    },
+    {
+      "index": 241,
+      "name": "vel_right_hand_1_thumb_cmc_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 1,
+      "axis": "y",
+      "source_spatial_index": 91
+    },
+    {
+      "index": 242,
+      "name": "vel_right_hand_1_thumb_cmc_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 1,
+      "axis": "z",
+      "source_spatial_index": 92
+    },
+    {
+      "index": 243,
+      "name": "vel_right_hand_2_thumb_mcp_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 2,
+      "axis": "x",
+      "source_spatial_index": 93
+    },
+    {
+      "index": 244,
+      "name": "vel_right_hand_2_thumb_mcp_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 2,
+      "axis": "y",
+      "source_spatial_index": 94
+    },
+    {
+      "index": 245,
+      "name": "vel_right_hand_2_thumb_mcp_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 2,
+      "axis": "z",
+      "source_spatial_index": 95
+    },
+    {
+      "index": 246,
+      "name": "vel_right_hand_3_thumb_ip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 3,
+      "axis": "x",
+      "source_spatial_index": 96
+    },
+    {
+      "index": 247,
+      "name": "vel_right_hand_3_thumb_ip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 3,
+      "axis": "y",
+      "source_spatial_index": 97
+    },
+    {
+      "index": 248,
+      "name": "vel_right_hand_3_thumb_ip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 3,
+      "axis": "z",
+      "source_spatial_index": 98
+    },
+    {
+      "index": 249,
+      "name": "vel_right_hand_4_thumb_tip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 4,
+      "axis": "x",
+      "source_spatial_index": 99
+    },
+    {
+      "index": 250,
+      "name": "vel_right_hand_4_thumb_tip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 4,
+      "axis": "y",
+      "source_spatial_index": 100
+    },
+    {
+      "index": 251,
+      "name": "vel_right_hand_4_thumb_tip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 4,
+      "axis": "z",
+      "source_spatial_index": 101
+    },
+    {
+      "index": 252,
+      "name": "vel_right_hand_5_index_finger_mcp_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 5,
+      "axis": "x",
+      "source_spatial_index": 102
+    },
+    {
+      "index": 253,
+      "name": "vel_right_hand_5_index_finger_mcp_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 5,
+      "axis": "y",
+      "source_spatial_index": 103
+    },
+    {
+      "index": 254,
+      "name": "vel_right_hand_5_index_finger_mcp_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 5,
+      "axis": "z",
+      "source_spatial_index": 104
+    },
+    {
+      "index": 255,
+      "name": "vel_right_hand_6_index_finger_pip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 6,
+      "axis": "x",
+      "source_spatial_index": 105
+    },
+    {
+      "index": 256,
+      "name": "vel_right_hand_6_index_finger_pip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 6,
+      "axis": "y",
+      "source_spatial_index": 106
+    },
+    {
+      "index": 257,
+      "name": "vel_right_hand_6_index_finger_pip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 6,
+      "axis": "z",
+      "source_spatial_index": 107
+    },
+    {
+      "index": 258,
+      "name": "vel_right_hand_7_index_finger_dip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 7,
+      "axis": "x",
+      "source_spatial_index": 108
+    },
+    {
+      "index": 259,
+      "name": "vel_right_hand_7_index_finger_dip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 7,
+      "axis": "y",
+      "source_spatial_index": 109
+    },
+    {
+      "index": 260,
+      "name": "vel_right_hand_7_index_finger_dip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 7,
+      "axis": "z",
+      "source_spatial_index": 110
+    },
+    {
+      "index": 261,
+      "name": "vel_right_hand_8_index_finger_tip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 8,
+      "axis": "x",
+      "source_spatial_index": 111
+    },
+    {
+      "index": 262,
+      "name": "vel_right_hand_8_index_finger_tip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 8,
+      "axis": "y",
+      "source_spatial_index": 112
+    },
+    {
+      "index": 263,
+      "name": "vel_right_hand_8_index_finger_tip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 8,
+      "axis": "z",
+      "source_spatial_index": 113
+    },
+    {
+      "index": 264,
+      "name": "vel_right_hand_9_middle_finger_mcp_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 9,
+      "axis": "x",
+      "source_spatial_index": 114
+    },
+    {
+      "index": 265,
+      "name": "vel_right_hand_9_middle_finger_mcp_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 9,
+      "axis": "y",
+      "source_spatial_index": 115
+    },
+    {
+      "index": 266,
+      "name": "vel_right_hand_9_middle_finger_mcp_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 9,
+      "axis": "z",
+      "source_spatial_index": 116
+    },
+    {
+      "index": 267,
+      "name": "vel_right_hand_10_middle_finger_pip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 10,
+      "axis": "x",
+      "source_spatial_index": 117
+    },
+    {
+      "index": 268,
+      "name": "vel_right_hand_10_middle_finger_pip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 10,
+      "axis": "y",
+      "source_spatial_index": 118
+    },
+    {
+      "index": 269,
+      "name": "vel_right_hand_10_middle_finger_pip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 10,
+      "axis": "z",
+      "source_spatial_index": 119
+    },
+    {
+      "index": 270,
+      "name": "vel_right_hand_11_middle_finger_dip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 11,
+      "axis": "x",
+      "source_spatial_index": 120
+    },
+    {
+      "index": 271,
+      "name": "vel_right_hand_11_middle_finger_dip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 11,
+      "axis": "y",
+      "source_spatial_index": 121
+    },
+    {
+      "index": 272,
+      "name": "vel_right_hand_11_middle_finger_dip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 11,
+      "axis": "z",
+      "source_spatial_index": 122
+    },
+    {
+      "index": 273,
+      "name": "vel_right_hand_12_middle_finger_tip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 12,
+      "axis": "x",
+      "source_spatial_index": 123
+    },
+    {
+      "index": 274,
+      "name": "vel_right_hand_12_middle_finger_tip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 12,
+      "axis": "y",
+      "source_spatial_index": 124
+    },
+    {
+      "index": 275,
+      "name": "vel_right_hand_12_middle_finger_tip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 12,
+      "axis": "z",
+      "source_spatial_index": 125
+    },
+    {
+      "index": 276,
+      "name": "vel_right_hand_13_ring_finger_mcp_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 13,
+      "axis": "x",
+      "source_spatial_index": 126
+    },
+    {
+      "index": 277,
+      "name": "vel_right_hand_13_ring_finger_mcp_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 13,
+      "axis": "y",
+      "source_spatial_index": 127
+    },
+    {
+      "index": 278,
+      "name": "vel_right_hand_13_ring_finger_mcp_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 13,
+      "axis": "z",
+      "source_spatial_index": 128
+    },
+    {
+      "index": 279,
+      "name": "vel_right_hand_14_ring_finger_pip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 14,
+      "axis": "x",
+      "source_spatial_index": 129
+    },
+    {
+      "index": 280,
+      "name": "vel_right_hand_14_ring_finger_pip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 14,
+      "axis": "y",
+      "source_spatial_index": 130
+    },
+    {
+      "index": 281,
+      "name": "vel_right_hand_14_ring_finger_pip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 14,
+      "axis": "z",
+      "source_spatial_index": 131
+    },
+    {
+      "index": 282,
+      "name": "vel_right_hand_15_ring_finger_dip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 15,
+      "axis": "x",
+      "source_spatial_index": 132
+    },
+    {
+      "index": 283,
+      "name": "vel_right_hand_15_ring_finger_dip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 15,
+      "axis": "y",
+      "source_spatial_index": 133
+    },
+    {
+      "index": 284,
+      "name": "vel_right_hand_15_ring_finger_dip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 15,
+      "axis": "z",
+      "source_spatial_index": 134
+    },
+    {
+      "index": 285,
+      "name": "vel_right_hand_16_ring_finger_tip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 16,
+      "axis": "x",
+      "source_spatial_index": 135
+    },
+    {
+      "index": 286,
+      "name": "vel_right_hand_16_ring_finger_tip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 16,
+      "axis": "y",
+      "source_spatial_index": 136
+    },
+    {
+      "index": 287,
+      "name": "vel_right_hand_16_ring_finger_tip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 16,
+      "axis": "z",
+      "source_spatial_index": 137
+    },
+    {
+      "index": 288,
+      "name": "vel_right_hand_17_pinky_mcp_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 17,
+      "axis": "x",
+      "source_spatial_index": 138
+    },
+    {
+      "index": 289,
+      "name": "vel_right_hand_17_pinky_mcp_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 17,
+      "axis": "y",
+      "source_spatial_index": 139
+    },
+    {
+      "index": 290,
+      "name": "vel_right_hand_17_pinky_mcp_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 17,
+      "axis": "z",
+      "source_spatial_index": 140
+    },
+    {
+      "index": 291,
+      "name": "vel_right_hand_18_pinky_pip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 18,
+      "axis": "x",
+      "source_spatial_index": 141
+    },
+    {
+      "index": 292,
+      "name": "vel_right_hand_18_pinky_pip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 18,
+      "axis": "y",
+      "source_spatial_index": 142
+    },
+    {
+      "index": 293,
+      "name": "vel_right_hand_18_pinky_pip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 18,
+      "axis": "z",
+      "source_spatial_index": 143
+    },
+    {
+      "index": 294,
+      "name": "vel_right_hand_19_pinky_dip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 19,
+      "axis": "x",
+      "source_spatial_index": 144
+    },
+    {
+      "index": 295,
+      "name": "vel_right_hand_19_pinky_dip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 19,
+      "axis": "y",
+      "source_spatial_index": 145
+    },
+    {
+      "index": 296,
+      "name": "vel_right_hand_19_pinky_dip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 19,
+      "axis": "z",
+      "source_spatial_index": 146
+    },
+    {
+      "index": 297,
+      "name": "vel_right_hand_20_pinky_tip_x",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 20,
+      "axis": "x",
+      "source_spatial_index": 147
+    },
+    {
+      "index": 298,
+      "name": "vel_right_hand_20_pinky_tip_y",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 20,
+      "axis": "y",
+      "source_spatial_index": 148
+    },
+    {
+      "index": 299,
+      "name": "vel_right_hand_20_pinky_tip_z",
+      "feature_type": "temporal_velocity_delta",
+      "component": "right_hand",
+      "mediapipe_index": 20,
+      "axis": "z",
+      "source_spatial_index": 149
+    }
+  ]
+}

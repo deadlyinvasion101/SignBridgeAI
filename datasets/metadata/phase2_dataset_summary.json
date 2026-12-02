@@ -1,0 +1,87 @@
+{
+  "project": "SignBridge AI",
+  "milestone": "Phase 2, Step 1: ISL Alphabet & Numeral Dataset Acquisition",
+  "generated_at": "2026-11-22T21:05:00+05:30",
+  "total_manifest_entries": 1942,
+  "datasets": {
+    "ISLAN": {
+      "source_url": "https://data.mendeley.com/datasets/rc349j45m5/1",
+      "doi": "10.17632/rc349j45m5.1",
+      "license": "CC BY 4.0",
+      "role": "Primary Dataset for Alphabet (A-Z) and Numerals (0-9)",
+      "total_samples": 362,
+      "unique_samples": 362,
+      "static_images": 350,
+      "dynamic_videos": 12,
+      "signers_count": 6,
+      "signers": [
+        "Signer_1",
+        "Signer_2",
+        "Signer_3",
+        "Signer_4",
+        "Signer_5",
+        "Signer_6"
+      ],
+      "classes_covered": {
+        "alphabet_single_handed": 26,
+        "alphabet_double_handed": 26,
+        "numerals": 10,
+        "dynamic_letters": [
+          "J",
+          "Z"
+        ]
+      },
+      "splits": {
+        "train": 248,
+        "val": 62,
+        "test": 52
+      }
+    },
+    "Static_ISL_102k": {
+      "source_url": "https://data.mendeley.com/datasets/7tsw22y96w/1",
+      "doi": "10.17632/7tsw22y96w.1",
+      "license": "CC BY 4.0 (with explicit research-only restriction)",
+      "role": "Massive Static Reference Benchmark (Inspected via ZIP64 remote index)",
+      "archive_size_gb": 6.21,
+      "reported_images": 102470,
+      "classes_covered": "A-Z (26), Numerals 0-9 (10), Hindi Vowels (8)",
+      "limitation": "Dynamic signs (J, Z) represented only as static final frames; signer IDs unannotated"
+    },
+    "Multimodal_ISL_VIIT": {
+      "source_url": "https://data.mendeley.com/datasets/2tj6c7pzfk/2",
+      "doi": "10.17632/2tj6c7pzfk.2",
+      "license": "CC BY 4.0",
+      "role": "Supplementary Cross-Dataset Static Validation Benchmark",
+      "total_entries": 1580,
+      "unique_captures": 1425,
+      "padded_duplicates": 155,
+      "languages": {
+        "English": 520,
+        "Numbers": 200,
+        "Marathi": 860
+      },
+      "signers_count": 4,
+      "splits": {
+        "train": 944,
+        "val": 380,
+        "test": 256
+      }
+    }
+  },
+  "split_design": {
+    "strategy": "Signer-Independent Partitioning",
+    "islan_train_signers": [
+      "Signer_1",
+      "Signer_2",
+      "Signer_3",
+      "Signer_4"
+    ],
+    "islan_val_signer": [
+      "Signer_5"
+    ],
+    "islan_test_signer": [
+      "Signer_6"
+    ],
+    "leakage_protection": "Zero signer or capture-session overlap between train and test splits"
+  }
+}

@@ -1,0 +1,60 @@
+# =============================================================================
+# SignBridge AI — Python Dependencies
+# =============================================================================
+# Target environment:
+#   Python  : 3.12+
+#   OS      : Windows 11 (64-bit)
+#   GPU     : NVIDIA RTX 4050 (CUDA)
+#   RAM     : 16 GB
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# NOTE — PyTorch with CUDA support
+#   The line below installs the CPU-only wheel from PyPI. To install with
+#   CUDA support (required for GPU training), run instead:
+#
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+#
+#   Then install the remaining packages:
+#
+#   pip install -r requirements.txt
+#
+#   Check https://pytorch.org/get-started/locally/ for the latest CUDA index URL.
+# =============================================================================
+
+# ----- Deep Learning -----
+torch>=2.4.0
+torchvision>=0.19.0
+torchaudio>=2.4.0
+
+# ----- Computer Vision & Landmark Extraction -----
+opencv-python>=4.10.0
+mediapipe>=0.10.14
+
+# ----- Numerical & Data Handling -----
+numpy>=1.26.0
+pandas>=2.2.0
+
+# ----- Machine Learning Utilities -----
+scikit-learn>=1.5.0
+sentence-transformers>=3.0.0
+
+# ----- Visualisation -----
+matplotlib>=3.9.0
+
+# ----- Configuration -----
+PyYAML>=6.0.1
+
+# ----- Progress Bars -----
+tqdm>=4.66.0
+
+# ----- Testing -----
+pytest>=8.2.0
+
+# ----- Environment Variables -----
+python-dotenv>=1.0.0
+
+# ----- Web Application & Real-Time Streaming -----
+streamlit>=1.40.0
+streamlit-webrtc>=0.79.0

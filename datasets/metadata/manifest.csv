@@ -1,0 +1,499 @@
+file_path,sign_label,duration_sec,fps,width,height,source,signer_id,checksum,size_bytes,split,status,file,class_id,label,gloss,category,frame_count
+Adjectives/3. happy/MVI_5183.MOV,Happy,2.84,25.0,1920,1080,INCLUDE,student_signer,678adb11caa78f97,16016672,train,VALID,Adjectives/3. happy/MVI_5183.MOV,14,Happy,HAPPY,Adjectives,71
+Adjectives/3. happy/MVI_5184.MOV,Happy,2.76,25.0,1920,1080,INCLUDE,student_signer,4596ee54d7228d6d,15589656,train,VALID,Adjectives/3. happy/MVI_5184.MOV,14,Happy,HAPPY,Adjectives,69
+Adjectives/3. happy/MVI_5185.MOV,Happy,3.12,25.0,1920,1080,INCLUDE,student_signer,c7822e202c928745,17610096,train,VALID,Adjectives/3. happy/MVI_5185.MOV,14,Happy,HAPPY,Adjectives,78
+Adjectives/3. happy/MVI_5263.MOV,Happy,2.12,25.0,1920,1080,INCLUDE,student_signer,0301c3ff89a62e80,11577300,train,VALID,Adjectives/3. happy/MVI_5263.MOV,14,Happy,HAPPY,Adjectives,53
+Adjectives/3. happy/MVI_5264.MOV,Happy,2.24,25.0,1920,1080,INCLUDE,student_signer,23c654d59e7e83ca,12253500,test,VALID,Adjectives/3. happy/MVI_5264.MOV,14,Happy,HAPPY,Adjectives,56
+Adjectives/3. happy/MVI_5265.MOV,Happy,1.92,25.0,1920,1080,INCLUDE,student_signer,c19f2bde6dc8a4a8,10278352,test,VALID,Adjectives/3. happy/MVI_5265.MOV,14,Happy,HAPPY,Adjectives,48
+Adjectives/3. happy/MVI_5341.MOV,Happy,1.64,25.0,1920,1080,INCLUDE,student_signer,6b7aeac0c200cd9b,8952348,train,VALID,Adjectives/3. happy/MVI_5341.MOV,14,Happy,HAPPY,Adjectives,41
+Adjectives/3. happy/MVI_5342.MOV,Happy,2.12,25.0,1920,1080,INCLUDE,student_signer,476c644787806371,11678420,test,VALID,Adjectives/3. happy/MVI_5342.MOV,14,Happy,HAPPY,Adjectives,53
+Adjectives/3. happy/MVI_5343.MOV,Happy,2.92,25.0,1920,1080,INCLUDE,student_signer,01c6cf98b4dc7006,16145312,train,VALID,Adjectives/3. happy/MVI_5343.MOV,14,Happy,HAPPY,Adjectives,73
+Adjectives/3. happy/MVI_9295.MOV,Happy,1.92,25.0,1920,1080,INCLUDE,student_signer,226807814415e61c,10462608,train,VALID,Adjectives/3. happy/MVI_9295.MOV,14,Happy,HAPPY,Adjectives,48
+Adjectives/3. happy/MVI_9296.MOV,Happy,2.0,25.0,1920,1080,INCLUDE,student_signer,45d992d5f3904fa3,11152836,train,VALID,Adjectives/3. happy/MVI_9296.MOV,14,Happy,HAPPY,Adjectives,50
+Adjectives/3. happy/MVI_9297.MOV,Happy,1.92,25.0,1920,1080,INCLUDE,student_signer,d16cf048a0c07467,10457168,train,VALID,Adjectives/3. happy/MVI_9297.MOV,14,Happy,HAPPY,Adjectives,48
+Adjectives/3. happy/MVI_9374.MOV,Happy,1.8,25.0,1920,1080,INCLUDE,student_signer,f48bc3a72a96a0f9,9714504,train,VALID,Adjectives/3. happy/MVI_9374.MOV,14,Happy,HAPPY,Adjectives,45
+Adjectives/3. happy/MVI_9375.MOV,Happy,1.64,25.0,1920,1080,INCLUDE,student_signer,941cceb7bce6e4ad,8779884,val,VALID,Adjectives/3. happy/MVI_9375.MOV,14,Happy,HAPPY,Adjectives,41
+Adjectives/3. happy/MVI_9376.MOV,Happy,1.44,25.0,1920,1080,INCLUDE,student_signer,d33882ceb153b3a5,7552304,train,VALID,Adjectives/3. happy/MVI_9376.MOV,14,Happy,HAPPY,Adjectives,36
+Adjectives/3. happy/MVI_9454.MOV,Happy,1.76,25.0,1920,1080,INCLUDE,student_signer,38070369974fe6ec,9549268,train,VALID,Adjectives/3. happy/MVI_9454.MOV,14,Happy,HAPPY,Adjectives,44
+Adjectives/3. happy/MVI_9455.MOV,Happy,2.04,25.0,1920,1080,INCLUDE,student_signer,3d7bb867b497701e,11264112,train,VALID,Adjectives/3. happy/MVI_9455.MOV,14,Happy,HAPPY,Adjectives,51
+Adjectives/3. happy/MVI_9456.MOV,Happy,1.72,25.0,1920,1080,INCLUDE,student_signer,d462beb59c84c851,9356140,val,VALID,Adjectives/3. happy/MVI_9456.MOV,14,Happy,HAPPY,Adjectives,43
+Adjectives/3. happy/MVI_9540.MOV,Happy,2.0,25.0,1920,1080,INCLUDE,student_signer,76dc98f87d6e12f2,11215996,train,VALID,Adjectives/3. happy/MVI_9540.MOV,14,Happy,HAPPY,Adjectives,50
+Adjectives/3. happy/MVI_9541.MOV,Happy,2.28,25.0,1920,1080,INCLUDE,student_signer,3b6d96edbe1189cc,12612788,train,VALID,Adjectives/3. happy/MVI_9541.MOV,14,Happy,HAPPY,Adjectives,57
+Adjectives/3. happy/MVI_9542.MOV,Happy,2.32,25.0,1920,1080,INCLUDE,student_signer,6191eaa4b7a69b09,12873880,test,VALID,Adjectives/3. happy/MVI_9542.MOV,14,Happy,HAPPY,Adjectives,58
+Adjectives/87. hot/MVI_5136.MOV,Hot,2.84,25.0,1920,1080,INCLUDE,student_signer,c509b5a532032ef2,15600320,test,VALID,Adjectives/87. hot/MVI_5136.MOV,17,Hot,HOT,Adjectives,71
+Adjectives/87. hot/MVI_5137.MOV,Hot,2.24,25.0,1920,1080,INCLUDE,student_signer,393132d4a5f730dc,12237212,train,VALID,Adjectives/87. hot/MVI_5137.MOV,17,Hot,HOT,Adjectives,56
+Adjectives/87. hot/MVI_5138.MOV,Hot,1.96,25.0,1920,1080,INCLUDE,student_signer,f344ef962a0a6e8c,10810080,train,VALID,Adjectives/87. hot/MVI_5138.MOV,17,Hot,HOT,Adjectives,49
+Adjectives/87. hot/MVI_5216.MOV,Hot,2.28,25.0,1920,1080,INCLUDE,student_signer,f72c308f3cb16df6,12139164,train,VALID,Adjectives/87. hot/MVI_5216.MOV,17,Hot,HOT,Adjectives,57
+Adjectives/87. hot/MVI_5217.MOV,Hot,2.64,25.0,1920,1080,INCLUDE,student_signer,bb4c36d13fed5957,14223312,train,VALID,Adjectives/87. hot/MVI_5217.MOV,17,Hot,HOT,Adjectives,66
+Adjectives/87. hot/MVI_5218.MOV,Hot,2.64,25.0,1920,1080,INCLUDE,student_signer,c50c55152d71a10e,14245872,val,VALID,Adjectives/87. hot/MVI_5218.MOV,17,Hot,HOT,Adjectives,66
+Adjectives/87. hot/MVI_5295.MOV,Hot,2.24,25.0,1920,1080,INCLUDE,student_signer,cb7430667198c3a0,12302924,train,VALID,Adjectives/87. hot/MVI_5295.MOV,17,Hot,HOT,Adjectives,56
+Adjectives/87. hot/MVI_5296.MOV,Hot,2.24,25.0,1920,1080,INCLUDE,student_signer,6d65f2b32d306da0,12270304,train,VALID,Adjectives/87. hot/MVI_5296.MOV,17,Hot,HOT,Adjectives,56
+Adjectives/87. hot/MVI_5297.MOV,Hot,2.2,25.0,1920,1080,INCLUDE,student_signer,6c7bb88150642b67,11985748,train,VALID,Adjectives/87. hot/MVI_5297.MOV,17,Hot,HOT,Adjectives,55
+Adjectives/87. hot/MVI_9247.MOV,Hot,2.2,25.0,1920,1080,INCLUDE,student_signer,2f48c3d31088ee43,11745508,train,VALID,Adjectives/87. hot/MVI_9247.MOV,17,Hot,HOT,Adjectives,55
+Adjectives/87. hot/MVI_9248.MOV,Hot,1.92,25.0,1920,1080,INCLUDE,student_signer,01a4dda7b6f39c8a,10109936,test,VALID,Adjectives/87. hot/MVI_9248.MOV,17,Hot,HOT,Adjectives,48
+Adjectives/87. hot/MVI_9249.MOV,Hot,1.92,25.0,1920,1080,INCLUDE,student_signer,24e78fab3c7c9b52,10181808,train,VALID,Adjectives/87. hot/MVI_9249.MOV,17,Hot,HOT,Adjectives,48
+Adjectives/87. hot/MVI_9328.MOV,Hot,2.08,25.0,1920,1080,INCLUDE,student_signer,d731cbc49ed97a2c,11225896,train,VALID,Adjectives/87. hot/MVI_9328.MOV,17,Hot,HOT,Adjectives,52
+Adjectives/87. hot/MVI_9329.MOV,Hot,2.12,25.0,1920,1080,INCLUDE,student_signer,1b5ee223ab32732a,11468164,train,VALID,Adjectives/87. hot/MVI_9329.MOV,17,Hot,HOT,Adjectives,53
+Adjectives/87. hot/MVI_9330.MOV,Hot,2.0,25.0,1920,1080,INCLUDE,student_signer,08bffad3ada54bb8,10791704,test,VALID,Adjectives/87. hot/MVI_9330.MOV,17,Hot,HOT,Adjectives,50
+Adjectives/87. hot/MVI_9408.MOV,Hot,2.52,25.0,1920,1080,INCLUDE,student_signer,c1a68ce6bdaf5fe7,13897348,val,VALID,Adjectives/87. hot/MVI_9408.MOV,17,Hot,HOT,Adjectives,63
+Adjectives/87. hot/MVI_9409.MOV,Hot,2.64,25.0,1920,1080,INCLUDE,student_signer,1cc64f9f947184fb,14591444,train,VALID,Adjectives/87. hot/MVI_9409.MOV,17,Hot,HOT,Adjectives,66
+Adjectives/87. hot/MVI_9410.MOV,Hot,2.24,25.0,1920,1080,INCLUDE,student_signer,9cac8ee2e5bd97f4,12409156,train,VALID,Adjectives/87. hot/MVI_9410.MOV,17,Hot,HOT,Adjectives,56
+Adjectives/87. hot/MVI_9487.MOV,Hot,2.52,25.0,1920,1080,INCLUDE,student_signer,e13a3c41a88a44b0,14024952,test,VALID,Adjectives/87. hot/MVI_9487.MOV,17,Hot,HOT,Adjectives,63
+Adjectives/87. hot/MVI_9488.MOV,Hot,2.6,25.0,1920,1080,INCLUDE,student_signer,70a9cfce917a0e96,14430032,train,VALID,Adjectives/87. hot/MVI_9488.MOV,17,Hot,HOT,Adjectives,65
+Adjectives/87. hot/MVI_9489.MOV,Hot,2.48,25.0,1920,1080,INCLUDE,student_signer,30fa1fd12a21e750,13790348,train,VALID,Adjectives/87. hot/MVI_9489.MOV,17,Hot,HOT,Adjectives,62
+Adjectives/88. cold/MVI_5139.MOV,Cold,2.24,25.0,1920,1080,INCLUDE,student_signer,b1ae03dc90ae444c,12390628,val,VALID,Adjectives/88. cold/MVI_5139.MOV,18,Cold,COLD,Adjectives,56
+Adjectives/88. cold/MVI_5140.MOV,Cold,2.84,25.0,1920,1080,INCLUDE,student_signer,18b21920ff887b2a,15854704,train,VALID,Adjectives/88. cold/MVI_5140.MOV,18,Cold,COLD,Adjectives,71
+Adjectives/88. cold/MVI_5219.MOV,Cold,2.24,25.0,1920,1080,INCLUDE,student_signer,e589511be53255a3,11933640,test,VALID,Adjectives/88. cold/MVI_5219.MOV,18,Cold,COLD,Adjectives,56
+Adjectives/88. cold/MVI_5220.MOV,Cold,2.08,25.0,1920,1080,INCLUDE,student_signer,d6a9bdc15663183e,11110756,train,VALID,Adjectives/88. cold/MVI_5220.MOV,18,Cold,COLD,Adjectives,52
+Adjectives/88. cold/MVI_5221.MOV,Cold,2.2,25.0,1920,1080,INCLUDE,student_signer,5534b99e0c6f2b67,11891680,train,VALID,Adjectives/88. cold/MVI_5221.MOV,18,Cold,COLD,Adjectives,55
+Adjectives/88. cold/MVI_5298.MOV,Cold,2.08,25.0,1920,1080,INCLUDE,student_signer,6c239c6eba1709d0,11373828,train,VALID,Adjectives/88. cold/MVI_5298.MOV,18,Cold,COLD,Adjectives,52
+Adjectives/88. cold/MVI_5299.MOV,Cold,2.28,25.0,1920,1080,INCLUDE,student_signer,c7383853f1faa64b,12461896,train,VALID,Adjectives/88. cold/MVI_5299.MOV,18,Cold,COLD,Adjectives,57
+Adjectives/88. cold/MVI_5300.MOV,Cold,2.16,25.0,1920,1080,INCLUDE,student_signer,5598849ab793416d,11757092,train,VALID,Adjectives/88. cold/MVI_5300.MOV,18,Cold,COLD,Adjectives,54
+Adjectives/88. cold/MVI_9250.MOV,Cold,1.92,25.0,1920,1080,INCLUDE,student_signer,e6fa4e898fe43de6,10230896,train,VALID,Adjectives/88. cold/MVI_9250.MOV,18,Cold,COLD,Adjectives,48
+Adjectives/88. cold/MVI_9251.MOV,Cold,1.92,25.0,1920,1080,INCLUDE,student_signer,0ba3faad59cb2e07,10247600,train,VALID,Adjectives/88. cold/MVI_9251.MOV,18,Cold,COLD,Adjectives,48
+Adjectives/88. cold/MVI_9252.MOV,Cold,1.96,25.0,1920,1080,INCLUDE,student_signer,8db3ed8b3b0ceb2a,10570392,test,VALID,Adjectives/88. cold/MVI_9252.MOV,18,Cold,COLD,Adjectives,49
+Adjectives/88. cold/MVI_9331.MOV,Cold,1.88,25.0,1920,1080,INCLUDE,student_signer,9a98bcac8812dd65,10151780,train,VALID,Adjectives/88. cold/MVI_9331.MOV,18,Cold,COLD,Adjectives,47
+Adjectives/88. cold/MVI_9332.MOV,Cold,1.96,25.0,1920,1080,INCLUDE,student_signer,9d4e6b019785c1aa,10598712,train,VALID,Adjectives/88. cold/MVI_9332.MOV,18,Cold,COLD,Adjectives,49
+Adjectives/88. cold/MVI_9333.MOV,Cold,2.04,25.0,1920,1080,INCLUDE,student_signer,7b4c510f712b4a42,11074032,train,VALID,Adjectives/88. cold/MVI_9333.MOV,18,Cold,COLD,Adjectives,51
+Adjectives/88. cold/MVI_9411.MOV,Cold,2.16,25.0,1920,1080,INCLUDE,student_signer,3b0a57c6a28e39a6,12146016,train,VALID,Adjectives/88. cold/MVI_9411.MOV,18,Cold,COLD,Adjectives,54
+Adjectives/88. cold/MVI_9412.MOV,Cold,2.12,25.0,1920,1080,INCLUDE,student_signer,9461610851465a4d,11764824,test,VALID,Adjectives/88. cold/MVI_9412.MOV,18,Cold,COLD,Adjectives,53
+Adjectives/88. cold/MVI_9413.MOV,Cold,2.24,25.0,1920,1080,INCLUDE,student_signer,68089385da5073cd,12376876,test,VALID,Adjectives/88. cold/MVI_9413.MOV,18,Cold,COLD,Adjectives,56
+Adjectives/88. cold/MVI_9490.MOV,Cold,2.72,25.0,1920,1080,INCLUDE,student_signer,57596bd9410709fc,15298648,train,VALID,Adjectives/88. cold/MVI_9490.MOV,18,Cold,COLD,Adjectives,68
+Adjectives/88. cold/MVI_9491.MOV,Cold,2.6,25.0,1920,1080,INCLUDE,student_signer,f2b81939a9a3c580,14578084,train,VALID,Adjectives/88. cold/MVI_9491.MOV,18,Cold,COLD,Adjectives,65
+Adjectives/88. cold/MVI_9492.MOV,Cold,2.92,25.0,1920,1080,INCLUDE,student_signer,5170dfc01625957f,16437568,train,VALID,Adjectives/88. cold/MVI_9492.MOV,18,Cold,COLD,Adjectives,73
+Adjectives/94. good/MVI_5158.MOV,Good,2.92,25.0,1920,1080,INCLUDE,student_signer,14f5218f394021fc,16467128,train,VALID,Adjectives/94. good/MVI_5158.MOV,15,Good,GOOD,Adjectives,73
+Adjectives/94. good/MVI_5159.MOV,Good,2.52,25.0,1920,1080,INCLUDE,student_signer,698cd9e1e609348b,14122932,train,VALID,Adjectives/94. good/MVI_5159.MOV,15,Good,GOOD,Adjectives,63
+Adjectives/94. good/MVI_5160.MOV,Good,2.48,25.0,1920,1080,INCLUDE,student_signer,48e9bb7fd6fe63f1,13859656,train,VALID,Adjectives/94. good/MVI_5160.MOV,15,Good,GOOD,Adjectives,62
+Adjectives/94. good/MVI_5238.MOV,Good,1.96,25.0,1920,1080,INCLUDE,student_signer,52937a1a4637a981,10507940,train,VALID,Adjectives/94. good/MVI_5238.MOV,15,Good,GOOD,Adjectives,49
+Adjectives/94. good/MVI_5239.MOV,Good,2.24,25.0,1920,1080,INCLUDE,student_signer,441cf250c29f6068,12036056,test,VALID,Adjectives/94. good/MVI_5239.MOV,15,Good,GOOD,Adjectives,56
+Adjectives/94. good/MVI_5240.MOV,Good,2.6,25.0,1920,1080,INCLUDE,student_signer,8547f72814880817,14353620,val,VALID,Adjectives/94. good/MVI_5240.MOV,15,Good,GOOD,Adjectives,65
+Adjectives/94. good/MVI_5316.MOV,Good,1.84,25.0,1920,1080,INCLUDE,student_signer,4b18a92474ee7cfe,9976860,train,VALID,Adjectives/94. good/MVI_5316.MOV,15,Good,GOOD,Adjectives,46
+Adjectives/94. good/MVI_5317.MOV,Good,1.96,25.0,1920,1080,INCLUDE,student_signer,bb5a5f4e083434dc,10616772,train,VALID,Adjectives/94. good/MVI_5317.MOV,15,Good,GOOD,Adjectives,49
+Adjectives/94. good/MVI_5318.MOV,Good,1.76,25.0,1920,1080,INCLUDE,student_signer,f7a6d69947006641,9549556,train,VALID,Adjectives/94. good/MVI_5318.MOV,15,Good,GOOD,Adjectives,44
+Adjectives/94. good/MVI_9268.MOV,Good,1.84,25.0,1920,1080,INCLUDE,student_signer,ecab583d087c071a,10209536,train,VALID,Adjectives/94. good/MVI_9268.MOV,15,Good,GOOD,Adjectives,46
+Adjectives/94. good/MVI_9269.MOV,Good,1.92,25.0,1920,1080,INCLUDE,student_signer,510d0c0579bcc6b9,10641712,train,VALID,Adjectives/94. good/MVI_9269.MOV,15,Good,GOOD,Adjectives,48
+Adjectives/94. good/MVI_9270.MOV,Good,1.84,25.0,1920,1080,INCLUDE,student_signer,eb39fda16d5b4dc2,10219348,test,VALID,Adjectives/94. good/MVI_9270.MOV,15,Good,GOOD,Adjectives,46
+Adjectives/94. good/MVI_9349.MOV,Good,1.64,25.0,1920,1080,INCLUDE,student_signer,4f3cc802f30425f4,8843740,train,VALID,Adjectives/94. good/MVI_9349.MOV,15,Good,GOOD,Adjectives,41
+Adjectives/94. good/MVI_9350.MOV,Good,1.8,25.0,1920,1080,INCLUDE,student_signer,b572cf3c8d20179e,9657984,train,VALID,Adjectives/94. good/MVI_9350.MOV,15,Good,GOOD,Adjectives,45
+Adjectives/94. good/MVI_9351.MOV,Good,2.0,25.0,1920,1080,INCLUDE,student_signer,c9a1789c70067815,10769344,train,VALID,Adjectives/94. good/MVI_9351.MOV,15,Good,GOOD,Adjectives,50
+Adjectives/94. good/MVI_9430.MOV,Good,2.68,25.0,1920,1080,INCLUDE,student_signer,87ffae85a222e647,15230296,val,VALID,Adjectives/94. good/MVI_9430.MOV,15,Good,GOOD,Adjectives,67
+Adjectives/94. good/MVI_9431.MOV,Good,2.36,25.0,1920,1080,INCLUDE,student_signer,c3b8cc163df86cb2,13176100,train,VALID,Adjectives/94. good/MVI_9431.MOV,15,Good,GOOD,Adjectives,59
+Adjectives/94. good/MVI_9432.MOV,Good,2.36,25.0,1920,1080,INCLUDE,student_signer,d7da6c02162938e1,13314604,test,VALID,Adjectives/94. good/MVI_9432.MOV,15,Good,GOOD,Adjectives,59
+Adjectives/94. good/MVI_9510.MOV,Good,2.48,25.0,1920,1080,INCLUDE,student_signer,963df045d4438122,13851764,test,VALID,Adjectives/94. good/MVI_9510.MOV,15,Good,GOOD,Adjectives,62
+Adjectives/94. good/MVI_9511.MOV,Good,2.24,25.0,1920,1080,INCLUDE,student_signer,3439000c44e2053a,12430532,train,VALID,Adjectives/94. good/MVI_9511.MOV,15,Good,GOOD,Adjectives,56
+Adjectives/94. good/MVI_9512.MOV,Good,2.0,25.0,1920,1080,INCLUDE,student_signer,453f5f3192726860,11127660,train,VALID,Adjectives/94. good/MVI_9512.MOV,15,Good,GOOD,Adjectives,50
+Adjectives/95. bad/MVI_5161.MOV,Bad,2.36,25.0,1920,1080,INCLUDE,student_signer,80cbcb3b5c0e120f,13090760,train,VALID,Adjectives/95. bad/MVI_5161.MOV,16,Bad,BAD,Adjectives,59
+Adjectives/95. bad/MVI_5162.MOV,Bad,2.2,25.0,1920,1080,INCLUDE,student_signer,1fd90f96f1616e0a,12190912,train,VALID,Adjectives/95. bad/MVI_5162.MOV,16,Bad,BAD,Adjectives,55
+Adjectives/95. bad/MVI_5163.MOV,Bad,2.6,25.0,1920,1080,INCLUDE,student_signer,e976090878bfa72c,14627736,train,VALID,Adjectives/95. bad/MVI_5163.MOV,16,Bad,BAD,Adjectives,65
+Adjectives/95. bad/MVI_5241.MOV,Bad,2.04,25.0,1920,1080,INCLUDE,student_signer,e2dc22df7f5153f0,11091948,train,VALID,Adjectives/95. bad/MVI_5241.MOV,16,Bad,BAD,Adjectives,51
+Adjectives/95. bad/MVI_5242.MOV,Bad,2.16,25.0,1920,1080,INCLUDE,student_signer,a096d2b48d403112,11727540,train,VALID,Adjectives/95. bad/MVI_5242.MOV,16,Bad,BAD,Adjectives,54
+Adjectives/95. bad/MVI_5243.MOV,Bad,1.92,25.0,1920,1080,INCLUDE,student_signer,7f13e7835bdb0a2a,10199760,train,VALID,Adjectives/95. bad/MVI_5243.MOV,16,Bad,BAD,Adjectives,48
+Adjectives/95. bad/MVI_5319.MOV,Bad,2.04,25.0,1920,1080,INCLUDE,student_signer,88b8834c0679d4f4,11023784,train,VALID,Adjectives/95. bad/MVI_5319.MOV,16,Bad,BAD,Adjectives,51
+Adjectives/95. bad/MVI_5320.MOV,Bad,2.0,25.0,1920,1080,INCLUDE,student_signer,9fa39011a98aae8c,10835304,val,VALID,Adjectives/95. bad/MVI_5320.MOV,16,Bad,BAD,Adjectives,50
+Adjectives/95. bad/MVI_5321.MOV,Bad,2.28,25.0,1920,1080,INCLUDE,student_signer,ca92f9e42fbd3a95,12504824,train,VALID,Adjectives/95. bad/MVI_5321.MOV,16,Bad,BAD,Adjectives,57
+Adjectives/95. bad/MVI_9271.MOV,Bad,1.76,25.0,1920,1080,INCLUDE,student_signer,0a022c054fc43a51,9699076,train,VALID,Adjectives/95. bad/MVI_9271.MOV,16,Bad,BAD,Adjectives,44
+Adjectives/95. bad/MVI_9272.MOV,Bad,1.84,25.0,1920,1080,INCLUDE,student_signer,00dc244c9f094a32,10130160,test,VALID,Adjectives/95. bad/MVI_9272.MOV,16,Bad,BAD,Adjectives,46
+Adjectives/95. bad/MVI_9273.MOV,Bad,1.76,25.0,1920,1080,INCLUDE,student_signer,fb113ffb25a41daa,9705328,train,VALID,Adjectives/95. bad/MVI_9273.MOV,16,Bad,BAD,Adjectives,44
+Adjectives/95. bad/MVI_9352.MOV,Bad,1.72,25.0,1920,1080,INCLUDE,student_signer,56868595f78806da,9159316,test,VALID,Adjectives/95. bad/MVI_9352.MOV,16,Bad,BAD,Adjectives,43
+Adjectives/95. bad/MVI_9353.MOV,Bad,1.84,25.0,1920,1080,INCLUDE,student_signer,cfd1123727f2c99d,9823932,test,VALID,Adjectives/95. bad/MVI_9353.MOV,16,Bad,BAD,Adjectives,46
+Adjectives/95. bad/MVI_9354.MOV,Bad,1.6,25.0,1920,1080,INCLUDE,student_signer,481382347b91fd4e,8611620,train,VALID,Adjectives/95. bad/MVI_9354.MOV,16,Bad,BAD,Adjectives,40
+Adjectives/95. bad/MVI_9433.MOV,Bad,1.84,25.0,1920,1080,INCLUDE,student_signer,5ab0d572812d274f,10052868,test,VALID,Adjectives/95. bad/MVI_9433.MOV,16,Bad,BAD,Adjectives,46
+Adjectives/95. bad/MVI_9434.MOV,Bad,1.88,25.0,1920,1080,INCLUDE,student_signer,bac0ce994ee85e3e,10369296,train,VALID,Adjectives/95. bad/MVI_9434.MOV,16,Bad,BAD,Adjectives,47
+Adjectives/95. bad/MVI_9435.MOV,Bad,1.84,25.0,1920,1080,INCLUDE,student_signer,11c964c52b7312b6,10151040,train,VALID,Adjectives/95. bad/MVI_9435.MOV,16,Bad,BAD,Adjectives,46
+Adjectives/95. bad/MVI_9513.MOV,Bad,2.48,25.0,1920,1080,INCLUDE,student_signer,3e5032096ce2a776,13954904,train,VALID,Adjectives/95. bad/MVI_9513.MOV,16,Bad,BAD,Adjectives,62
+Adjectives/95. bad/MVI_9514.MOV,Bad,2.36,25.0,1920,1080,INCLUDE,student_signer,fa91b22440b9c861,13200168,val,VALID,Adjectives/95. bad/MVI_9514.MOV,16,Bad,BAD,Adjectives,59
+Adjectives/95. bad/MVI_9516.MOV,Bad,2.32,25.0,1920,1080,INCLUDE,student_signer,8f08753eb096f6a5,12856576,train,VALID,Adjectives/95. bad/MVI_9516.MOV,16,Bad,BAD,Adjectives,58
+Greetings/48. Hello/MVI_0029.MOV,Hello,2.52,25.0,1920,1080,INCLUDE,student_signer,b6d1fbd5393391d0,13712892,test,VALID,Greetings/48. Hello/MVI_0029.MOV,0,Hello,HELLO,Greetings,63
+Greetings/48. Hello/MVI_0030.MOV,Hello,2.96,25.0,1920,1080,INCLUDE,student_signer,bc46bb181bf786e4,16163032,train,VALID,Greetings/48. Hello/MVI_0030.MOV,0,Hello,HELLO,Greetings,74
+Greetings/48. Hello/MVI_0031.MOV,Hello,2.6,25.0,1920,1080,INCLUDE,student_signer,49b3f5ac51ac1392,14024412,train,VALID,Greetings/48. Hello/MVI_0031.MOV,0,Hello,HELLO,Greetings,65
+Greetings/48. Hello/MVI_0032.MOV,Hello,2.44,25.0,1920,1080,INCLUDE,student_signer,f6420f026189fa16,13252996,train,VALID,Greetings/48. Hello/MVI_0032.MOV,0,Hello,HELLO,Greetings,61
+Greetings/48. Hello/MVI_0037.MOV,Hello,1.96,25.0,1920,1080,INCLUDE,student_signer,dfa2fe8177bf553a,11087200,train,VALID,Greetings/48. Hello/MVI_0037.MOV,0,Hello,HELLO,Greetings,49
+Greetings/48. Hello/MVI_0038.MOV,Hello,2.24,25.0,1920,1080,INCLUDE,student_signer,56fdf56cfff57ae6,12696984,train,VALID,Greetings/48. Hello/MVI_0038.MOV,0,Hello,HELLO,Greetings,56
+Greetings/48. Hello/MVI_0039.MOV,Hello,2.08,25.0,1920,1080,INCLUDE,student_signer,a5048b3be50a5064,11769880,val,VALID,Greetings/48. Hello/MVI_0039.MOV,0,Hello,HELLO,Greetings,52
+Greetings/48. Hello/MVI_0089.MOV,Hello,2.72,25.0,1920,1080,INCLUDE,student_signer,8077ec57b89ed68b,15163632,train,VALID,Greetings/48. Hello/MVI_0089.MOV,0,Hello,HELLO,Greetings,68
+Greetings/48. Hello/MVI_0090.MOV,Hello,2.76,25.0,1920,1080,INCLUDE,student_signer,8c8616d73a9ecd59,15525968,train,VALID,Greetings/48. Hello/MVI_0090.MOV,0,Hello,HELLO,Greetings,69
+Greetings/48. Hello/MVI_0091.MOV,Hello,3.2,25.0,1920,1080,INCLUDE,student_signer,eace5df5a885eb1c,17840700,train,VALID,Greetings/48. Hello/MVI_0091.MOV,0,Hello,HELLO,Greetings,80
+Greetings/48. Hello/MVI_9914.MOV,Hello,2.12,25.0,1920,1080,INCLUDE,student_signer,82e7645db64fd83e,11887660,test,VALID,Greetings/48. Hello/MVI_9914.MOV,0,Hello,HELLO,Greetings,53
+Greetings/48. Hello/MVI_9915.MOV,Hello,2.08,25.0,1920,1080,INCLUDE,student_signer,d02857da8cc97c77,11495296,train,VALID,Greetings/48. Hello/MVI_9915.MOV,0,Hello,HELLO,Greetings,52
+Greetings/48. Hello/MVI_9916.MOV,Hello,2.0,25.0,1920,1080,INCLUDE,student_signer,585d58e12d474abe,11123560,train,VALID,Greetings/48. Hello/MVI_9916.MOV,0,Hello,HELLO,Greetings,50
+Greetings/48. Hello/MVI_9917.MOV,Hello,1.96,25.0,1920,1080,INCLUDE,student_signer,4f294dca7f2f0980,10892712,train,VALID,Greetings/48. Hello/MVI_9917.MOV,0,Hello,HELLO,Greetings,49
+Greetings/48. Hello/MVI_9954.MOV,Hello,2.76,25.0,1920,1080,INCLUDE,student_signer,17516cbc64878022,15017704,train,VALID,Greetings/48. Hello/MVI_9954.MOV,0,Hello,HELLO,Greetings,69
+Greetings/48. Hello/MVI_9955.MOV,Hello,3.36,25.0,1920,1080,INCLUDE,student_signer,35d38222270c807c,18231040,train,VALID,Greetings/48. Hello/MVI_9955.MOV,0,Hello,HELLO,Greetings,84
+Greetings/48. Hello/MVI_9956.MOV,Hello,3.04,25.0,1920,1080,INCLUDE,student_signer,8b6c114a776098a0,16523716,test,VALID,Greetings/48. Hello/MVI_9956.MOV,0,Hello,HELLO,Greetings,76
+Greetings/48. Hello/MVI_9957.MOV,Hello,3.16,25.0,1920,1080,INCLUDE,student_signer,4722cddf8ba5b15e,17157044,train,VALID,Greetings/48. Hello/MVI_9957.MOV,0,Hello,HELLO,Greetings,79
+Greetings/48. Hello/MVI_9982.MOV,Hello,2.04,25.0,1920,1080,INCLUDE,student_signer,9d33b024fa3c593c,11152784,train,VALID,Greetings/48. Hello/MVI_9982.MOV,0,Hello,HELLO,Greetings,51
+Greetings/48. Hello/MVI_9983.MOV,Hello,2.12,25.0,1920,1080,INCLUDE,student_signer,3835bc16451714f3,11626756,test,VALID,Greetings/48. Hello/MVI_9983.MOV,0,Hello,HELLO,Greetings,53
+Greetings/48. Hello/MVI_9984.MOV,Hello,1.88,25.0,1920,1080,INCLUDE,student_signer,628a3426736b910b,10178964,val,VALID,Greetings/48. Hello/MVI_9984.MOV,0,Hello,HELLO,Greetings,47
+Greetings/49. How are you/MVI_0033.MOV,How are you,3.24,25.0,1920,1080,INCLUDE,student_signer,7c4c4b6103c29dab,17783072,test,VALID,Greetings/49. How are you/MVI_0033.MOV,2,How are you,HOW-ARE-YOU,Greetings,81
+Greetings/49. How are you/MVI_0034.MOV,How are you,3.68,25.0,1920,1080,INCLUDE,student_signer,3751a289eed6613e,20164592,train,VALID,Greetings/49. How are you/MVI_0034.MOV,2,How are you,HOW-ARE-YOU,Greetings,92
+Greetings/49. How are you/MVI_0035.MOV,How are you,3.84,25.0,1920,1080,INCLUDE,student_signer,f0b87a96549b28be,21226160,train,VALID,Greetings/49. How are you/MVI_0035.MOV,2,How are you,HOW-ARE-YOU,Greetings,96
+Greetings/49. How are you/MVI_0036.MOV,How are you,3.8,25.0,1920,1080,INCLUDE,student_signer,1990f97d01a38f18,21012572,train,VALID,Greetings/49. How are you/MVI_0036.MOV,2,How are you,HOW-ARE-YOU,Greetings,95
+Greetings/49. How are you/MVI_0040.MOV,How are you,2.4,25.0,1920,1080,INCLUDE,student_signer,3c08ccafb2437b10,13717040,train,VALID,Greetings/49. How are you/MVI_0040.MOV,2,How are you,HOW-ARE-YOU,Greetings,60
+Greetings/49. How are you/MVI_0041.MOV,How are you,2.84,25.0,1920,1080,INCLUDE,student_signer,d395bbf3e0e58326,16075112,test,VALID,Greetings/49. How are you/MVI_0041.MOV,2,How are you,HOW-ARE-YOU,Greetings,71
+Greetings/49. How are you/MVI_0042.MOV,How are you,2.64,25.0,1920,1080,INCLUDE,student_signer,33d46ce044ad17c1,14966400,train,VALID,Greetings/49. How are you/MVI_0042.MOV,2,How are you,HOW-ARE-YOU,Greetings,66
+Greetings/49. How are you/MVI_0092.MOV,How are you,3.32,25.0,1920,1080,INCLUDE,student_signer,0d2a617a810c6447,18421760,train,VALID,Greetings/49. How are you/MVI_0092.MOV,2,How are you,HOW-ARE-YOU,Greetings,83
+Greetings/49. How are you/MVI_0093.MOV,How are you,4.0,25.0,1920,1080,INCLUDE,student_signer,15d79a89330b1571,22458744,train,VALID,Greetings/49. How are you/MVI_0093.MOV,2,How are you,HOW-ARE-YOU,Greetings,100
+Greetings/49. How are you/MVI_0094.MOV,How are you,3.8,25.0,1920,1080,INCLUDE,student_signer,4224299c47863d73,21208116,train,VALID,Greetings/49. How are you/MVI_0094.MOV,2,How are you,HOW-ARE-YOU,Greetings,95
+Greetings/49. How are you/MVI_9918.MOV,How are you,2.72,25.0,1920,1080,INCLUDE,student_signer,0eeec8ef31c0c73b,14978068,train,VALID,Greetings/49. How are you/MVI_9918.MOV,2,How are you,HOW-ARE-YOU,Greetings,68
+Greetings/49. How are you/MVI_9919.MOV,How are you,2.84,25.0,1920,1080,INCLUDE,student_signer,a5c02dad1563c72f,15872056,train,VALID,Greetings/49. How are you/MVI_9919.MOV,2,How are you,HOW-ARE-YOU,Greetings,71
+Greetings/49. How are you/MVI_9920.MOV,How are you,2.8,25.0,1920,1080,INCLUDE,student_signer,7e0db88460ea131a,15604660,test,VALID,Greetings/49. How are you/MVI_9920.MOV,2,How are you,HOW-ARE-YOU,Greetings,70
+Greetings/49. How are you/MVI_9921.MOV,How are you,2.6,25.0,1920,1080,INCLUDE,student_signer,9fda42b6bb064054,14496220,train,VALID,Greetings/49. How are you/MVI_9921.MOV,2,How are you,HOW-ARE-YOU,Greetings,65
+Greetings/49. How are you/MVI_9959.MOV,How are you,3.56,25.0,1920,1080,INCLUDE,student_signer,de8c61e1785c9234,19364088,test,VALID,Greetings/49. How are you/MVI_9959.MOV,2,How are you,HOW-ARE-YOU,Greetings,89
+Greetings/49. How are you/MVI_9960.MOV,How are you,3.44,25.0,1920,1080,INCLUDE,student_signer,116674ab4b5a8a8c,18821164,train,VALID,Greetings/49. How are you/MVI_9960.MOV,2,How are you,HOW-ARE-YOU,Greetings,86
+Greetings/49. How are you/MVI_9961.MOV,How are you,3.68,25.0,1920,1080,INCLUDE,student_signer,32a518c790c5b598,20039748,train,VALID,Greetings/49. How are you/MVI_9961.MOV,2,How are you,HOW-ARE-YOU,Greetings,92
+Greetings/49. How are you/MVI_9962.MOV,How are you,3.76,25.0,1920,1080,INCLUDE,student_signer,4ef170e6a01b3e74,20408596,val,VALID,Greetings/49. How are you/MVI_9962.MOV,2,How are you,HOW-ARE-YOU,Greetings,94
+Greetings/49. How are you/MVI_9985.MOV,How are you,2.68,25.0,1920,1080,INCLUDE,student_signer,7f9b3a54499f114f,14960424,train,VALID,Greetings/49. How are you/MVI_9985.MOV,2,How are you,HOW-ARE-YOU,Greetings,67
+Greetings/49. How are you/MVI_9986.MOV,How are you,2.68,25.0,1920,1080,INCLUDE,student_signer,01ef4b4ad6023056,15023992,train,VALID,Greetings/49. How are you/MVI_9986.MOV,2,How are you,HOW-ARE-YOU,Greetings,67
+Greetings/49. How are you/MVI_9987.MOV,How are you,2.72,25.0,1920,1080,INCLUDE,student_signer,92601304cd4689ed,15084316,val,VALID,Greetings/49. How are you/MVI_9987.MOV,2,How are you,HOW-ARE-YOU,Greetings,68
+Greetings/50. Alright/MVI_0037.MOV,Alright,2.92,25.0,1920,1080,INCLUDE,student_signer,d096384b0757a9a3,16096940,train,VALID,Greetings/50. Alright/MVI_0037.MOV,3,Alright,ALRIGHT,Greetings,73
+Greetings/50. Alright/MVI_0038.MOV,Alright,3.36,25.0,1920,1080,INCLUDE,student_signer,9bf05fffdec9de77,18489448,train,VALID,Greetings/50. Alright/MVI_0038.MOV,3,Alright,ALRIGHT,Greetings,84
+Greetings/50. Alright/MVI_0039.MOV,Alright,3.16,25.0,1920,1080,INCLUDE,student_signer,d3ea1a9505c2e5c2,17655976,val,VALID,Greetings/50. Alright/MVI_0039.MOV,3,Alright,ALRIGHT,Greetings,79
+Greetings/50. Alright/MVI_0040.MOV,Alright,3.2,25.0,1920,1080,INCLUDE,student_signer,b38e96bb2661063b,17686404,train,VALID,Greetings/50. Alright/MVI_0040.MOV,3,Alright,ALRIGHT,Greetings,80
+Greetings/50. Alright/MVI_0043.MOV,Alright,2.24,25.0,1920,1080,INCLUDE,student_signer,c84c9657776cbc18,12645996,train,VALID,Greetings/50. Alright/MVI_0043.MOV,3,Alright,ALRIGHT,Greetings,56
+Greetings/50. Alright/MVI_0044.MOV,Alright,2.32,25.0,1920,1080,INCLUDE,student_signer,43187a1f237b92c8,13107204,test,VALID,Greetings/50. Alright/MVI_0044.MOV,3,Alright,ALRIGHT,Greetings,58
+Greetings/50. Alright/MVI_0045.MOV,Alright,2.52,25.0,1920,1080,INCLUDE,student_signer,fd6ee207a4ca82ac,14423036,test,VALID,Greetings/50. Alright/MVI_0045.MOV,3,Alright,ALRIGHT,Greetings,63
+Greetings/50. Alright/MVI_0095.MOV,Alright,2.52,25.0,1920,1080,INCLUDE,student_signer,db87f32c64bedb97,14019940,train,VALID,Greetings/50. Alright/MVI_0095.MOV,3,Alright,ALRIGHT,Greetings,63
+Greetings/50. Alright/MVI_0096.MOV,Alright,3.28,25.0,1920,1080,INCLUDE,student_signer,13d82faf84f033ff,18469712,train,VALID,Greetings/50. Alright/MVI_0096.MOV,3,Alright,ALRIGHT,Greetings,82
+Greetings/50. Alright/MVI_0097.MOV,Alright,3.48,25.0,1920,1080,INCLUDE,student_signer,74d93dfe6d9a78b5,19412872,train,VALID,Greetings/50. Alright/MVI_0097.MOV,3,Alright,ALRIGHT,Greetings,87
+Greetings/50. Alright/MVI_9923.MOV,Alright,2.16,25.0,1920,1080,INCLUDE,student_signer,2bdb255f60b213a1,12045128,train,VALID,Greetings/50. Alright/MVI_9923.MOV,3,Alright,ALRIGHT,Greetings,54
+Greetings/50. Alright/MVI_9924.MOV,Alright,2.2,25.0,1920,1080,INCLUDE,student_signer,060ac2e34569405a,12177352,test,VALID,Greetings/50. Alright/MVI_9924.MOV,3,Alright,ALRIGHT,Greetings,55
+Greetings/50. Alright/MVI_9925.MOV,Alright,2.12,25.0,1920,1080,INCLUDE,student_signer,800cd93556272d60,11702908,train,VALID,Greetings/50. Alright/MVI_9925.MOV,3,Alright,ALRIGHT,Greetings,53
+Greetings/50. Alright/MVI_9926.MOV,Alright,2.04,25.0,1920,1080,INCLUDE,student_signer,7febbfc3ace32858,11339420,train,VALID,Greetings/50. Alright/MVI_9926.MOV,3,Alright,ALRIGHT,Greetings,51
+Greetings/50. Alright/MVI_9963.MOV,Alright,3.04,25.0,1920,1080,INCLUDE,student_signer,91a2000e4164d075,16463604,train,VALID,Greetings/50. Alright/MVI_9963.MOV,3,Alright,ALRIGHT,Greetings,76
+Greetings/50. Alright/MVI_9964.MOV,Alright,3.44,25.0,1920,1080,INCLUDE,student_signer,9e38efba20d2e75e,18620960,train,VALID,Greetings/50. Alright/MVI_9964.MOV,3,Alright,ALRIGHT,Greetings,86
+Greetings/50. Alright/MVI_9965.MOV,Alright,3.12,25.0,1920,1080,INCLUDE,student_signer,de2e0376000587f1,16728524,train,VALID,Greetings/50. Alright/MVI_9965.MOV,3,Alright,ALRIGHT,Greetings,78
+Greetings/50. Alright/MVI_9966.MOV,Alright,2.88,25.0,1920,1080,INCLUDE,student_signer,85aae6ff6cac133b,15564784,train,VALID,Greetings/50. Alright/MVI_9966.MOV,3,Alright,ALRIGHT,Greetings,72
+Greetings/50. Alright/MVI_9988.MOV,Alright,2.12,25.0,1920,1080,INCLUDE,student_signer,c6e0b1f7ac294b0f,11582224,val,VALID,Greetings/50. Alright/MVI_9988.MOV,3,Alright,ALRIGHT,Greetings,53
+Greetings/50. Alright/MVI_9989.MOV,Alright,2.4,25.0,1920,1080,INCLUDE,student_signer,5bda56dabbde6af7,13194580,test,VALID,Greetings/50. Alright/MVI_9989.MOV,3,Alright,ALRIGHT,Greetings,60
+Greetings/50. Alright/MVI_9990.MOV,Alright,2.16,25.0,1920,1080,INCLUDE,student_signer,5d9efc0dcbe367f1,11812500,train,VALID,Greetings/50. Alright/MVI_9990.MOV,3,Alright,ALRIGHT,Greetings,54
+Greetings/51. Good Morning/MVI_0042.MOV,Good Morning,3.4,25.0,1920,1080,INCLUDE,student_signer,049ec2367796f38c,18834564,train,VALID,Greetings/51. Good Morning/MVI_0042.MOV,4,Good Morning,GOOD-MORNING,Greetings,85
+Greetings/51. Good Morning/MVI_0043.MOV,Good Morning,3.32,25.0,1920,1080,INCLUDE,student_signer,2366307705c4614d,18284864,test,VALID,Greetings/51. Good Morning/MVI_0043.MOV,4,Good Morning,GOOD-MORNING,Greetings,83
+Greetings/51. Good Morning/MVI_0044.MOV,Good Morning,3.4,25.0,1920,1080,INCLUDE,student_signer,cc031268993fd763,18754164,train,VALID,Greetings/51. Good Morning/MVI_0044.MOV,4,Good Morning,GOOD-MORNING,Greetings,85
+Greetings/51. Good Morning/MVI_0045.MOV,Good Morning,3.6,25.0,1920,1080,INCLUDE,student_signer,e86fd668b2487cb8,19834888,train,VALID,Greetings/51. Good Morning/MVI_0045.MOV,4,Good Morning,GOOD-MORNING,Greetings,90
+Greetings/51. Good Morning/MVI_0046.MOV,Good Morning,2.48,25.0,1920,1080,INCLUDE,student_signer,3fa62123398cac5d,14090892,train,VALID,Greetings/51. Good Morning/MVI_0046.MOV,4,Good Morning,GOOD-MORNING,Greetings,62
+Greetings/51. Good Morning/MVI_0047.MOV,Good Morning,2.36,25.0,1920,1080,INCLUDE,student_signer,6f442b916332a277,13386028,train,VALID,Greetings/51. Good Morning/MVI_0047.MOV,4,Good Morning,GOOD-MORNING,Greetings,59
+Greetings/51. Good Morning/MVI_0048.MOV,Good Morning,1.64,25.0,1920,1080,INCLUDE,student_signer,f5c591b1539a808f,9008624,train,VALID,Greetings/51. Good Morning/MVI_0048.MOV,4,Good Morning,GOOD-MORNING,Greetings,41
+Greetings/51. Good Morning/MVI_0098.MOV,Good Morning,2.64,25.0,1920,1080,INCLUDE,student_signer,3685068564ab2b7c,14729828,train,VALID,Greetings/51. Good Morning/MVI_0098.MOV,4,Good Morning,GOOD-MORNING,Greetings,66
+Greetings/51. Good Morning/MVI_0099.MOV,Good Morning,2.64,25.0,1920,1080,INCLUDE,student_signer,e4c618871c56e451,14863564,test,VALID,Greetings/51. Good Morning/MVI_0099.MOV,4,Good Morning,GOOD-MORNING,Greetings,66
+Greetings/51. Good Morning/MVI_0100.MOV,Good Morning,2.52,25.0,1920,1080,INCLUDE,student_signer,8b89c9f42777713a,14161452,train,VALID,Greetings/51. Good Morning/MVI_0100.MOV,4,Good Morning,GOOD-MORNING,Greetings,63
+Greetings/51. Good Morning/MVI_9932.MOV,Good Morning,2.24,25.0,1920,1080,INCLUDE,student_signer,abd6188f85c79d33,12642280,train,VALID,Greetings/51. Good Morning/MVI_9932.MOV,4,Good Morning,GOOD-MORNING,Greetings,56
+Greetings/51. Good Morning/MVI_9933.MOV,Good Morning,2.12,25.0,1920,1080,INCLUDE,student_signer,c8212a9a782f2314,11981744,train,VALID,Greetings/51. Good Morning/MVI_9933.MOV,4,Good Morning,GOOD-MORNING,Greetings,53
+Greetings/51. Good Morning/MVI_9934.MOV,Good Morning,2.24,25.0,1920,1080,INCLUDE,student_signer,0ee00e28b144486a,12547096,test,VALID,Greetings/51. Good Morning/MVI_9934.MOV,4,Good Morning,GOOD-MORNING,Greetings,56
+Greetings/51. Good Morning/MVI_9935.MOV,Good Morning,1.92,25.0,1920,1080,INCLUDE,student_signer,f333208dbc148c58,10835472,val,VALID,Greetings/51. Good Morning/MVI_9935.MOV,4,Good Morning,GOOD-MORNING,Greetings,48
+Greetings/51. Good Morning/MVI_9968.MOV,Good Morning,2.8,25.0,1920,1080,INCLUDE,student_signer,ffbf3dca19028819,14908976,train,VALID,Greetings/51. Good Morning/MVI_9968.MOV,4,Good Morning,GOOD-MORNING,Greetings,70
+Greetings/51. Good Morning/MVI_9969.MOV,Good Morning,3.2,25.0,1920,1080,INCLUDE,student_signer,a050e1da8291cb8e,17269852,train,VALID,Greetings/51. Good Morning/MVI_9969.MOV,4,Good Morning,GOOD-MORNING,Greetings,80
+Greetings/51. Good Morning/MVI_9970.MOV,Good Morning,3.28,25.0,1920,1080,INCLUDE,student_signer,1ae66a979bd5a9f4,17746444,train,VALID,Greetings/51. Good Morning/MVI_9970.MOV,4,Good Morning,GOOD-MORNING,Greetings,82
+Greetings/51. Good Morning/MVI_9971.MOV,Good Morning,3.0,25.0,1920,1080,INCLUDE,student_signer,6c0c88908d056fab,16063788,val,VALID,Greetings/51. Good Morning/MVI_9971.MOV,4,Good Morning,GOOD-MORNING,Greetings,75
+Greetings/51. Good Morning/MVI_9991.MOV,Good Morning,2.32,25.0,1920,1080,INCLUDE,student_signer,572ef79278ab9c0f,12696444,train,VALID,Greetings/51. Good Morning/MVI_9991.MOV,4,Good Morning,GOOD-MORNING,Greetings,58
+Greetings/51. Good Morning/MVI_9992.MOV,Good Morning,2.32,25.0,1920,1080,INCLUDE,student_signer,dcfa0e2c902d0a95,12716592,test,VALID,Greetings/51. Good Morning/MVI_9992.MOV,4,Good Morning,GOOD-MORNING,Greetings,58
+Greetings/51. Good Morning/MVI_9993.MOV,Good Morning,2.56,25.0,1920,1080,INCLUDE,student_signer,73c23cf1b4e910b7,14055496,train,VALID,Greetings/51. Good Morning/MVI_9993.MOV,4,Good Morning,GOOD-MORNING,Greetings,64
+Greetings/55. Thank you/MVI_0006.MOV,Thank you,2.12,25.0,1920,1080,INCLUDE,student_signer,7b5b5589201836f2,11611048,train,VALID,Greetings/55. Thank you/MVI_0006.MOV,1,Thank you,THANK-YOU,Greetings,53
+Greetings/55. Thank you/MVI_0007.MOV,Thank you,2.24,25.0,1920,1080,INCLUDE,student_signer,314a8959fed9bc3c,12163160,train,VALID,Greetings/55. Thank you/MVI_0007.MOV,1,Thank you,THANK-YOU,Greetings,56
+Greetings/55. Thank you/MVI_0008.MOV,Thank you,2.28,25.0,1920,1080,INCLUDE,student_signer,4ec69d63bbe436e9,12309444,train,VALID,Greetings/55. Thank you/MVI_0008.MOV,1,Thank you,THANK-YOU,Greetings,57
+Greetings/55. Thank you/MVI_0058.MOV,Thank you,2.4,25.0,1920,1080,INCLUDE,student_signer,d9c3f54d1b3aa653,13534252,train,VALID,Greetings/55. Thank you/MVI_0058.MOV,1,Thank you,THANK-YOU,Greetings,60
+Greetings/55. Thank you/MVI_0059.MOV,Thank you,2.24,25.0,1920,1080,INCLUDE,student_signer,d2c9ebb12eb08850,12591164,test,VALID,Greetings/55. Thank you/MVI_0059.MOV,1,Thank you,THANK-YOU,Greetings,56
+Greetings/55. Thank you/MVI_0060.MOV,Thank you,2.24,25.0,1920,1080,INCLUDE,student_signer,96259544620c07d1,12557288,test,VALID,Greetings/55. Thank you/MVI_0060.MOV,1,Thank you,THANK-YOU,Greetings,56
+Greetings/55. Thank you/MVI_0060_.MOV,Thank you,3.24,25.0,1920,1080,INCLUDE,student_signer,cc1a1521d7b4af70,17902844,train,VALID,Greetings/55. Thank you/MVI_0060_.MOV,1,Thank you,THANK-YOU,Greetings,81
+Greetings/55. Thank you/MVI_0061.MOV,Thank you,3.28,25.0,1920,1080,INCLUDE,student_signer,615624859c94bc96,17957432,train,VALID,Greetings/55. Thank you/MVI_0061.MOV,1,Thank you,THANK-YOU,Greetings,82
+Greetings/55. Thank you/MVI_0062.MOV,Thank you,3.16,25.0,1920,1080,INCLUDE,student_signer,b4d6e1568324eb60,17267580,train,VALID,Greetings/55. Thank you/MVI_0062.MOV,1,Thank you,THANK-YOU,Greetings,79
+Greetings/55. Thank you/MVI_0063.MOV,Thank you,3.44,25.0,1920,1080,INCLUDE,student_signer,ef6bfae7c39a5d21,19074660,train,VALID,Greetings/55. Thank you/MVI_0063.MOV,1,Thank you,THANK-YOU,Greetings,86
+Greetings/55. Thank you/MVI_0111.MOV,Thank you,2.48,25.0,1920,1080,INCLUDE,student_signer,162c2c1228739c5c,13864876,test,VALID,Greetings/55. Thank you/MVI_0111.MOV,1,Thank you,THANK-YOU,Greetings,62
+Greetings/55. Thank you/MVI_0112.MOV,Thank you,3.0,25.0,1920,1080,INCLUDE,student_signer,568b37d7cac215f6,16705156,train,VALID,Greetings/55. Thank you/MVI_0112.MOV,1,Thank you,THANK-YOU,Greetings,75
+Greetings/55. Thank you/MVI_0113.MOV,Thank you,3.16,25.0,1920,1080,INCLUDE,student_signer,3f28298b62afec2f,17971356,train,VALID,Greetings/55. Thank you/MVI_0113.MOV,1,Thank you,THANK-YOU,Greetings,79
+Greetings/55. Thank you/MVI_9948.MOV,Thank you,2.12,25.0,1920,1080,INCLUDE,student_signer,aa35df3686dbb213,11864028,test,VALID,Greetings/55. Thank you/MVI_9948.MOV,1,Thank you,THANK-YOU,Greetings,53
+Greetings/55. Thank you/MVI_9949.MOV,Thank you,2.28,25.0,1920,1080,INCLUDE,student_signer,3c30271c1d63cd44,12565248,train,VALID,Greetings/55. Thank you/MVI_9949.MOV,1,Thank you,THANK-YOU,Greetings,57
+Greetings/55. Thank you/MVI_9950.MOV,Thank you,2.08,25.0,1920,1080,INCLUDE,student_signer,55324c27a1f78eb8,11518864,val,VALID,Greetings/55. Thank you/MVI_9950.MOV,1,Thank you,THANK-YOU,Greetings,52
+Greetings/55. Thank you/MVI_9951.MOV,Thank you,2.16,25.0,1920,1080,INCLUDE,student_signer,63d7388c0f2e5514,12040436,train,VALID,Greetings/55. Thank you/MVI_9951.MOV,1,Thank you,THANK-YOU,Greetings,54
+Greetings/55. Thank you/MVI_9984.MOV,Thank you,2.44,25.0,1920,1080,INCLUDE,student_signer,7ecc2c9ccc060f23,13244668,train,VALID,Greetings/55. Thank you/MVI_9984.MOV,1,Thank you,THANK-YOU,Greetings,61
+Greetings/55. Thank you/MVI_9985.MOV,Thank you,2.68,25.0,1920,1080,INCLUDE,student_signer,fbe9feae74f5df8e,14458472,train,VALID,Greetings/55. Thank you/MVI_9985.MOV,1,Thank you,THANK-YOU,Greetings,67
+Greetings/55. Thank you/MVI_9986.MOV,Thank you,2.24,25.0,1920,1080,INCLUDE,student_signer,93f20f219e3df474,12043648,train,VALID,Greetings/55. Thank you/MVI_9986.MOV,1,Thank you,THANK-YOU,Greetings,56
+Greetings/55. Thank you/MVI_9987.MOV,Thank you,2.52,25.0,1920,1080,INCLUDE,student_signer,758ed82698754cbe,13638524,val,VALID,Greetings/55. Thank you/MVI_9987.MOV,1,Thank you,THANK-YOU,Greetings,63
+Jobs/84. Teacher/MVI_4457.MOV,Teacher,2.68,25.0,1920,1080,INCLUDE,student_signer,6853c95d132e6fee,14978288,train,VALID,Jobs/84. Teacher/MVI_4457.MOV,22,Teacher,TEACHER,Jobs,67
+Jobs/84. Teacher/MVI_4458.MOV,Teacher,2.92,25.0,1920,1080,INCLUDE,student_signer,2f1879a5e8996a38,16373484,train,VALID,Jobs/84. Teacher/MVI_4458.MOV,22,Teacher,TEACHER,Jobs,73
+Jobs/84. Teacher/MVI_4459.MOV,Teacher,3.16,25.0,1920,1080,INCLUDE,student_signer,1d6cddd616dbac65,17576476,train,VALID,Jobs/84. Teacher/MVI_4459.MOV,22,Teacher,TEACHER,Jobs,79
+Jobs/84. Teacher/MVI_4460.MOV,Teacher,2.72,25.0,1920,1080,INCLUDE,student_signer,4ad458376b7da173,15139164,train,VALID,Jobs/84. Teacher/MVI_4460.MOV,22,Teacher,TEACHER,Jobs,68
+Jobs/84. Teacher/MVI_4744.MOV,Teacher,2.12,25.0,1920,1080,INCLUDE,student_signer,2e405a350e36a56c,11671000,train,VALID,Jobs/84. Teacher/MVI_4744.MOV,22,Teacher,TEACHER,Jobs,53
+Jobs/84. Teacher/MVI_4745.MOV,Teacher,2.56,25.0,1920,1080,INCLUDE,student_signer,988f9115991cb6f6,14119988,train,VALID,Jobs/84. Teacher/MVI_4745.MOV,22,Teacher,TEACHER,Jobs,64
+Jobs/84. Teacher/MVI_4746.MOV,Teacher,2.36,25.0,1920,1080,INCLUDE,student_signer,6f1ef4fa282d54c2,12898488,val,VALID,Jobs/84. Teacher/MVI_4746.MOV,22,Teacher,TEACHER,Jobs,59
+Jobs/84. Teacher/MVI_5310.MOV,Teacher,2.44,25.0,1920,1080,INCLUDE,student_signer,dda7fdb0ac7446e6,13386780,test,VALID,Jobs/84. Teacher/MVI_5310.MOV,22,Teacher,TEACHER,Jobs,61
+Jobs/84. Teacher/MVI_5311.MOV,Teacher,2.0,25.0,1920,1080,INCLUDE,student_signer,d45ffae58574517a,10864424,train,VALID,Jobs/84. Teacher/MVI_5311.MOV,22,Teacher,TEACHER,Jobs,50
+Jobs/84. Teacher/MVI_5312.MOV,Teacher,2.04,25.0,1920,1080,INCLUDE,student_signer,b51ddaf4193aca0d,11087100,train,VALID,Jobs/84. Teacher/MVI_5312.MOV,22,Teacher,TEACHER,Jobs,51
+Jobs/84. Teacher/MVI_5313.MOV,Teacher,2.2,25.0,1920,1080,INCLUDE,student_signer,8992cad28c71e82c,11960916,test,VALID,Jobs/84. Teacher/MVI_5313.MOV,22,Teacher,TEACHER,Jobs,55
+Jobs/84. Teacher/MVI_8864.MP4,Teacher,2.92,25.0,1920,1080,INCLUDE,student_signer,3b518dda481fd640,11352196,train,VALID,Jobs/84. Teacher/MVI_8864.MP4,22,Teacher,TEACHER,Jobs,73
+Jobs/84. Teacher/MVI_8865.MP4,Teacher,2.4,25.0,1920,1080,INCLUDE,student_signer,49ddec612c375842,8989480,train,VALID,Jobs/84. Teacher/MVI_8865.MP4,22,Teacher,TEACHER,Jobs,60
+Jobs/84. Teacher/MVI_8866.MP4,Teacher,2.44,25.0,1920,1080,INCLUDE,student_signer,22abced988a80c35,9545650,train,VALID,Jobs/84. Teacher/MVI_8866.MP4,22,Teacher,TEACHER,Jobs,61
+Jobs/87. Doctor/MVI_4470.MOV,Doctor,2.28,25.0,1920,1080,INCLUDE,student_signer,1425c673c30f2fe8,12211104,train,VALID,Jobs/87. Doctor/MVI_4470.MOV,23,Doctor,DOCTOR,Jobs,57
+Jobs/87. Doctor/MVI_4471.MOV,Doctor,2.72,25.0,1920,1080,INCLUDE,student_signer,3f993ac9af98af36,14784584,test,VALID,Jobs/87. Doctor/MVI_4471.MOV,23,Doctor,DOCTOR,Jobs,68
+Jobs/87. Doctor/MVI_4472.MOV,Doctor,2.4,25.0,1920,1080,INCLUDE,student_signer,14d4eee69e3e7933,12913604,train,VALID,Jobs/87. Doctor/MVI_4472.MOV,23,Doctor,DOCTOR,Jobs,60
+Jobs/87. Doctor/MVI_4473.MOV,Doctor,2.68,25.0,1920,1080,INCLUDE,student_signer,5eb9257922fe7bae,14503788,train,VALID,Jobs/87. Doctor/MVI_4473.MOV,23,Doctor,DOCTOR,Jobs,67
+Jobs/87. Doctor/MVI_4754.MOV,Doctor,2.44,25.0,1920,1080,INCLUDE,student_signer,b27ec16d8b4027e4,13235928,val,VALID,Jobs/87. Doctor/MVI_4754.MOV,23,Doctor,DOCTOR,Jobs,61
+Jobs/87. Doctor/MVI_4755.MOV,Doctor,2.28,25.0,1920,1080,INCLUDE,student_signer,fda5ed1e99c4d2a2,12298328,train,VALID,Jobs/87. Doctor/MVI_4755.MOV,23,Doctor,DOCTOR,Jobs,57
+Jobs/87. Doctor/MVI_4757.MOV,Doctor,2.28,25.0,1920,1080,INCLUDE,student_signer,3fb82b740e2ac2b3,12438344,train,VALID,Jobs/87. Doctor/MVI_4757.MOV,23,Doctor,DOCTOR,Jobs,57
+Jobs/87. Doctor/MVI_5322.MOV,Doctor,2.0,25.0,1920,1080,INCLUDE,student_signer,b74cdeebca0d57e7,10912788,train,VALID,Jobs/87. Doctor/MVI_5322.MOV,23,Doctor,DOCTOR,Jobs,50
+Jobs/87. Doctor/MVI_5323.MOV,Doctor,2.04,25.0,1920,1080,INCLUDE,student_signer,31b5cb19765edf96,11133716,test,VALID,Jobs/87. Doctor/MVI_5323.MOV,23,Doctor,DOCTOR,Jobs,51
+Jobs/87. Doctor/MVI_5324.MOV,Doctor,1.84,25.0,1920,1080,INCLUDE,student_signer,a5c7f1f3de616f0c,9920704,train,VALID,Jobs/87. Doctor/MVI_5324.MOV,23,Doctor,DOCTOR,Jobs,46
+Jobs/87. Doctor/MVI_5325.MOV,Doctor,1.84,25.0,1920,1080,INCLUDE,student_signer,af53beb9a73e390d,9913308,train,VALID,Jobs/87. Doctor/MVI_5325.MOV,23,Doctor,DOCTOR,Jobs,46
+Jobs/87. Doctor/MVI_8874.MP4,Doctor,2.48,25.0,1920,1080,INCLUDE,student_signer,836ca14984178c19,9838134,train,VALID,Jobs/87. Doctor/MVI_8874.MP4,23,Doctor,DOCTOR,Jobs,62
+Jobs/87. Doctor/MVI_8875.MP4,Doctor,2.32,25.0,1920,1080,INCLUDE,student_signer,833463b51f0ae171,8912965,train,VALID,Jobs/87. Doctor/MVI_8875.MP4,23,Doctor,DOCTOR,Jobs,58
+Jobs/87. Doctor/MVI_8876.MP4,Doctor,3.16,25.0,1920,1080,INCLUDE,student_signer,f7871785bc2eb72d,12076822,train,VALID,Jobs/87. Doctor/MVI_8876.MP4,23,Doctor,DOCTOR,Jobs,79
+Jobs/92. Police/MVI_4491.MOV,Police,2.96,25.0,1920,1080,INCLUDE,student_signer,702393d2af60c068,16445252,train,VALID,Jobs/92. Police/MVI_4491.MOV,24,Police,POLICE,Jobs,74
+Jobs/92. Police/MVI_4492.MOV,Police,2.4,25.0,1920,1080,INCLUDE,student_signer,a2757210efe77219,13325136,train,VALID,Jobs/92. Police/MVI_4492.MOV,24,Police,POLICE,Jobs,60
+Jobs/92. Police/MVI_4493.MOV,Police,2.32,25.0,1920,1080,INCLUDE,student_signer,173d709df1f7039f,12767180,train,VALID,Jobs/92. Police/MVI_4493.MOV,24,Police,POLICE,Jobs,58
+Jobs/92. Police/MVI_4494.MOV,Police,2.04,25.0,1920,1080,INCLUDE,student_signer,2b64bdc3a7f8fba2,11291716,train,VALID,Jobs/92. Police/MVI_4494.MOV,24,Police,POLICE,Jobs,51
+Jobs/92. Police/MVI_4773.MOV,Police,2.52,25.0,1920,1080,INCLUDE,student_signer,6cd483af83a2c9ce,13592164,train,VALID,Jobs/92. Police/MVI_4773.MOV,24,Police,POLICE,Jobs,63
+Jobs/92. Police/MVI_4774.MOV,Police,2.32,25.0,1920,1080,INCLUDE,student_signer,ba156f2e3b49de60,12401960,train,VALID,Jobs/92. Police/MVI_4774.MOV,24,Police,POLICE,Jobs,58
+Jobs/92. Police/MVI_4775.MOV,Police,1.96,25.0,1920,1080,INCLUDE,student_signer,50b0945c96487810,10449716,test,VALID,Jobs/92. Police/MVI_4775.MOV,24,Police,POLICE,Jobs,49
+Jobs/92. Police/MVI_5346.MOV,Police,2.08,25.0,1920,1080,INCLUDE,student_signer,340012a244c32521,11335076,test,VALID,Jobs/92. Police/MVI_5346.MOV,24,Police,POLICE,Jobs,52
+Jobs/92. Police/MVI_5347.MOV,Police,2.08,25.0,1920,1080,INCLUDE,student_signer,d43047cd9896a2dc,11356048,val,VALID,Jobs/92. Police/MVI_5347.MOV,24,Police,POLICE,Jobs,52
+Jobs/92. Police/MVI_5348.MOV,Police,2.04,25.0,1920,1080,INCLUDE,student_signer,7779ae311919026b,11091808,test,VALID,Jobs/92. Police/MVI_5348.MOV,24,Police,POLICE,Jobs,51
+Jobs/92. Police/MVI_5349.MOV,Police,2.0,25.0,1920,1080,INCLUDE,student_signer,0050faaf8b27a765,10847692,train,VALID,Jobs/92. Police/MVI_5349.MOV,24,Police,POLICE,Jobs,50
+Jobs/92. Police/MVI_8890.MP4,Police,2.24,25.0,1920,1080,INCLUDE,student_signer,7906ddef0265678d,8796192,train,VALID,Jobs/92. Police/MVI_8890.MP4,24,Police,POLICE,Jobs,56
+Jobs/92. Police/MVI_8891.MP4,Police,2.56,25.0,1920,1080,INCLUDE,student_signer,7233d5d353db2ac0,9964731,train,VALID,Jobs/92. Police/MVI_8891.MP4,24,Police,POLICE,Jobs,64
+Jobs/92. Police/MVI_8892.MP4,Police,2.48,25.0,1920,1080,INCLUDE,student_signer,fc0de7d8d6a1dadb,9839736,train,VALID,Jobs/92. Police/MVI_8892.MP4,24,Police,POLICE,Jobs,62
+People/60. Mother/MVI_3760.MOV,Mother,2.0,25.0,1920,1080,INCLUDE,student_signer,55af752bc0048854,10959372,train,VALID,People/60. Mother/MVI_3760.MOV,11,Mother,MOTHER,People,50
+People/60. Mother/MVI_3761.MOV,Mother,2.0,25.0,1920,1080,INCLUDE,student_signer,b268cd8fe32becb2,10899440,train,VALID,People/60. Mother/MVI_3761.MOV,11,Mother,MOTHER,People,50
+People/60. Mother/MVI_3762.MOV,Mother,1.84,25.0,1920,1080,INCLUDE,student_signer,81de26043d66d3f3,10018412,train,VALID,People/60. Mother/MVI_3762.MOV,11,Mother,MOTHER,People,46
+People/60. Mother/MVI_3906.MOV,Mother,2.64,25.0,1920,1080,INCLUDE,student_signer,3f3d3824e12c79d0,14327796,test,VALID,People/60. Mother/MVI_3906.MOV,11,Mother,MOTHER,People,66
+People/60. Mother/MVI_3907.MOV,Mother,2.64,25.0,1920,1080,INCLUDE,student_signer,6eead21759b15cad,14291976,test,VALID,People/60. Mother/MVI_3907.MOV,11,Mother,MOTHER,People,66
+People/60. Mother/MVI_3908.MOV,Mother,3.0,25.0,1920,1080,INCLUDE,student_signer,1cf2856cf2836d59,16395200,val,VALID,People/60. Mother/MVI_3908.MOV,11,Mother,MOTHER,People,75
+People/60. Mother/MVI_4057.MOV,Mother,2.36,25.0,1920,1080,INCLUDE,student_signer,577f19589edf603c,12446732,train,VALID,People/60. Mother/MVI_4057.MOV,11,Mother,MOTHER,People,59
+People/60. Mother/MVI_4058.MOV,Mother,2.44,25.0,1920,1080,INCLUDE,student_signer,ca15309dcd5484e5,12948416,train,VALID,People/60. Mother/MVI_4058.MOV,11,Mother,MOTHER,People,61
+People/60. Mother/MVI_4059.MOV,Mother,2.44,25.0,1920,1080,INCLUDE,student_signer,8027644b0158b7ec,13092764,train,VALID,People/60. Mother/MVI_4059.MOV,11,Mother,MOTHER,People,61
+People/60. Mother/MVI_4222.MOV,Mother,2.08,25.0,1920,1080,INCLUDE,student_signer,bef84d6872b511f2,11279100,val,VALID,People/60. Mother/MVI_4222.MOV,11,Mother,MOTHER,People,52
+People/60. Mother/MVI_4937.MOV,Mother,2.12,25.0,1920,1080,INCLUDE,student_signer,04ba276171d21bee,11952932,train,VALID,People/60. Mother/MVI_4937.MOV,11,Mother,MOTHER,People,53
+People/60. Mother/MVI_4938.MOV,Mother,2.12,25.0,1920,1080,INCLUDE,student_signer,053317ce8d5bbc60,11888160,test,VALID,People/60. Mother/MVI_4938.MOV,11,Mother,MOTHER,People,53
+People/60. Mother/MVI_4939.MOV,Mother,2.28,25.0,1920,1080,INCLUDE,student_signer,2c568342e370465e,12885480,test,VALID,People/60. Mother/MVI_4939.MOV,11,Mother,MOTHER,People,57
+People/60. Mother/MVI_5077.MOV,Mother,2.04,25.0,1920,1080,INCLUDE,student_signer,ecb6e0601991b576,11485172,train,VALID,People/60. Mother/MVI_5077.MOV,11,Mother,MOTHER,People,51
+People/60. Mother/MVI_5078.MOV,Mother,2.24,25.0,1920,1080,INCLUDE,student_signer,f584809a398e8257,12568536,train,VALID,People/60. Mother/MVI_5078.MOV,11,Mother,MOTHER,People,56
+People/60. Mother/MVI_5079.MOV,Mother,2.16,25.0,1920,1080,INCLUDE,student_signer,075b36b354aa64af,12124264,train,VALID,People/60. Mother/MVI_5079.MOV,11,Mother,MOTHER,People,54
+People/60. Mother/MVI_5224.MOV,Mother,1.96,25.0,1920,1080,INCLUDE,student_signer,031472802ea2f0f5,11027264,train,VALID,People/60. Mother/MVI_5224.MOV,11,Mother,MOTHER,People,49
+People/60. Mother/MVI_5225.MOV,Mother,2.16,25.0,1920,1080,INCLUDE,student_signer,bb281f217df7b237,12152444,train,VALID,People/60. Mother/MVI_5225.MOV,11,Mother,MOTHER,People,54
+People/60. Mother/MVI_5226.MOV,Mother,1.96,25.0,1920,1080,INCLUDE,student_signer,31597e72425947db,11027712,train,VALID,People/60. Mother/MVI_5226.MOV,11,Mother,MOTHER,People,49
+People/60. Mother/MVI_8625.MP4,Mother,2.44,25.0,1920,1080,INCLUDE,student_signer,f2315fd7059c845b,9625569,train,VALID,People/60. Mother/MVI_8625.MP4,11,Mother,MOTHER,People,61
+People/61. Father/MVI_3763.MOV,Father,2.04,25.0,1920,1080,INCLUDE,student_signer,282691c396681bd7,11256856,train,VALID,People/61. Father/MVI_3763.MOV,10,Father,FATHER,People,51
+People/61. Father/MVI_3764.MOV,Father,2.24,25.0,1920,1080,INCLUDE,student_signer,cf18ad35e782f69f,12535720,test,VALID,People/61. Father/MVI_3764.MOV,10,Father,FATHER,People,56
+People/61. Father/MVI_3765.MOV,Father,2.2,25.0,1920,1080,INCLUDE,student_signer,7bffb9760b0f34ee,12191580,train,VALID,People/61. Father/MVI_3765.MOV,10,Father,FATHER,People,55
+People/61. Father/MVI_3909.MOV,Father,2.84,25.0,1920,1080,INCLUDE,student_signer,39f3010e6fbdfdb3,15539808,train,VALID,People/61. Father/MVI_3909.MOV,10,Father,FATHER,People,71
+People/61. Father/MVI_3910.MOV,Father,2.84,25.0,1920,1080,INCLUDE,student_signer,69cb6432ab7b47a1,15485144,train,VALID,People/61. Father/MVI_3910.MOV,10,Father,FATHER,People,71
+People/61. Father/MVI_3912.MOV,Father,3.76,25.0,1920,1080,INCLUDE,student_signer,9a51e88ed62a46fd,20671912,val,VALID,People/61. Father/MVI_3912.MOV,10,Father,FATHER,People,94
+People/61. Father/MVI_4060.MOV,Father,2.24,25.0,1920,1080,INCLUDE,student_signer,ff1dd91da4ee52c6,11875776,test,VALID,People/61. Father/MVI_4060.MOV,10,Father,FATHER,People,56
+People/61. Father/MVI_4061.MOV,Father,2.28,25.0,1920,1080,INCLUDE,student_signer,52afce039b40c0db,12181340,test,VALID,People/61. Father/MVI_4061.MOV,10,Father,FATHER,People,57
+People/61. Father/MVI_4062.MOV,Father,2.24,25.0,1920,1080,INCLUDE,student_signer,3bda8d8aa8b0e056,12010476,test,VALID,People/61. Father/MVI_4062.MOV,10,Father,FATHER,People,56
+People/61. Father/MVI_4223.MOV,Father,2.52,25.0,1920,1080,INCLUDE,student_signer,010a3a38bb4fdcb1,13744704,val,VALID,People/61. Father/MVI_4223.MOV,10,Father,FATHER,People,63
+People/61. Father/MVI_4940.MOV,Father,2.4,25.0,1920,1080,INCLUDE,student_signer,ef496486e346abfa,13544880,train,VALID,People/61. Father/MVI_4940.MOV,10,Father,FATHER,People,60
+People/61. Father/MVI_4941.MOV,Father,1.96,25.0,1920,1080,INCLUDE,student_signer,b1d7f5ff0ac5db36,10985096,train,VALID,People/61. Father/MVI_4941.MOV,10,Father,FATHER,People,49
+People/61. Father/MVI_4942.MOV,Father,2.36,25.0,1920,1080,INCLUDE,student_signer,b7b5cba5c57f38d4,13344688,train,VALID,People/61. Father/MVI_4942.MOV,10,Father,FATHER,People,59
+People/61. Father/MVI_5080.MOV,Father,2.32,25.0,1920,1080,INCLUDE,student_signer,258b60ab57f5a78f,13161208,train,VALID,People/61. Father/MVI_5080.MOV,10,Father,FATHER,People,58
+People/61. Father/MVI_5081.MOV,Father,2.4,25.0,1920,1080,INCLUDE,student_signer,3f908de6e9041631,13460204,train,VALID,People/61. Father/MVI_5081.MOV,10,Father,FATHER,People,60
+People/61. Father/MVI_5082.MOV,Father,2.64,25.0,1920,1080,INCLUDE,student_signer,c80962d9f310d92f,15063872,train,VALID,People/61. Father/MVI_5082.MOV,10,Father,FATHER,People,66
+People/61. Father/MVI_5227.MOV,Father,2.0,25.0,1920,1080,INCLUDE,student_signer,a1677f7b87f76c86,11207432,train,VALID,People/61. Father/MVI_5227.MOV,10,Father,FATHER,People,50
+People/61. Father/MVI_5228.MOV,Father,2.0,25.0,1920,1080,INCLUDE,student_signer,978a842b069162f4,11078156,train,VALID,People/61. Father/MVI_5228.MOV,10,Father,FATHER,People,50
+People/61. Father/MVI_5229.MOV,Father,1.92,25.0,1920,1080,INCLUDE,student_signer,a03a2e4186708fe9,10597040,train,VALID,People/61. Father/MVI_5229.MOV,10,Father,FATHER,People,48
+People/61. Father/MVI_8626.MP4,Father,2.64,25.0,1920,1080,INCLUDE,student_signer,f869319f1b280951,10109812,train,VALID,People/61. Father/MVI_8626.MP4,10,Father,FATHER,People,66
+People/66. Brother/MVI_3778.MOV,Brother,2.36,25.0,1920,1080,INCLUDE,student_signer,079a281e8701deb1,13006652,train,VALID,People/66. Brother/MVI_3778.MOV,12,Brother,BROTHER,People,59
+People/66. Brother/MVI_3779.MOV,Brother,2.28,25.0,1920,1080,INCLUDE,student_signer,96fa81ef9e23321d,12184928,train,VALID,People/66. Brother/MVI_3779.MOV,12,Brother,BROTHER,People,57
+People/66. Brother/MVI_3780.MOV,Brother,2.32,25.0,1920,1080,INCLUDE,student_signer,bb9e05e85cc2605a,12776336,train,VALID,People/66. Brother/MVI_3780.MOV,12,Brother,BROTHER,People,58
+People/66. Brother/MVI_3781.MOV,Brother,2.44,25.0,1920,1080,INCLUDE,student_signer,fdb7cadd4e5b6afa,13488588,train,VALID,People/66. Brother/MVI_3781.MOV,12,Brother,BROTHER,People,61
+People/66. Brother/MVI_3927.MOV,Brother,3.32,25.0,1920,1080,INCLUDE,student_signer,e1cfa3801481c6d5,18162160,test,VALID,People/66. Brother/MVI_3927.MOV,12,Brother,BROTHER,People,83
+People/66. Brother/MVI_3928.MOV,Brother,3.4,25.0,1920,1080,INCLUDE,student_signer,a3b82ad48a5b4b9d,18598644,train,VALID,People/66. Brother/MVI_3928.MOV,12,Brother,BROTHER,People,85
+People/66. Brother/MVI_3929.MOV,Brother,2.88,25.0,1920,1080,INCLUDE,student_signer,6ef6092e305d7920,15527568,train,VALID,People/66. Brother/MVI_3929.MOV,12,Brother,BROTHER,People,72
+People/66. Brother/MVI_4075.MOV,Brother,2.44,25.0,1920,1080,INCLUDE,student_signer,da2136a314126c8c,12998436,test,VALID,People/66. Brother/MVI_4075.MOV,12,Brother,BROTHER,People,61
+People/66. Brother/MVI_4076.MOV,Brother,2.24,25.0,1920,1080,INCLUDE,student_signer,1f6f5c0170bee221,11894732,train,VALID,People/66. Brother/MVI_4076.MOV,12,Brother,BROTHER,People,56
+People/66. Brother/MVI_4077.MOV,Brother,2.12,25.0,1920,1080,INCLUDE,student_signer,af875947efd3f5f1,11234064,train,VALID,People/66. Brother/MVI_4077.MOV,12,Brother,BROTHER,People,53
+People/66. Brother/MVI_4230.MOV,Brother,2.04,25.0,1920,1080,INCLUDE,student_signer,1ba72ebc05bc781c,11238576,train,VALID,People/66. Brother/MVI_4230.MOV,12,Brother,BROTHER,People,51
+People/66. Brother/MVI_4955.MOV,Brother,1.64,25.0,1920,1080,INCLUDE,student_signer,d02a71b8aac66443,9083588,train,VALID,People/66. Brother/MVI_4955.MOV,12,Brother,BROTHER,People,41
+People/66. Brother/MVI_4956.MOV,Brother,2.08,25.0,1920,1080,INCLUDE,student_signer,dffceeb39c24de69,11673840,train,VALID,People/66. Brother/MVI_4956.MOV,12,Brother,BROTHER,People,52
+People/66. Brother/MVI_4957.MOV,Brother,2.16,25.0,1920,1080,INCLUDE,student_signer,108dd0a73f358f74,12123360,val,VALID,People/66. Brother/MVI_4957.MOV,12,Brother,BROTHER,People,54
+People/66. Brother/MVI_5095.MOV,Brother,2.36,25.0,1920,1080,INCLUDE,student_signer,01d91ae112792ac1,13409008,test,VALID,People/66. Brother/MVI_5095.MOV,12,Brother,BROTHER,People,59
+People/66. Brother/MVI_5096.MOV,Brother,2.52,25.0,1920,1080,INCLUDE,student_signer,5b39b68f97af3022,14340872,test,VALID,People/66. Brother/MVI_5096.MOV,12,Brother,BROTHER,People,63
+People/66. Brother/MVI_5097.MOV,Brother,2.68,25.0,1920,1080,INCLUDE,student_signer,03321e3d738b005b,15258916,train,VALID,People/66. Brother/MVI_5097.MOV,12,Brother,BROTHER,People,67
+People/66. Brother/MVI_5243.MOV,Brother,2.28,25.0,1920,1080,INCLUDE,student_signer,29f98161a0201eb3,12686632,val,VALID,People/66. Brother/MVI_5243.MOV,12,Brother,BROTHER,People,57
+People/66. Brother/MVI_5244.MOV,Brother,2.44,25.0,1920,1080,INCLUDE,student_signer,41b8274d182798f5,13513596,train,VALID,People/66. Brother/MVI_5244.MOV,12,Brother,BROTHER,People,61
+People/66. Brother/MVI_5245.MOV,Brother,2.48,25.0,1920,1080,INCLUDE,student_signer,580798dfe7a5826b,13755048,train,VALID,People/66. Brother/MVI_5245.MOV,12,Brother,BROTHER,People,62
+People/66. Brother/MVI_8631.MP4,Brother,2.52,25.0,1920,1080,INCLUDE,student_signer,806e14110bbf589f,9768468,train,VALID,People/66. Brother/MVI_8631.MP4,12,Brother,BROTHER,People,63
+People/67. Sister/MVI_3782.MOV,Sister,2.2,25.0,1920,1080,INCLUDE,student_signer,2a2cb2ae94d6a1d2,12061496,train,VALID,People/67. Sister/MVI_3782.MOV,13,Sister,SISTER,People,55
+People/67. Sister/MVI_3784.MOV,Sister,2.08,25.0,1920,1080,INCLUDE,student_signer,0d3f8d28ea69e07e,11310764,train,VALID,People/67. Sister/MVI_3784.MOV,13,Sister,SISTER,People,52
+People/67. Sister/MVI_3785.MOV,Sister,1.96,25.0,1920,1080,INCLUDE,student_signer,3c6b0e02967f8ba9,10605276,train,VALID,People/67. Sister/MVI_3785.MOV,13,Sister,SISTER,People,49
+People/67. Sister/MVI_3930.MOV,Sister,3.36,25.0,1920,1080,INCLUDE,student_signer,706ec564f29bfbfc,18367308,train,VALID,People/67. Sister/MVI_3930.MOV,13,Sister,SISTER,People,84
+People/67. Sister/MVI_3931.MOV,Sister,2.96,25.0,1920,1080,INCLUDE,student_signer,b0513869b60d6cdb,16140672,train,VALID,People/67. Sister/MVI_3931.MOV,13,Sister,SISTER,People,74
+People/67. Sister/MVI_3932.MOV,Sister,3.28,25.0,1920,1080,INCLUDE,student_signer,0073bd5fc68e8ba9,17946676,train,VALID,People/67. Sister/MVI_3932.MOV,13,Sister,SISTER,People,82
+People/67. Sister/MVI_4078.MOV,Sister,2.24,25.0,1920,1080,INCLUDE,student_signer,e24e144687e0d91c,11894656,test,VALID,People/67. Sister/MVI_4078.MOV,13,Sister,SISTER,People,56
+People/67. Sister/MVI_4079.MOV,Sister,2.36,25.0,1920,1080,INCLUDE,student_signer,741b3b2e85d4df19,12520432,train,VALID,People/67. Sister/MVI_4079.MOV,13,Sister,SISTER,People,59
+People/67. Sister/MVI_4080.MOV,Sister,2.24,25.0,1920,1080,INCLUDE,student_signer,725cc3f89008d75a,11896272,train,VALID,People/67. Sister/MVI_4080.MOV,13,Sister,SISTER,People,56
+People/67. Sister/MVI_4231.MOV,Sister,2.08,25.0,1920,1080,INCLUDE,student_signer,a311bb7e96fab5c0,11268144,val,VALID,People/67. Sister/MVI_4231.MOV,13,Sister,SISTER,People,52
+People/67. Sister/MVI_4958.MOV,Sister,2.16,25.0,1920,1080,INCLUDE,student_signer,8221d2b503c32e20,12042728,train,VALID,People/67. Sister/MVI_4958.MOV,13,Sister,SISTER,People,54
+People/67. Sister/MVI_4959.MOV,Sister,1.72,25.0,1920,1080,INCLUDE,student_signer,5a1fc45344b80e85,9504868,test,VALID,People/67. Sister/MVI_4959.MOV,13,Sister,SISTER,People,43
+People/67. Sister/MVI_4960.MOV,Sister,2.16,25.0,1920,1080,INCLUDE,student_signer,e48d352f637f6386,12144532,train,VALID,People/67. Sister/MVI_4960.MOV,13,Sister,SISTER,People,54
+People/67. Sister/MVI_5098.MOV,Sister,2.36,25.0,1920,1080,INCLUDE,student_signer,5649abf47cbf535e,13382452,test,VALID,People/67. Sister/MVI_5098.MOV,13,Sister,SISTER,People,59
+People/67. Sister/MVI_5099.MOV,Sister,2.32,25.0,1920,1080,INCLUDE,student_signer,571970eafe8d0685,13095216,test,VALID,People/67. Sister/MVI_5099.MOV,13,Sister,SISTER,People,58
+People/67. Sister/MVI_5100.MOV,Sister,2.16,25.0,1920,1080,INCLUDE,student_signer,fa3dc5773aee12c2,12186604,val,VALID,People/67. Sister/MVI_5100.MOV,13,Sister,SISTER,People,54
+People/67. Sister/MVI_5246.MOV,Sister,1.96,25.0,1920,1080,INCLUDE,student_signer,65a537250eaf1834,10796964,train,VALID,People/67. Sister/MVI_5246.MOV,13,Sister,SISTER,People,49
+People/67. Sister/MVI_5247.MOV,Sister,2.28,25.0,1920,1080,INCLUDE,student_signer,262414d2e505ec68,12711580,train,VALID,People/67. Sister/MVI_5247.MOV,13,Sister,SISTER,People,57
+People/67. Sister/MVI_5248.MOV,Sister,2.24,25.0,1920,1080,INCLUDE,student_signer,dd53835f1020e02d,12325620,train,VALID,People/67. Sister/MVI_5248.MOV,13,Sister,SISTER,People,56
+People/67. Sister/MVI_8632.MP4,Sister,2.52,25.0,1920,1080,INCLUDE,student_signer,dede6a98c19f6ae4,9763071,train,VALID,People/67. Sister/MVI_8632.MP4,13,Sister,SISTER,People,63
+Places/19. House/Extra/MVI_3439.MOV,House,2.28,25.0,1920,1080,INCLUDE,student_signer,358a11a44d80ce0e,12460320,train,VALID,Places/19. House/Extra/MVI_3439.MOV,19,House,HOUSE,Places,57
+Places/19. House/MVI_3267.MOV,House,3.12,25.0,1920,1080,INCLUDE,student_signer,36a9318556f45d18,17041432,train,VALID,Places/19. House/MVI_3267.MOV,19,House,HOUSE,Places,78
+Places/19. House/MVI_3268.MOV,House,3.0,25.0,1920,1080,INCLUDE,student_signer,4cb3647a5b32f7ae,16329360,train,VALID,Places/19. House/MVI_3268.MOV,19,House,HOUSE,Places,75
+Places/19. House/MVI_3269.MOV,House,2.44,25.0,1920,1080,INCLUDE,student_signer,cf535d22082ee3a1,13137268,train,VALID,Places/19. House/MVI_3269.MOV,19,House,HOUSE,Places,61
+Places/19. House/MVI_3270.MOV,House,2.96,25.0,1920,1080,INCLUDE,student_signer,7e9a79527a881920,16213628,test,VALID,Places/19. House/MVI_3270.MOV,19,House,HOUSE,Places,74
+Places/19. House/MVI_3349.MOV,House,2.64,25.0,1920,1080,INCLUDE,student_signer,c876970e814df683,14816236,train,VALID,Places/19. House/MVI_3349.MOV,19,House,HOUSE,Places,66
+Places/19. House/MVI_3350.MOV,House,2.16,25.0,1920,1080,INCLUDE,student_signer,e3d2441f8325f300,11981940,train,VALID,Places/19. House/MVI_3350.MOV,19,House,HOUSE,Places,54
+Places/19. House/MVI_3351.MOV,House,2.32,25.0,1920,1080,INCLUDE,student_signer,67f86aba31963ba2,12827924,train,VALID,Places/19. House/MVI_3351.MOV,19,House,HOUSE,Places,58
+Places/19. House/MVI_3352.MOV,House,2.24,25.0,1920,1080,INCLUDE,student_signer,dd4f330a9f179f4f,12325624,val,VALID,Places/19. House/MVI_3352.MOV,19,House,HOUSE,Places,56
+Places/19. House/MVI_3435.MOV,House,2.6,25.0,1920,1080,INCLUDE,student_signer,8a24e4be7dd94265,14232964,test,VALID,Places/19. House/MVI_3435.MOV,19,House,HOUSE,Places,65
+Places/19. House/MVI_3436.MOV,House,2.56,25.0,1920,1080,INCLUDE,student_signer,311938c1b6deea08,14082828,train,VALID,Places/19. House/MVI_3436.MOV,19,House,HOUSE,Places,64
+Places/19. House/MVI_3437.MOV,House,2.68,25.0,1920,1080,INCLUDE,student_signer,361a98ec96c51824,14704088,test,VALID,Places/19. House/MVI_3437.MOV,19,House,HOUSE,Places,67
+Places/19. House/MVI_3438.MOV,House,2.32,25.0,1920,1080,INCLUDE,student_signer,4578cabbab2fd68e,12656516,train,VALID,Places/19. House/MVI_3438.MOV,19,House,HOUSE,Places,58
+Places/19. House/MVI_3513.MOV,House,2.12,25.0,1920,1080,INCLUDE,student_signer,3f61ee8cbe345a52,11878620,train,VALID,Places/19. House/MVI_3513.MOV,19,House,HOUSE,Places,53
+Places/19. House/MVI_3514.MOV,House,1.92,25.0,1920,1080,INCLUDE,student_signer,57126683d68bd70d,10604240,test,VALID,Places/19. House/MVI_3514.MOV,19,House,HOUSE,Places,48
+Places/19. House/MVI_3515.MOV,House,1.8,25.0,1920,1080,INCLUDE,student_signer,e30c1e892ea2d8b8,9860476,train,VALID,Places/19. House/MVI_3515.MOV,19,House,HOUSE,Places,45
+Places/19. House/MVI_3516.MOV,House,1.92,25.0,1920,1080,INCLUDE,student_signer,41e74db2f2a003f5,10598160,train,VALID,Places/19. House/MVI_3516.MOV,19,House,HOUSE,Places,48
+Places/19. House/MVI_3593.MOV,House,2.52,25.0,1920,1080,INCLUDE,student_signer,d67dc5624021213b,14008792,train,VALID,Places/19. House/MVI_3593.MOV,19,House,HOUSE,Places,63
+Places/19. House/MVI_3594.MOV,House,2.28,25.0,1920,1080,INCLUDE,student_signer,c7f3c7c79fb596e5,12505672,val,VALID,Places/19. House/MVI_3594.MOV,19,House,HOUSE,Places,57
+Places/19. House/MVI_3595.MOV,House,2.32,25.0,1920,1080,INCLUDE,student_signer,2375ae95ab2da237,12748360,train,VALID,Places/19. House/MVI_3595.MOV,19,House,HOUSE,Places,58
+Places/19. House/MVI_3596.MOV,House,2.16,25.0,1920,1080,INCLUDE,student_signer,397c4958064f3569,11896228,train,VALID,Places/19. House/MVI_3596.MOV,19,House,HOUSE,Places,54
+Places/24. School/MVI_3290.MOV,School,2.88,25.0,1920,1080,INCLUDE,student_signer,2ca46480e244483c,15877328,train,VALID,Places/24. School/MVI_3290.MOV,20,School,SCHOOL,Places,72
+Places/24. School/MVI_3291.MOV,School,2.76,25.0,1920,1080,INCLUDE,student_signer,8513135f47eb788d,15445140,train,VALID,Places/24. School/MVI_3291.MOV,20,School,SCHOOL,Places,69
+Places/24. School/MVI_3292.MOV,School,2.6,25.0,1920,1080,INCLUDE,student_signer,aa965ecfe3dba677,14294756,test,VALID,Places/24. School/MVI_3292.MOV,20,School,SCHOOL,Places,65
+Places/24. School/MVI_3293.MOV,School,2.88,25.0,1920,1080,INCLUDE,student_signer,e144da52fd3c5409,16104816,train,VALID,Places/24. School/MVI_3293.MOV,20,School,SCHOOL,Places,72
+Places/24. School/MVI_3371.MOV,School,3.0,25.0,1920,1080,INCLUDE,student_signer,9ad7c964b652b391,16807520,train,VALID,Places/24. School/MVI_3371.MOV,20,School,SCHOOL,Places,75
+Places/24. School/MVI_3372.MOV,School,2.44,25.0,1920,1080,INCLUDE,student_signer,1ef40e890d8a8dac,13612056,train,VALID,Places/24. School/MVI_3372.MOV,20,School,SCHOOL,Places,61
+Places/24. School/MVI_3373.MOV,School,2.64,25.0,1920,1080,INCLUDE,student_signer,a20b7ab9fca3b0f2,14778512,val,VALID,Places/24. School/MVI_3373.MOV,20,School,SCHOOL,Places,66
+Places/24. School/MVI_3374.MOV,School,2.64,25.0,1920,1080,INCLUDE,student_signer,b402c9fd803968af,14711084,train,VALID,Places/24. School/MVI_3374.MOV,20,School,SCHOOL,Places,66
+Places/24. School/MVI_3456.MOV,School,1.88,25.0,1920,1080,INCLUDE,student_signer,eb50a613db4e1a53,9941108,train,VALID,Places/24. School/MVI_3456.MOV,20,School,SCHOOL,Places,47
+Places/24. School/MVI_3457.MOV,School,2.04,25.0,1920,1080,INCLUDE,student_signer,57d7884b9460dc8b,10886604,val,VALID,Places/24. School/MVI_3457.MOV,20,School,SCHOOL,Places,51
+Places/24. School/MVI_3458.MOV,School,2.2,25.0,1920,1080,INCLUDE,student_signer,0ec85741a4524f50,11895100,train,VALID,Places/24. School/MVI_3458.MOV,20,School,SCHOOL,Places,55
+Places/24. School/MVI_3459.MOV,School,2.24,25.0,1920,1080,INCLUDE,student_signer,ca269e2a5f150abb,12081540,train,VALID,Places/24. School/MVI_3459.MOV,20,School,SCHOOL,Places,56
+Places/24. School/MVI_3535.MOV,School,2.2,25.0,1920,1080,INCLUDE,student_signer,ab2fd6bc48ac00b2,12368112,train,VALID,Places/24. School/MVI_3535.MOV,20,School,SCHOOL,Places,55
+Places/24. School/MVI_3536.MOV,School,2.12,25.0,1920,1080,INCLUDE,student_signer,72699551b0d7c522,11838632,test,VALID,Places/24. School/MVI_3536.MOV,20,School,SCHOOL,Places,53
+Places/24. School/MVI_3537.MOV,School,1.72,25.0,1920,1080,INCLUDE,student_signer,1caddf518c778a45,9443196,test,VALID,Places/24. School/MVI_3537.MOV,20,School,SCHOOL,Places,43
+Places/24. School/MVI_3538.MOV,School,2.24,25.0,1920,1080,INCLUDE,student_signer,15257a6119450265,12509532,train,VALID,Places/24. School/MVI_3538.MOV,20,School,SCHOOL,Places,56
+Places/24. School/MVI_3614.MOV,School,2.24,25.0,1920,1080,INCLUDE,student_signer,b850d6599e6ba581,12572060,train,VALID,Places/24. School/MVI_3614.MOV,20,School,SCHOOL,Places,56
+Places/24. School/MVI_3615.MOV,School,2.2,25.0,1920,1080,INCLUDE,student_signer,e262e474c7c7ab94,12185416,test,VALID,Places/24. School/MVI_3615.MOV,20,School,SCHOOL,Places,55
+Places/24. School/MVI_3616.MOV,School,1.84,25.0,1920,1080,INCLUDE,student_signer,92f5435fabd38096,10095348,train,VALID,Places/24. School/MVI_3616.MOV,20,School,SCHOOL,Places,46
+Places/24. School/MVI_3617.MOV,School,1.96,25.0,1920,1080,INCLUDE,student_signer,1c0089fb104da58b,10835292,train,VALID,Places/24. School/MVI_3617.MOV,20,School,SCHOOL,Places,49
+Places/30. Hospital/MVI_3315.MOV,Hospital,3.24,25.0,1920,1080,INCLUDE,student_signer,55f6fd0e485fb651,18346948,train,VALID,Places/30. Hospital/MVI_3315.MOV,21,Hospital,HOSPITAL,Places,81
+Places/30. Hospital/MVI_3316.MOV,Hospital,3.0,25.0,1920,1080,INCLUDE,student_signer,15dbff349c5038a8,17055952,train,VALID,Places/30. Hospital/MVI_3316.MOV,21,Hospital,HOSPITAL,Places,75
+Places/30. Hospital/MVI_3317.MOV,Hospital,2.84,25.0,1920,1080,INCLUDE,student_signer,c84b49192152db29,16081780,train,VALID,Places/30. Hospital/MVI_3317.MOV,21,Hospital,HOSPITAL,Places,71
+Places/30. Hospital/MVI_3318.MOV,Hospital,2.88,25.0,1920,1080,INCLUDE,student_signer,47637e522215f443,16315120,train,VALID,Places/30. Hospital/MVI_3318.MOV,21,Hospital,HOSPITAL,Places,72
+Places/30. Hospital/MVI_3397.MOV,Hospital,3.12,25.0,1920,1080,INCLUDE,student_signer,9e8f090d85b85f18,17575444,train,VALID,Places/30. Hospital/MVI_3397.MOV,21,Hospital,HOSPITAL,Places,78
+Places/30. Hospital/MVI_3398.MOV,Hospital,2.8,25.0,1920,1080,INCLUDE,student_signer,17dd329aa75035dd,15743076,train,VALID,Places/30. Hospital/MVI_3398.MOV,21,Hospital,HOSPITAL,Places,70
+Places/30. Hospital/MVI_3399.MOV,Hospital,2.6,25.0,1920,1080,INCLUDE,student_signer,798a1351b7c8d5e5,14692024,train,VALID,Places/30. Hospital/MVI_3399.MOV,21,Hospital,HOSPITAL,Places,65
+Places/30. Hospital/MVI_3400.MOV,Hospital,2.84,25.0,1920,1080,INCLUDE,student_signer,d573a8650c9ce748,15903872,train,VALID,Places/30. Hospital/MVI_3400.MOV,21,Hospital,HOSPITAL,Places,71
+Places/30. Hospital/MVI_3480.MOV,Hospital,2.64,25.0,1920,1080,INCLUDE,student_signer,3c84ce0f31fde795,14143252,train,VALID,Places/30. Hospital/MVI_3480.MOV,21,Hospital,HOSPITAL,Places,66
+Places/30. Hospital/MVI_3481.MOV,Hospital,2.76,25.0,1920,1080,INCLUDE,student_signer,3071d1e621620ce1,14774332,test,VALID,Places/30. Hospital/MVI_3481.MOV,21,Hospital,HOSPITAL,Places,69
+Places/30. Hospital/MVI_3482.MOV,Hospital,2.52,25.0,1920,1080,INCLUDE,student_signer,ae25f0060889bc57,13529432,train,VALID,Places/30. Hospital/MVI_3482.MOV,21,Hospital,HOSPITAL,Places,63
+Places/30. Hospital/MVI_3483.MOV,Hospital,2.44,25.0,1920,1080,INCLUDE,student_signer,c13b83631ea458fb,13047640,test,VALID,Places/30. Hospital/MVI_3483.MOV,21,Hospital,HOSPITAL,Places,61
+Places/30. Hospital/MVI_3560.MOV,Hospital,2.36,25.0,1920,1080,INCLUDE,student_signer,01b6162dcf36c90d,13331084,train,VALID,Places/30. Hospital/MVI_3560.MOV,21,Hospital,HOSPITAL,Places,59
+Places/30. Hospital/MVI_3561.MOV,Hospital,2.24,25.0,1920,1080,INCLUDE,student_signer,81be171bd692a154,12738648,train,VALID,Places/30. Hospital/MVI_3561.MOV,21,Hospital,HOSPITAL,Places,56
+Places/30. Hospital/MVI_3562.MOV,Hospital,2.36,25.0,1920,1080,INCLUDE,student_signer,68aed1dc802803e3,13294712,train,VALID,Places/30. Hospital/MVI_3562.MOV,21,Hospital,HOSPITAL,Places,59
+Places/30. Hospital/MVI_3563.MOV,Hospital,2.6,25.0,1920,1080,INCLUDE,student_signer,86955224843062ba,14862992,val,VALID,Places/30. Hospital/MVI_3563.MOV,21,Hospital,HOSPITAL,Places,65
+Places/30. Hospital/MVI_3638.MOV,Hospital,2.6,25.0,1920,1080,INCLUDE,student_signer,2d3cb828bdd585b2,14527072,train,VALID,Places/30. Hospital/MVI_3638.MOV,21,Hospital,HOSPITAL,Places,65
+Places/30. Hospital/MVI_3639.MOV,Hospital,2.16,25.0,1920,1080,INCLUDE,student_signer,30c27c3ddf0dd5f2,11929236,test,VALID,Places/30. Hospital/MVI_3639.MOV,21,Hospital,HOSPITAL,Places,54
+Places/30. Hospital/MVI_3640.MOV,Hospital,2.24,25.0,1920,1080,INCLUDE,student_signer,d4c0bd2fbec35c49,12533360,test,VALID,Places/30. Hospital/MVI_3640.MOV,21,Hospital,HOSPITAL,Places,56
+Places/30. Hospital/MVI_3641.MOV,Hospital,2.32,25.0,1920,1080,INCLUDE,student_signer,b145ee656b79e323,12617656,train,VALID,Places/30. Hospital/MVI_3641.MOV,21,Hospital,HOSPITAL,Places,58
+Pronouns/40. I/MVI_0001.MOV,I,2.64,25.0,1920,1080,INCLUDE,student_signer,b94228be1d4bb7c8,14578904,test,VALID,Pronouns/40. I/MVI_0001.MOV,5,I,I,Pronouns,66
+Pronouns/40. I/MVI_0002.MOV,I,3.56,25.0,1920,1080,INCLUDE,student_signer,a285ab4301863e65,20061556,test,VALID,Pronouns/40. I/MVI_0002.MOV,5,I,I,Pronouns,89
+Pronouns/40. I/MVI_0003.MOV,I,2.08,25.0,1920,1080,INCLUDE,student_signer,c6f0bea1a2b6bf0b,11685924,train,VALID,Pronouns/40. I/MVI_0003.MOV,5,I,I,Pronouns,52
+Pronouns/40. I/MVI_0012.MOV,I,1.8,25.0,1920,1080,INCLUDE,student_signer,1108102ea6155c18,9956468,train,VALID,Pronouns/40. I/MVI_0012.MOV,5,I,I,Pronouns,45
+Pronouns/40. I/MVI_0013.MOV,I,1.72,25.0,1920,1080,INCLUDE,student_signer,bcaebb456adf0b22,9554464,val,VALID,Pronouns/40. I/MVI_0013.MOV,5,I,I,Pronouns,43
+Pronouns/40. I/MVI_0014.MOV,I,1.8,25.0,1920,1080,INCLUDE,student_signer,b097ccc5fa0e0d06,10015628,train,VALID,Pronouns/40. I/MVI_0014.MOV,5,I,I,Pronouns,45
+Pronouns/40. I/MVI_0064.MOV,I,2.6,25.0,1920,1080,INCLUDE,student_signer,9dab7a20a6fb9574,14382612,train,VALID,Pronouns/40. I/MVI_0064.MOV,5,I,I,Pronouns,65
+Pronouns/40. I/MVI_0065.MOV,I,2.84,25.0,1920,1080,INCLUDE,student_signer,2846c6c0029a8ce2,15962856,test,VALID,Pronouns/40. I/MVI_0065.MOV,5,I,I,Pronouns,71
+Pronouns/40. I/MVI_0066.MOV,I,2.6,25.0,1920,1080,INCLUDE,student_signer,617db0d67e808a56,14462284,val,VALID,Pronouns/40. I/MVI_0066.MOV,5,I,I,Pronouns,65
+Pronouns/40. I/MVI_9878.MOV,I,1.92,25.0,1920,1080,INCLUDE,student_signer,b5070d21718fb17e,10635184,train,VALID,Pronouns/40. I/MVI_9878.MOV,5,I,I,Pronouns,48
+Pronouns/40. I/MVI_9879.MOV,I,2.12,25.0,1920,1080,INCLUDE,student_signer,0bbd8e23d42aa345,11696108,train,VALID,Pronouns/40. I/MVI_9879.MOV,5,I,I,Pronouns,53
+Pronouns/40. I/MVI_9880.MOV,I,2.16,25.0,1920,1080,INCLUDE,student_signer,59a7ace2a3e25072,11924548,train,VALID,Pronouns/40. I/MVI_9880.MOV,5,I,I,Pronouns,54
+Pronouns/40. I/MVI_9881.MOV,I,2.0,25.0,1920,1080,INCLUDE,student_signer,5404b53cb0ebfa9c,10934360,train,VALID,Pronouns/40. I/MVI_9881.MOV,5,I,I,Pronouns,50
+Pronouns/40. I/MVI_9918.MOV,I,3.32,25.0,1920,1080,INCLUDE,student_signer,0af8cceffa3802c2,18066204,train,VALID,Pronouns/40. I/MVI_9918.MOV,5,I,I,Pronouns,83
+Pronouns/40. I/MVI_9919.MOV,I,3.24,25.0,1920,1080,INCLUDE,student_signer,aac07e675682dd95,17563676,train,VALID,Pronouns/40. I/MVI_9919.MOV,5,I,I,Pronouns,81
+Pronouns/40. I/MVI_9920.MOV,I,3.2,25.0,1920,1080,INCLUDE,student_signer,cb48590574fc4744,17267244,test,VALID,Pronouns/40. I/MVI_9920.MOV,5,I,I,Pronouns,80
+Pronouns/40. I/MVI_9922.MOV,I,2.72,25.0,1920,1080,INCLUDE,student_signer,4a5b5b55bb88e1cb,14662612,train,VALID,Pronouns/40. I/MVI_9922.MOV,5,I,I,Pronouns,68
+Pronouns/40. I/MVI_9957.MOV,I,1.84,25.0,1920,1080,INCLUDE,student_signer,e40e6a9cc32074db,10085964,train,VALID,Pronouns/40. I/MVI_9957.MOV,5,I,I,Pronouns,46
+Pronouns/40. I/MVI_9958.MOV,I,1.88,25.0,1920,1080,INCLUDE,student_signer,833fc7f85255b3e4,10286140,train,VALID,Pronouns/40. I/MVI_9958.MOV,5,I,I,Pronouns,47
+Pronouns/40. I/MVI_9959.MOV,I,2.0,25.0,1920,1080,INCLUDE,student_signer,bd061db5d0a33a2e,11008764,train,VALID,Pronouns/40. I/MVI_9959.MOV,5,I,I,Pronouns,50
+Pronouns/40. I/MVI_9995.MOV,I,2.96,25.0,1920,1080,INCLUDE,student_signer,427fd4b9459d78b3,16712744,train,VALID,Pronouns/40. I/MVI_9995.MOV,5,I,I,Pronouns,74
+Pronouns/41. you/MVI_0015.MOV,You,1.84,25.0,1920,1080,INCLUDE,student_signer,d8db980256fdc226,10428072,train,VALID,Pronouns/41. you/MVI_0015.MOV,6,You,YOU,Pronouns,46
+Pronouns/41. you/MVI_0016.MOV,You,2.24,25.0,1920,1080,INCLUDE,student_signer,23674748c0e85bb4,12739724,train,VALID,Pronouns/41. you/MVI_0016.MOV,6,You,YOU,Pronouns,56
+Pronouns/41. you/MVI_0017.MOV,You,1.92,25.0,1920,1080,INCLUDE,student_signer,3ce293a0466fc1c1,10870288,test,VALID,Pronouns/41. you/MVI_0017.MOV,6,You,YOU,Pronouns,48
+Pronouns/41. you/MVI_0067.MOV,You,2.52,25.0,1920,1080,INCLUDE,student_signer,cc66cf22cb3ae7f3,13966916,train,VALID,Pronouns/41. you/MVI_0067.MOV,6,You,YOU,Pronouns,63
+Pronouns/41. you/MVI_0068.MOV,You,2.52,25.0,1920,1080,INCLUDE,student_signer,6158fc348bd7b440,14172928,val,VALID,Pronouns/41. you/MVI_0068.MOV,6,You,YOU,Pronouns,63
+Pronouns/41. you/MVI_0069.MOV,You,2.56,25.0,1920,1080,INCLUDE,student_signer,e55e3272506f72a0,14185436,train,VALID,Pronouns/41. you/MVI_0069.MOV,6,You,YOU,Pronouns,64
+Pronouns/41. you/MVI_9885.MOV,You,1.68,25.0,1920,1080,INCLUDE,student_signer,d452d2746bd7f76d,9240360,train,VALID,Pronouns/41. you/MVI_9885.MOV,6,You,YOU,Pronouns,42
+Pronouns/41. you/MVI_9886.MOV,You,1.8,25.0,1920,1080,INCLUDE,student_signer,73da814afdd2d4fd,9840232,test,VALID,Pronouns/41. you/MVI_9886.MOV,6,You,YOU,Pronouns,45
+Pronouns/41. you/MVI_9887.MOV,You,1.84,25.0,1920,1080,INCLUDE,student_signer,02e5ae25a6fd5263,10097092,train,VALID,Pronouns/41. you/MVI_9887.MOV,6,You,YOU,Pronouns,46
+Pronouns/41. you/MVI_9888.MOV,You,1.56,25.0,1920,1080,INCLUDE,student_signer,b062acedaa0361e6,8587340,train,VALID,Pronouns/41. you/MVI_9888.MOV,6,You,YOU,Pronouns,39
+Pronouns/41. you/MVI_9923.MOV,You,2.72,25.0,1920,1080,INCLUDE,student_signer,cbccb73a905b47f8,14619372,test,VALID,Pronouns/41. you/MVI_9923.MOV,6,You,YOU,Pronouns,68
+Pronouns/41. you/MVI_9924.MOV,You,3.68,25.0,1920,1080,INCLUDE,student_signer,8b6ef905a9263f83,19817512,test,VALID,Pronouns/41. you/MVI_9924.MOV,6,You,YOU,Pronouns,92
+Pronouns/41. you/MVI_9925.MOV,You,3.32,25.0,1920,1080,INCLUDE,student_signer,529eb49912db9e62,17894896,val,VALID,Pronouns/41. you/MVI_9925.MOV,6,You,YOU,Pronouns,83
+Pronouns/41. you/MVI_9926.MOV,You,3.52,25.0,1920,1080,INCLUDE,student_signer,1c82bcbda44f8a22,19273120,train,VALID,Pronouns/41. you/MVI_9926.MOV,6,You,YOU,Pronouns,88
+Pronouns/41. you/MVI_9960.MOV,You,1.92,25.0,1920,1080,INCLUDE,student_signer,a66c43d80e9fbf78,10438032,train,VALID,Pronouns/41. you/MVI_9960.MOV,6,You,YOU,Pronouns,48
+Pronouns/41. you/MVI_9961.MOV,You,1.92,25.0,1920,1080,INCLUDE,student_signer,8789bb0906574cdf,10458992,train,VALID,Pronouns/41. you/MVI_9961.MOV,6,You,YOU,Pronouns,48
+Pronouns/41. you/MVI_9962.MOV,You,1.72,25.0,1920,1080,INCLUDE,student_signer,62f6f6981f24d61a,9321768,train,VALID,Pronouns/41. you/MVI_9962.MOV,6,You,YOU,Pronouns,43
+Pronouns/41. you/MVI_9996.MOV,You,2.72,25.0,1920,1080,INCLUDE,student_signer,6d0287016dda733e,15279368,train,VALID,Pronouns/41. you/MVI_9996.MOV,6,You,YOU,Pronouns,68
+Pronouns/41. you/MVI_9997.MOV,You,2.56,25.0,1920,1080,INCLUDE,student_signer,70d622c62e0127fd,14365724,train,VALID,Pronouns/41. you/MVI_9997.MOV,6,You,YOU,Pronouns,64
+Pronouns/41. you/MVI_9998.MOV,You,2.76,25.0,1920,1080,INCLUDE,student_signer,59bcd4358b8cd3b6,15247188,train,VALID,Pronouns/41. you/MVI_9998.MOV,6,You,YOU,Pronouns,69
+Pronouns/41. you/MVI_9999.MOV,You,2.84,25.0,1920,1080,INCLUDE,student_signer,a7cc7994b42afe43,15881940,train,VALID,Pronouns/41. you/MVI_9999.MOV,6,You,YOU,Pronouns,71
+Pronouns/42. he/MVI_0005.MOV,He,3.0,25.0,1920,1080,INCLUDE,student_signer,9bf21a1630d3d8f8,16749396,test,VALID,Pronouns/42. he/MVI_0005.MOV,7,He,HE,Pronouns,75
+Pronouns/42. he/MVI_0006.MOV,He,3.16,25.0,1920,1080,INCLUDE,student_signer,4e33904f253c1ddf,17675640,train,VALID,Pronouns/42. he/MVI_0006.MOV,7,He,HE,Pronouns,79
+Pronouns/42. he/MVI_0007.MOV,He,3.0,25.0,1920,1080,INCLUDE,student_signer,0b41ea91d90d89ba,16559928,train,VALID,Pronouns/42. he/MVI_0007.MOV,7,He,HE,Pronouns,75
+Pronouns/42. he/MVI_0008.MOV,He,2.8,25.0,1920,1080,INCLUDE,student_signer,70926d0c8864fda4,15799188,train,VALID,Pronouns/42. he/MVI_0008.MOV,7,He,HE,Pronouns,70
+Pronouns/42. he/MVI_0018.MOV,He,1.68,25.0,1920,1080,INCLUDE,student_signer,3d35429078f32f0e,9519136,test,VALID,Pronouns/42. he/MVI_0018.MOV,7,He,HE,Pronouns,42
+Pronouns/42. he/MVI_0019.MOV,He,2.28,25.0,1920,1080,INCLUDE,student_signer,7bc43052a60b1f12,12954800,train,VALID,Pronouns/42. he/MVI_0019.MOV,7,He,HE,Pronouns,57
+Pronouns/42. he/MVI_0020.MOV,He,2.12,25.0,1920,1080,INCLUDE,student_signer,902be0b95b0f90bf,11878724,test,VALID,Pronouns/42. he/MVI_0020.MOV,7,He,HE,Pronouns,53
+Pronouns/42. he/MVI_0070.MOV,He,2.88,25.0,1920,1080,INCLUDE,student_signer,6ded1486234664a3,16025904,train,VALID,Pronouns/42. he/MVI_0070.MOV,7,He,HE,Pronouns,72
+Pronouns/42. he/MVI_0071.MOV,He,3.12,25.0,1920,1080,INCLUDE,student_signer,973546f67d598783,17439352,val,VALID,Pronouns/42. he/MVI_0071.MOV,7,He,HE,Pronouns,78
+Pronouns/42. he/MVI_0072.MOV,He,3.12,25.0,1920,1080,INCLUDE,student_signer,67c9a1b3e9f24919,17405456,train,VALID,Pronouns/42. he/MVI_0072.MOV,7,He,HE,Pronouns,78
+Pronouns/42. he/MVI_9889.MOV,He,1.96,25.0,1920,1080,INCLUDE,student_signer,f4029db4420a0371,11105452,train,VALID,Pronouns/42. he/MVI_9889.MOV,7,He,HE,Pronouns,49
+Pronouns/42. he/MVI_9890.MOV,He,2.16,25.0,1920,1080,INCLUDE,student_signer,da3cb56b6889c9f7,12268196,train,VALID,Pronouns/42. he/MVI_9890.MOV,7,He,HE,Pronouns,54
+Pronouns/42. he/MVI_9891.MOV,He,2.04,25.0,1920,1080,INCLUDE,student_signer,a7a55537e096ca2d,11667984,train,VALID,Pronouns/42. he/MVI_9891.MOV,7,He,HE,Pronouns,51
+Pronouns/42. he/MVI_9892.MOV,He,2.0,25.0,1920,1080,INCLUDE,student_signer,e6ba7f120bfdbd84,11414220,train,VALID,Pronouns/42. he/MVI_9892.MOV,7,He,HE,Pronouns,50
+Pronouns/42. he/MVI_9927.MOV,He,3.8,25.0,1920,1080,INCLUDE,student_signer,6edf25acfc906d3e,20647816,train,VALID,Pronouns/42. he/MVI_9927.MOV,7,He,HE,Pronouns,95
+Pronouns/42. he/MVI_9928.MOV,He,3.68,25.0,1920,1080,INCLUDE,student_signer,c733252ed74b1865,19938424,train,VALID,Pronouns/42. he/MVI_9928.MOV,7,He,HE,Pronouns,92
+Pronouns/42. he/MVI_9930.MOV,He,3.04,25.0,1920,1080,INCLUDE,student_signer,521c083b85de844c,16854020,train,VALID,Pronouns/42. he/MVI_9930.MOV,7,He,HE,Pronouns,76
+Pronouns/42. he/MVI_9931.MOV,He,3.44,25.0,1920,1080,INCLUDE,student_signer,1763097dbffdd19c,18949340,train,VALID,Pronouns/42. he/MVI_9931.MOV,7,He,HE,Pronouns,86
+Pronouns/42. he/MVI_9963.MOV,He,2.04,25.0,1920,1080,INCLUDE,student_signer,18533aad7e1aecc8,11250300,test,VALID,Pronouns/42. he/MVI_9963.MOV,7,He,HE,Pronouns,51
+Pronouns/42. he/MVI_9964.MOV,He,2.44,25.0,1920,1080,INCLUDE,student_signer,fa47e9d179f2cda3,13464044,val,VALID,Pronouns/42. he/MVI_9964.MOV,7,He,HE,Pronouns,61
+Pronouns/42. he/MVI_9965.MOV,He,2.24,25.0,1920,1080,INCLUDE,student_signer,4e628c2b39d794ee,12329768,train,VALID,Pronouns/42. he/MVI_9965.MOV,7,He,HE,Pronouns,56
+Pronouns/43. she/MVI_0009.MOV,She,2.96,25.0,1920,1080,INCLUDE,student_signer,04329adde95eaca8,16389648,val,VALID,Pronouns/43. she/MVI_0009.MOV,8,She,SHE,Pronouns,74
+Pronouns/43. she/MVI_0010.MOV,She,3.2,25.0,1920,1080,INCLUDE,student_signer,41422a09260213b8,17670616,train,VALID,Pronouns/43. she/MVI_0010.MOV,8,She,SHE,Pronouns,80
+Pronouns/43. she/MVI_0011.MOV,She,3.08,25.0,1920,1080,INCLUDE,student_signer,a6eb2ba13d432e6d,16846996,train,VALID,Pronouns/43. she/MVI_0011.MOV,8,She,SHE,Pronouns,77
+Pronouns/43. she/MVI_0012.MOV,She,3.24,25.0,1920,1080,INCLUDE,student_signer,4e7a7d36b0e4b852,17916036,train,VALID,Pronouns/43. she/MVI_0012.MOV,8,She,SHE,Pronouns,81
+Pronouns/43. she/MVI_0021.MOV,She,1.64,25.0,1920,1080,INCLUDE,student_signer,572fbf80deab0482,9143552,train,VALID,Pronouns/43. she/MVI_0021.MOV,8,She,SHE,Pronouns,41
+Pronouns/43. she/MVI_0022.MOV,She,2.0,25.0,1920,1080,INCLUDE,student_signer,d20c121dfc287eaa,11302388,test,VALID,Pronouns/43. she/MVI_0022.MOV,8,She,SHE,Pronouns,50
+Pronouns/43. she/MVI_0023.MOV,She,2.04,25.0,1920,1080,INCLUDE,student_signer,d22bcc37aa7de904,11497972,test,VALID,Pronouns/43. she/MVI_0023.MOV,8,She,SHE,Pronouns,51
+Pronouns/43. she/MVI_0073.MOV,She,2.96,25.0,1920,1080,INCLUDE,student_signer,197014e84f8f1e6b,16634620,train,VALID,Pronouns/43. she/MVI_0073.MOV,8,She,SHE,Pronouns,74
+Pronouns/43. she/MVI_0074.MOV,She,2.88,25.0,1920,1080,INCLUDE,student_signer,94d86e98fc875c4c,16011888,train,VALID,Pronouns/43. she/MVI_0074.MOV,8,She,SHE,Pronouns,72
+Pronouns/43. she/MVI_0075.MOV,She,2.72,25.0,1920,1080,INCLUDE,student_signer,7355dfd705c7ae8c,14970328,train,VALID,Pronouns/43. she/MVI_0075.MOV,8,She,SHE,Pronouns,68
+Pronouns/43. she/MVI_9893.MOV,She,1.92,25.0,1920,1080,INCLUDE,student_signer,210ac157479dd4d1,10868368,train,VALID,Pronouns/43. she/MVI_9893.MOV,8,She,SHE,Pronouns,48
+Pronouns/43. she/MVI_9894.MOV,She,1.96,25.0,1920,1080,INCLUDE,student_signer,7a44a1a011102d89,11170016,train,VALID,Pronouns/43. she/MVI_9894.MOV,8,She,SHE,Pronouns,49
+Pronouns/43. she/MVI_9895.MOV,She,2.16,25.0,1920,1080,INCLUDE,student_signer,8da0351eb94f2553,12269592,train,VALID,Pronouns/43. she/MVI_9895.MOV,8,She,SHE,Pronouns,54
+Pronouns/43. she/MVI_9896.MOV,She,2.04,25.0,1920,1080,INCLUDE,student_signer,13b6fd47cec3c694,11483204,val,VALID,Pronouns/43. she/MVI_9896.MOV,8,She,SHE,Pronouns,51
+Pronouns/43. she/MVI_9932.MOV,She,4.36,25.0,1920,1080,INCLUDE,student_signer,62fe6568330c6fcf,23786232,train,VALID,Pronouns/43. she/MVI_9932.MOV,8,She,SHE,Pronouns,109
+Pronouns/43. she/MVI_9933.MOV,She,3.76,25.0,1920,1080,INCLUDE,student_signer,429c9b1199dc20b5,20516212,test,VALID,Pronouns/43. she/MVI_9933.MOV,8,She,SHE,Pronouns,94
+Pronouns/43. she/MVI_9934.MOV,She,3.52,25.0,1920,1080,INCLUDE,student_signer,15eed9f7cacaaf57,19123328,train,VALID,Pronouns/43. she/MVI_9934.MOV,8,She,SHE,Pronouns,88
+Pronouns/43. she/MVI_9935.MOV,She,3.88,25.0,1920,1080,INCLUDE,student_signer,8488bebac9557531,21203936,train,VALID,Pronouns/43. she/MVI_9935.MOV,8,She,SHE,Pronouns,97
+Pronouns/43. she/MVI_9966.MOV,She,1.92,25.0,1920,1080,INCLUDE,student_signer,c191b21b32615cc4,10466800,train,VALID,Pronouns/43. she/MVI_9966.MOV,8,She,SHE,Pronouns,48
+Pronouns/43. she/MVI_9967.MOV,She,2.04,25.0,1920,1080,INCLUDE,student_signer,de3859c6fdbe9bd6,11180128,train,VALID,Pronouns/43. she/MVI_9967.MOV,8,She,SHE,Pronouns,51
+Pronouns/43. she/MVI_9968.MOV,She,2.16,25.0,1920,1080,INCLUDE,student_signer,7904ddf3e0521483,11843768,test,VALID,Pronouns/43. she/MVI_9968.MOV,8,She,SHE,Pronouns,54
+Pronouns/45. we/MVI_0017.MOV,We,3.32,25.0,1920,1080,INCLUDE,student_signer,ed9a88225f10cfbf,18483512,train,VALID,Pronouns/45. we/MVI_0017.MOV,9,We,WE,Pronouns,83
+Pronouns/45. we/MVI_0018.MOV,We,3.24,25.0,1920,1080,INCLUDE,student_signer,2618bdb38af5f8f9,18103388,test,VALID,Pronouns/45. we/MVI_0018.MOV,9,We,WE,Pronouns,81
+Pronouns/45. we/MVI_0019.MOV,We,3.32,25.0,1920,1080,INCLUDE,student_signer,77ada928257d02fd,18491404,train,VALID,Pronouns/45. we/MVI_0019.MOV,9,We,WE,Pronouns,83
+Pronouns/45. we/MVI_0020.MOV,We,3.16,25.0,1920,1080,INCLUDE,student_signer,1a937fd7ca16694b,17629664,val,VALID,Pronouns/45. we/MVI_0020.MOV,9,We,WE,Pronouns,79
+Pronouns/45. we/MVI_0027.MOV,We,2.04,25.0,1920,1080,INCLUDE,student_signer,a453a3ec79144cd1,11526160,train,VALID,Pronouns/45. we/MVI_0027.MOV,9,We,WE,Pronouns,51
+Pronouns/45. we/MVI_0028.MOV,We,2.28,25.0,1920,1080,INCLUDE,student_signer,b4bd46414a934f9f,12858108,train,VALID,Pronouns/45. we/MVI_0028.MOV,9,We,WE,Pronouns,57
+Pronouns/45. we/MVI_0029.MOV,We,2.48,25.0,1920,1080,INCLUDE,student_signer,f346ba131b892d6a,14049044,test,VALID,Pronouns/45. we/MVI_0029.MOV,9,We,WE,Pronouns,62
+Pronouns/45. we/MVI_0079.MOV,We,2.88,25.0,1920,1080,INCLUDE,student_signer,72e95ab6eb3ddf6c,16195504,test,VALID,Pronouns/45. we/MVI_0079.MOV,9,We,WE,Pronouns,72
+Pronouns/45. we/MVI_0080.MOV,We,2.92,25.0,1920,1080,INCLUDE,student_signer,1a20f3c14d58529f,16514764,train,VALID,Pronouns/45. we/MVI_0080.MOV,9,We,WE,Pronouns,73
+Pronouns/45. we/MVI_0081.MOV,We,3.04,25.0,1920,1080,INCLUDE,student_signer,e3458b3a96e99e34,17413344,train,VALID,Pronouns/45. we/MVI_0081.MOV,9,We,WE,Pronouns,76
+Pronouns/45. we/MVI_9901.MOV,We,1.88,25.0,1920,1080,INCLUDE,student_signer,afe34e1d4ac631e0,10369052,train,VALID,Pronouns/45. we/MVI_9901.MOV,9,We,WE,Pronouns,47
+Pronouns/45. we/MVI_9902.MOV,We,2.16,25.0,1920,1080,INCLUDE,student_signer,a4625093e26756f2,11941448,train,VALID,Pronouns/45. we/MVI_9902.MOV,9,We,WE,Pronouns,54
+Pronouns/45. we/MVI_9903.MOV,We,2.16,25.0,1920,1080,INCLUDE,student_signer,fa8919b3b3901874,11871912,train,VALID,Pronouns/45. we/MVI_9903.MOV,9,We,WE,Pronouns,54
+Pronouns/45. we/MVI_9904.MOV,We,2.28,25.0,1920,1080,INCLUDE,student_signer,659574621fff7bcb,12543064,train,VALID,Pronouns/45. we/MVI_9904.MOV,9,We,WE,Pronouns,57
+Pronouns/45. we/MVI_9940.MOV,We,3.08,25.0,1920,1080,INCLUDE,student_signer,f4a9e7ece636a7e6,16805032,train,VALID,Pronouns/45. we/MVI_9940.MOV,9,We,WE,Pronouns,77
+Pronouns/45. we/MVI_9941.MOV,We,3.32,25.0,1920,1080,INCLUDE,student_signer,b16c2ea02f2057a5,18140248,test,VALID,Pronouns/45. we/MVI_9941.MOV,9,We,WE,Pronouns,83
+Pronouns/45. we/MVI_9942.MOV,We,3.12,25.0,1920,1080,INCLUDE,student_signer,266e8b749773425d,17033936,train,VALID,Pronouns/45. we/MVI_9942.MOV,9,We,WE,Pronouns,78
+Pronouns/45. we/MVI_9943.MOV,We,3.56,25.0,1920,1080,INCLUDE,student_signer,96118b778fdefd2f,19457192,train,VALID,Pronouns/45. we/MVI_9943.MOV,9,We,WE,Pronouns,89
+Pronouns/45. we/MVI_9972.MOV,We,2.12,25.0,1920,1080,INCLUDE,student_signer,d7b72ceca3a14d4c,11581144,train,VALID,Pronouns/45. we/MVI_9972.MOV,9,We,WE,Pronouns,53
+Pronouns/45. we/MVI_9973.MOV,We,1.84,25.0,1920,1080,INCLUDE,student_signer,b1efebf5ab61929c,9984516,val,VALID,Pronouns/45. we/MVI_9973.MOV,9,We,WE,Pronouns,46
+Pronouns/45. we/MVI_9974.MOV,We,1.92,25.0,1920,1080,INCLUDE,student_signer,7eeb218f5f538622,10432336,train,VALID,Pronouns/45. we/MVI_9974.MOV,9,We,WE,Pronouns,48

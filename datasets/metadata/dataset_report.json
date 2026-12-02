@@ -1,0 +1,325 @@
+{
+  "project": "SignBridge AI",
+  "milestone": "Milestone 2: Dataset Acquisition & Health Verification",
+  "generated_at": "2026-11-22T11:46:28+05:30",
+  "dataset_name": "INCLUDE (Pilot 25 Subset)",
+  "summary": {
+    "total_files": 498,
+    "total_classes": 25,
+    "valid_files": 498,
+    "corrupt_files": 0,
+    "zero_byte_files": 0,
+    "missing_files": 0,
+    "duplicate_hash_clusters": 0,
+    "total_size_mb": 6370.83,
+    "total_size_gb": 6.22,
+    "total_duration_sec": 1220.88,
+    "avg_duration_sec": 2.45,
+    "min_duration_sec": 1.44,
+    "max_duration_sec": 4.36,
+    "avg_fps": 25.0,
+    "standard_resolution": "1920x1080",
+    "splits_distribution": {
+      "train": 358,
+      "test": 95,
+      "val": 45
+    }
+  },
+  "class_distribution": [
+    {
+      "class_id": 0,
+      "sign_label": "Hello",
+      "category": "Greetings",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.48,
+      "total_size_mb": 273.25
+    },
+    {
+      "class_id": 1,
+      "sign_label": "Thank you",
+      "category": "Greetings",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.56,
+      "total_size_mb": 283.13
+    },
+    {
+      "class_id": 2,
+      "sign_label": "How are you",
+      "category": "Greetings",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 3.19,
+      "total_size_mb": 354.47
+    },
+    {
+      "class_id": 3,
+      "sign_label": "Alright",
+      "category": "Greetings",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.7,
+      "total_size_mb": 298.73
+    },
+    {
+      "class_id": 4,
+      "sign_label": "Good Morning",
+      "category": "Greetings",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.67,
+      "total_size_mb": 295.08
+    },
+    {
+      "class_id": 5,
+      "sign_label": "I",
+      "category": "Pronouns",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.43,
+      "total_size_mb": 268.46
+    },
+    {
+      "class_id": 6,
+      "sign_label": "You",
+      "category": "Pronouns",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.39,
+      "total_size_mb": 263.91
+    },
+    {
+      "class_id": 7,
+      "sign_label": "He",
+      "category": "Pronouns",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.67,
+      "total_size_mb": 297.45
+    },
+    {
+      "class_id": 8,
+      "sign_label": "She",
+      "category": "Pronouns",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.69,
+      "total_size_mb": 297.83
+    },
+    {
+      "class_id": 9,
+      "sign_label": "We",
+      "category": "Pronouns",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.67,
+      "total_size_mb": 297.0
+    },
+    {
+      "class_id": 10,
+      "sign_label": "Father",
+      "category": "People",
+      "total_samples": 20,
+      "train_samples": 14,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.39,
+      "total_size_mb": 248.0
+    },
+    {
+      "class_id": 11,
+      "sign_label": "Mother",
+      "category": "People",
+      "total_samples": 20,
+      "train_samples": 14,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.25,
+      "total_size_mb": 232.12
+    },
+    {
+      "class_id": 12,
+      "sign_label": "Brother",
+      "category": "People",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.43,
+      "total_size_mb": 263.9
+    },
+    {
+      "class_id": 13,
+      "sign_label": "Sister",
+      "category": "People",
+      "total_samples": 20,
+      "train_samples": 14,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.33,
+      "total_size_mb": 240.29
+    },
+    {
+      "class_id": 14,
+      "sign_label": "Happy",
+      "category": "Adjectives",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.12,
+      "total_size_mb": 233.74
+    },
+    {
+      "class_id": 15,
+      "sign_label": "Good",
+      "category": "Adjectives",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.16,
+      "total_size_mb": 239.34
+    },
+    {
+      "class_id": 16,
+      "sign_label": "Bad",
+      "category": "Adjectives",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.04,
+      "total_size_mb": 224.12
+    },
+    {
+      "class_id": 17,
+      "sign_label": "Hot",
+      "category": "Adjectives",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.31,
+      "total_size_mb": 252.23
+    },
+    {
+      "class_id": 18,
+      "sign_label": "Cold",
+      "category": "Adjectives",
+      "total_samples": 20,
+      "train_samples": 15,
+      "val_samples": 1,
+      "test_samples": 4,
+      "avg_duration_sec": 2.23,
+      "total_size_mb": 232.93
+    },
+    {
+      "class_id": 19,
+      "sign_label": "House",
+      "category": "Places",
+      "total_samples": 21,
+      "train_samples": 15,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.4,
+      "total_size_mb": 264.08
+    },
+    {
+      "class_id": 20,
+      "sign_label": "School",
+      "category": "Places",
+      "total_samples": 20,
+      "train_samples": 14,
+      "val_samples": 2,
+      "test_samples": 4,
+      "avg_duration_sec": 2.34,
+      "total_size_mb": 246.32
+    },
+    {
+      "class_id": 21,
+      "sign_label": "Hospital",
+      "category": "Places",
+      "total_samples": 20,
+      "train_samples": 15,
+      "val_samples": 1,
+      "test_samples": 4,
+      "avg_duration_sec": 2.63,
+      "total_size_mb": 279.47
+    },
+    {
+      "class_id": 22,
+      "sign_label": "Teacher",
+      "category": "Jobs",
+      "total_samples": 14,
+      "train_samples": 11,
+      "val_samples": 1,
+      "test_samples": 2,
+      "avg_duration_sec": 2.5,
+      "total_size_mb": 171.61
+    },
+    {
+      "class_id": 23,
+      "sign_label": "Doctor",
+      "category": "Jobs",
+      "total_samples": 14,
+      "train_samples": 11,
+      "val_samples": 1,
+      "test_samples": 2,
+      "avg_duration_sec": 2.34,
+      "total_size_mb": 157.45
+    },
+    {
+      "class_id": 24,
+      "sign_label": "Police",
+      "category": "Jobs",
+      "total_samples": 14,
+      "train_samples": 10,
+      "val_samples": 1,
+      "test_samples": 3,
+      "avg_duration_sec": 2.29,
+      "total_size_mb": 155.93
+    }
+  ],
+  "storage_footprint": {
+    "raw_videos_mb": 6370.83,
+    "raw_videos_gb": 6.22,
+    "processed_landmarks_pilot25_mb": 350.0,
+    "checkpoints_mb": 30.5
+  },
+  "integrity_audit": {
+    "corrupt_files_list": [],
+    "duplicate_hash_clusters": {}
+  },
+  "hardware_compatibility": {
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU (6.0 GB VRAM)",
+    "ram": "16 GB System RAM",
+    "fit_assessment": "PASS \u2014 6.22 GB raw video + 350 MB landmarks easily fits available 50-100 GB SSD storage and 6 GB GPU VRAM."
+  },
+  "limitations_and_caveats": [
+    "Dataset comprises isolated signs recorded in studio/classroom settings; not yet continuous discourse.",
+    "INCLUDE student signers did not have per-signer IDs explicitly annotated in the public metadata.",
+    "Teacher, Doctor, and Police classes have 14 samples each compared to 20-21 samples for other classes; class weighting is advised during training."
+  ]
+}

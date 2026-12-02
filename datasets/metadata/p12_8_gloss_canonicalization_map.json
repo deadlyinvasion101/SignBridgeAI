@@ -1,0 +1,246 @@
+{
+  "policy": "Explicit human-audited alias mapping; raw annotations preserved in isl_gloss_raw; no blind edit-distance merging.",
+  "audit_table": {
+    "CONGRATULATIIONS": {
+      "canonical": [
+        "CONGRATULATIONS"
+      ],
+      "action": "replaced",
+      "rationale": "Spelling typo with doubled 'I' in CSLTR ('congratulations')."
+    },
+    "COFFE": {
+      "canonical": [
+        "COFFEE"
+      ],
+      "action": "replaced",
+      "rationale": "Dropped trailing 'E' in ISLVT SR 44 ('i love black coffee'); aligns with COFFEE in SR 32 & SR 37."
+    },
+    "MARRAIGE": {
+      "canonical": [
+        "MARRIAGE"
+      ],
+      "action": "replaced",
+      "rationale": "Letter transposition typo in ISLVT SR 7 ('Marriage is today')."
+    },
+    "SEPERATE": {
+      "canonical": [
+        "SEPARATE"
+      ],
+      "action": "replaced",
+      "rationale": "Spelling typo ('seperate' -> 'SEPARATE') in ISLVT SR 15."
+    },
+    "TOPINGS": {
+      "canonical": [
+        "TOPPINGS"
+      ],
+      "action": "replaced",
+      "rationale": "Missing 'P' in ISLVT SR 47 ('cheese toppings are good')."
+    },
+    "FURNAC": {
+      "canonical": [
+        "FURNACE"
+      ],
+      "action": "replaced",
+      "rationale": "Truncated word ('furnac') in ISLVT SR 29 ('temperature near furnace is hot')."
+    },
+    "APET": {
+      "canonical": [
+        "PET"
+      ],
+      "action": "replaced",
+      "rationale": "ISLVT SR 69 ('Cat is apet animal'): 'a pet' merged by typo; ISLVT omits article 'a' across corpus (cf. SR 70 'dog pet animal')."
+    },
+    "DONOT": {
+      "canonical": [
+        "DO",
+        "NOT"
+      ],
+      "action": "split",
+      "rationale": "CSLTR missing space in 4 sentences ('DONOT ABUSE HIM', etc.); unifies with 'DO NOT' in 6 other CSLTR sentences. Verified all 27 clips remain CTC-feasible."
+    },
+    "COLLEGESCHOOL": {
+      "canonical": [
+        "COLLEGE",
+        "SCHOOL"
+      ],
+      "action": "split",
+      "rationale": "Folder-name space omission caused fallback English string; official ISL Corpus sign glosses.csv row 92 specifies 'WHICH COLLEGE SCHOOL YOU FROM'."
+    },
+    "EYESCOLOR": {
+      "canonical": [
+        "EYES",
+        "COLOR"
+      ],
+      "action": "split",
+      "rationale": "ISLVT SR 43 missing space ('Black eyes'); unifies COLOR token with ISLVT SR 40, 41, 51."
+    },
+    "(AGE)": {
+      "canonical": [
+        "AGE"
+      ],
+      "action": "normalized_markup",
+      "rationale": "CSLTR 'I (AGE)': stripped annotation placeholder parentheses."
+    },
+    "XXXXXXXX": {
+      "canonical": [
+        "NAME_PLACEHOLDER"
+      ],
+      "action": "replaced",
+      "rationale": "CSLTR 'MY NAME XXXXXXXX': readable de-identified slot token; distinct from 'NAME' so no adjacent repeat is created."
+    },
+    "VITAMIN-MINERAL": {
+      "canonical": [
+        "VITAMIN_MINERAL"
+      ],
+      "action": "normalized_punctuation",
+      "rationale": "ISLVT SR 46: standardized hyphenated compound to alphanumeric/underscore gloss symbol."
+    },
+    "GRANDMOTHER": {
+      "canonical": [
+        "GRANDMOTHER"
+      ],
+      "action": "retained_inspected",
+      "rationale": "Inspected alongside 'GRAND MOTHER' (SR 11/13); preserved without auto-merging because 1-sign vs 2-sign realization was not visually verified."
+    },
+    "DISAPPOINTED": {
+      "canonical": [
+        "DISAPPOINTED"
+      ],
+      "action": "retained_inspected",
+      "rationale": "Inspected spelling variant candidate; standard English spelling is valid."
+    },
+    "PAISA": {
+      "canonical": [
+        "PAISA"
+      ],
+      "action": "retained_inspected",
+      "rationale": "Inspected out-of-English word; valid Indian currency unit signed in ISLVT SR 67."
+    }
+  },
+  "sequence_overrides": {
+    "WHICH COLLEGESCHOOL ARE YOU FROM": {
+      "canonical_gloss": "WHICH COLLEGE SCHOOL YOU FROM",
+      "rationale": "Resolved space-omission mismatch on folder 'which collegeschool are you from' against official ISL Corpus sign glosses.csv ('WHICH COLLEGE SCHOOL YOU FROM')."
+    }
+  },
+  "applied_rules_sample_counts": {
+    "SEPERATE -> SEPARATE": 2,
+    "FURNAC -> FURNACE": 2,
+    "EYESCOLOR -> EYES COLOR": 1,
+    "COFFE -> COFFEE": 2,
+    "VITAMIN-MINERAL -> VITAMIN_MINERAL": 2,
+    "TOPINGS -> TOPPINGS": 2,
+    "APET -> PET": 2,
+    "MARRAIGE -> MARRIAGE": 2,
+    "CONGRATULATIIONS -> CONGRATULATIONS": 7,
+    "DONOT -> DO NOT": 26,
+    "(AGE) -> AGE": 6,
+    "XXXXXXXX -> NAME_PLACEHOLDER": 7,
+    "WHICH COLLEGESCHOOL ARE YOU FROM -> WHICH COLLEGE SCHOOL YOU FROM": 7
+  },
+  "sample_events": [
+    {
+      "rule": "SEPERATE -> SEPARATE",
+      "type": "token_alias",
+      "raw": "SEPERATE",
+      "canonical": "SEPARATE",
+      "action": "replaced",
+      "rationale": "Spelling typo ('seperate' -> 'SEPARATE') in ISLVT SR 15."
+    },
+    {
+      "rule": "FURNAC -> FURNACE",
+      "type": "token_alias",
+      "raw": "FURNAC",
+      "canonical": "FURNACE",
+      "action": "replaced",
+      "rationale": "Truncated word ('furnac') in ISLVT SR 29 ('temperature near furnace is hot')."
+    },
+    {
+      "rule": "EYESCOLOR -> EYES COLOR",
+      "type": "token_alias",
+      "raw": "EYESCOLOR",
+      "canonical": "EYES COLOR",
+      "action": "split",
+      "rationale": "ISLVT SR 43 missing space ('Black eyes'); unifies COLOR token with ISLVT SR 40, 41, 51."
+    },
+    {
+      "rule": "COFFE -> COFFEE",
+      "type": "token_alias",
+      "raw": "COFFE",
+      "canonical": "COFFEE",
+      "action": "replaced",
+      "rationale": "Dropped trailing 'E' in ISLVT SR 44 ('i love black coffee'); aligns with COFFEE in SR 32 & SR 37."
+    },
+    {
+      "rule": "VITAMIN-MINERAL -> VITAMIN_MINERAL",
+      "type": "token_alias",
+      "raw": "VITAMIN-MINERAL",
+      "canonical": "VITAMIN_MINERAL",
+      "action": "normalized_punctuation",
+      "rationale": "ISLVT SR 46: standardized hyphenated compound to alphanumeric/underscore gloss symbol."
+    },
+    {
+      "rule": "TOPINGS -> TOPPINGS",
+      "type": "token_alias",
+      "raw": "TOPINGS",
+      "canonical": "TOPPINGS",
+      "action": "replaced",
+      "rationale": "Missing 'P' in ISLVT SR 47 ('cheese toppings are good')."
+    },
+    {
+      "rule": "APET -> PET",
+      "type": "token_alias",
+      "raw": "APET",
+      "canonical": "PET",
+      "action": "replaced",
+      "rationale": "ISLVT SR 69 ('Cat is apet animal'): 'a pet' merged by typo; ISLVT omits article 'a' across corpus (cf. SR 70 'dog pet animal')."
+    },
+    {
+      "rule": "MARRAIGE -> MARRIAGE",
+      "type": "token_alias",
+      "raw": "MARRAIGE",
+      "canonical": "MARRIAGE",
+      "action": "replaced",
+      "rationale": "Letter transposition typo in ISLVT SR 7 ('Marriage is today')."
+    },
+    {
+      "rule": "CONGRATULATIIONS -> CONGRATULATIONS",
+      "type": "token_alias",
+      "raw": "CONGRATULATIIONS",
+      "canonical": "CONGRATULATIONS",
+      "action": "replaced",
+      "rationale": "Spelling typo with doubled 'I' in CSLTR ('congratulations')."
+    },
+    {
+      "rule": "DONOT -> DO NOT",
+      "type": "token_alias",
+      "raw": "DONOT",
+      "canonical": "DO NOT",
+      "action": "split",
+      "rationale": "CSLTR missing space in 4 sentences ('DONOT ABUSE HIM', etc.); unifies with 'DO NOT' in 6 other CSLTR sentences. Verified all 27 clips remain CTC-feasible."
+    },
+    {
+      "rule": "(AGE) -> AGE",
+      "type": "token_alias",
+      "raw": "(AGE)",
+      "canonical": "AGE",
+      "action": "normalized_markup",
+      "rationale": "CSLTR 'I (AGE)': stripped annotation placeholder parentheses."
+    },
+    {
+      "rule": "XXXXXXXX -> NAME_PLACEHOLDER",
+      "type": "token_alias",
+      "raw": "XXXXXXXX",
+      "canonical": "NAME_PLACEHOLDER",
+      "action": "replaced",
+      "rationale": "CSLTR 'MY NAME XXXXXXXX': readable de-identified slot token; distinct from 'NAME' so no adjacent repeat is created."
+    },
+    {
+      "rule": "WHICH COLLEGESCHOOL ARE YOU FROM -> WHICH COLLEGE SCHOOL YOU FROM",
+      "type": "sequence_override",
+      "raw": "WHICH COLLEGESCHOOL ARE YOU FROM",
+      "canonical": "WHICH COLLEGE SCHOOL YOU FROM",
+      "rationale": "Resolved space-omission mismatch on folder 'which collegeschool are you from' against official ISL Corpus sign glosses.csv ('WHICH COLLEGE SCHOOL YOU FROM')."
+    }
+  ]
+}

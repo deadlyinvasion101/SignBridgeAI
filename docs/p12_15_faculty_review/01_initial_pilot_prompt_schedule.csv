@@ -1,0 +1,26 @@
+prompt_id,prompt_text,communication_category,complexity_level,expected_annotation_review,recording_status,native_signer_validation_status
+P01,Hello how are you today?,Greetings and introductions,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P02,My name is ____ and I live in ____.,Greetings and introductions,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P04,Could you please sign slower because I am still learning?,Greetings and introductions,multi_clause,priority_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P06,He is my elder brother and she is my friend.,Pronouns and people,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P08,We are waiting for my teacher because she has the books.,Pronouns and people,multi_clause,priority_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P11,I wake up at six o'clock every morning.,Daily activities,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P12,Please turn off the light before you sleep.,Daily activities,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P13,"After finishing my work I wash my hands and eat dinner.",Daily activities,multi_clause,priority_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P16,I am hungry please give me some food.,Food and family,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P19,My grandfather likes hot tea without sugar every evening.,Food and family,multi_clause,priority_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P21,Where is the nearest railway station?,Directions and travel,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P23,"Go straight turn left at the traffic signal and you will see the bank.",Directions and travel,multi_clause,priority_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P24,How long does it take to reach the airport by bus?,Directions and travel,multi_clause,priority_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P26,Which college or school do you study in?,Education and campus life,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P27,I am sitting in the classroom right now.,Education and campus life,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P28,Can you repeat that explanation because I did not understand?,Education and campus life,multi_clause,priority_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P31,I have fever and headache since yesterday night.,Healthcare and everyday needs,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P33,Take this medicine twice a day after eating food.,Healthcare and everyday needs,multi_clause,priority_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P36,What are you doing right now?,Questions and responses,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P40,I am not sure yet so please give me some time to think.,Questions and responses,multi_clause,priority_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P41,Are you free this Saturday evening?,Time and scheduling,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P42,He is already on the way and will arrive soon.,Time and scheduling,short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P43,Let us meet tomorrow afternoon at three o'clock outside the library.,Time and scheduling,multi_clause,priority_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P46,I am very happy to hear your good news.,"Feelings, descriptions and requests",short,standard_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
+P49,Thank you so much for helping me when I was in trouble.,"Feelings, descriptions and requests",multi_clause,priority_dual_review,NOT_RECORDED,DRAFT_FOR_NATIVE_SIGNER_REVIEW
