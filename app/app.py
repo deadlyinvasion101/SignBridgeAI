@@ -19,11 +19,13 @@ import html
 import io
 import os
 from pathlib import Path
+import importlib.util
 import queue
 import sys
 import tempfile
 import threading
 import time
+import types
 from typing import Dict, List, Optional, Tuple
 
 import av
@@ -34,13 +36,19 @@ import streamlit as st
 import torch
 import yaml
 
-# Ensure project root is in sys.path
+# Ensure project root and SignBridgeAI package alias resolve cleanly regardless of clone directory name
 _app_dir = Path(__file__).resolve().parent
 _project_root = _app_dir.parent
 _workspace_root = _project_root.parent
 for _p in [str(_app_dir), str(_project_root), str(_workspace_root)]:
     if _p not in sys.path:
         sys.path.insert(0, _p)
+
+if importlib.util.find_spec("SignBridgeAI") is None and "SignBridgeAI" not in sys.modules:
+    _pkg = types.ModuleType("SignBridgeAI")
+    _pkg.__path__ = [str(_project_root)]
+    _pkg.__file__ = str(_project_root / "__init__.py")
+    sys.modules["SignBridgeAI"] = _pkg
 
 from SignBridgeAI.src.inference.debouncer import DebouncerState, TemporalDebouncer
 from SignBridgeAI.src.inference.predict import RealTimeSignRecognizer, process_video_file

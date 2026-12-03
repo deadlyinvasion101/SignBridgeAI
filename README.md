@@ -121,6 +121,20 @@ SignBridgeAI/
 
 ---
 
+## Cloud Hosting (Hugging Face Spaces — Zero Local Setup)
+
+To host a public browser URL that anyone can open from any PC without installing Python:
+
+1. Push the latest `main` branch to GitHub (`git push`) so `checkpoints/best.pt` is available to the container build.
+2. Create a new **Docker (Blank)** Space on [huggingface.co/new-space](https://huggingface.co/new-space) (e.g., `deadlyinvasion101/SignBridgeAI`).
+3. Run the bundled deployment helper to push the lean `<10 MB`-per-file Space bundle:
+   ```powershell
+   python scripts/deploy_hf_space.py <hf-username>/<space-name> --push
+   ```
+   *(On HF Spaces, `Dockerfile` installs CPU PyTorch, fetches `checkpoints/best.pt`, and launches Streamlit on port `7860`.)*
+
+---
+
 ## Research & Future Work
 
 - **Continuous ISL Recognition (Stage A Masked BiGRU-CTC):** Experimental models on **ISL-CSLTR** & **ISLVT** remain in offline research (`~84.7%–89.2%` CSLTR TER and `~100%` unseen-signer ISLVT TER) pending larger multi-signer continuous supervision.

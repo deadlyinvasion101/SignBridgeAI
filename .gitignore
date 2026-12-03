@@ -52,19 +52,36 @@ datasets/continuous_isl/text_embeddings/
 *.h5
 *.hdf5
 
-# ----- Model checkpoints and large weights -----
-checkpoints/
+# ----- Model checkpoints and large weights (keep only runtime Phase 1 & 2 weights) -----
 *.pt
 *.pth
 *.onnx
 *.tflite
+checkpoints/*
+!checkpoints/.gitkeep
+!checkpoints/best.pt
+!checkpoints/phase2_alphabet/
+checkpoints/phase2_alphabet/*
+!checkpoints/phase2_alphabet/best_alphabet_mlp.pt
+!checkpoints/phase2_alphabet/evaluation_metrics.json
+!checkpoints/phase2_alphabet/training_history.json
+!checkpoints/phase2_alphabet/canonical_v2/
+checkpoints/phase2_alphabet/canonical_v2/*
+!checkpoints/phase2_alphabet/canonical_v2/best_alphabet_mlp.pt
+!checkpoints/phase2_alphabet/canonical_v2/evaluation_metrics.json
+!checkpoints/phase2_alphabet/canonical_v2/training_history.json
 
 # ----- Oversized conversation archive PDF -----
 docs/SignBridgeAI_Full_Conversation_Transcript.pdf
 
-# ----- Training logs and generated plots -----
-logs/
+# ----- Training logs and generated plots (keep only app evaluation artifacts) -----
+logs/*
 *.log
+!logs/.gitkeep
+!logs/test_evaluation_report.json
+!logs/training_history.csv
+!logs/confusion_matrix.png
+!logs/training_curves.png
 
 # ----- Environment & Streamlit local credential files -----
 .env

@@ -12,6 +12,7 @@ Design Systems & Ergonomics:
 """
 
 import html
+import os
 from pathlib import Path
 import threading
 import time
@@ -1033,9 +1034,21 @@ def render_live_translate_page(recognizer, translator) -> None:
             unsafe_allow_html=True,
         )
 
-        rtc_cfg = RTCConfiguration({
-            "iceServers": [{"urls": ["stun:stun.l.google.com:19302"]}]
-        })
+        ice_servers: List[Dict[str, Any]] = [
+            {"urls": ["stun:stun.l.google.com:19302", "stun:stun1.l.google.com:19302"]}
+        ]
+        turn_url = os.getenv("WEBRTC_TURN_URL", "").strip()
+        if turn_url:
+            turn_entry: Dict[str, Any] = {"urls": [turn_url]}
+            turn_user = os.getenv("WEBRTC_TURN_USERNAME", "").strip()
+            turn_cred = os.getenv("WEBRTC_TURN_CREDENTIAL", "").strip()
+            if turn_user:
+                turn_entry["username"] = turn_user
+            if turn_cred:
+                turn_entry["credential"] = turn_cred
+            ice_servers.append(turn_entry)
+
+        rtc_cfg = RTCConfiguration({"iceServers": ice_servers})
 
         # Capture thread-safe config reference before passing to worker factory
         live_cfg = st.session_state.live_shared_config
